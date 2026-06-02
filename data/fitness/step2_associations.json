@@ -1,0 +1,3158 @@
+[
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "emotion_02",
+    "shared_entities": [
+      "Running training",
+      "Pace/performance focus"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.25,
+    "association_path": "Naturally transitions from the daily LSD long-run behavior (pair_a) to the sense of achievement and social sharing after breaking a PB (pair_b). This reflects the causal logic between the training process and its outcome, with both revolving around the core theme of running."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "emotion_09",
+    "shared_entities": [
+      "Programmer identity",
+      "Sense of order/control",
+      "Stress management"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both depict how programmers use exercise (HIIT vs. strength training) to regulate their work state or gain psychological satisfaction. The former represents 'clearing,' while the latter represents 'order,' jointly constructing a psychological profile of exercise within a professional identity."
+  },
+  {
+    "pair_a_id": "emotion_11",
+    "pair_b_id": "behavior_05",
+    "shared_entities": [
+      "Sports equipment",
+      "Training mindset"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.5,
+    "association_path": "Pair_a emphasizes identity affirmation and fearlessness in running, while pair_b highlights caution and safety verification after a strength training injury. Although both involve sports, the emotional tones (aggressive vs. conservative) and disciplines (running vs. lifting) differ significantly, resulting in a weak association."
+  },
+  {
+    "pair_a_id": "behavior_03",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "Post-workout recovery/rituals",
+      "Data/supplement reliance"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 3.5,
+    "association_path": "These describe signature post-workout behaviors for strength training and running respectively (drinking protein powder vs. syncing data). Together, they showcase a highly disciplined, scientific training loop habit, demonstrating strong contextual complementarity."
+  },
+  {
+    "pair_a_id": "emotion_05",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Chen Yu",
+      "Binjiang Running Track",
+      "LSD",
+      "Saturday cheat meal"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.75,
+    "association_path": "Pair_b explicitly mentions the 'Saturday cheat meal' from pair_a as a reward for a week of arduous training (including the Tuesday LSD described in pair_b). The two are tightly interlocked in terms of timeline, characters, and event logic, forming a complete narrative chain."
+  },
+  {
+    "pair_a_id": "multihop_03",
+    "pair_b_id": "multihop_07",
+    "shared_entities": [
+      "Chen Yu",
+      "Binjiang Running Track",
+      "Self-discipline",
+      "Running identity"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Pair_a discusses how peer pressure extends self-discipline into work, while pair_b describes persistence in rehabilitation driven by identity affirmation. Both share the theme of 'running shaping character' and involve specific running scenarios (Binjiang/morning runs), reflecting a consistent spiritual core."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "multihop_11",
+    "shared_entities": [
+      "Injury recovery philosophy",
+      "Training loop"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Pair_a emphasizes the cognitive shift that 'recovery is more important than training' after stopping due to injury, while pair_b demonstrates a perfect loop comprising activation, training, and relaxation. The former represents theoretical cognition and the latter practical workflow; while there is an implicit logical support relationship, direct entity overlap is minimal."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "emotion_05",
+    "shared_entities": [
+      "Stress relief",
+      "Self-regulation"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.25,
+    "association_path": "Both are methods for coping with stress: one clears the mind through HIIT (asceticism), while the other gains satisfaction through a cheat meal (reward). Although both are regulatory mechanisms, one involves process-oriented suffering for clarity, while the other offers result-oriented enjoyment, resulting in a moderate association."
+  },
+  {
+    "pair_a_id": "multihop_02",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Nike Vaporfly 3",
+      "Cheat meal",
+      "Quantitative thinking",
+      "Engineering background"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.25,
+    "association_path": "Pair_a mentions specific equipment strategies and cheat meals, while pair_b explains the quantitative thinking behind these strategies from an engineer's perspective (viewing diet and training as algorithms). Pair_b perfectly explains the mindset underlying the behaviors in pair_a while sharing key entities."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "emotion_02",
+    "shared_entities": [
+      "Marathon medal/PB",
+      "Family support vs. social recognition"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.75,
+    "association_path": "Pair_a describes family reactions to a 'medal' (achievement), while pair_b describes feedback from fellow runners regarding a 'PB' (achievement). Both concern 'external feedback after achieving results,' differing only in the source of feedback (family vs. community), thus forming a complete picture of the meaning of achievement."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "behavior_02",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Both describe the use of professional gear in a running training scenario (running shoes vs. headphones). Although there is no entity overlap, they are highly relevant within the context of 'focused training' and 'performance enhancement,' forming a natural conversational flow about runner equipment."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "emotion_06",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Both involve regulating mental state through running (stress relief vs. overcoming laziness), but the triggering mechanisms differ (personal anxiety vs. peer pressure). The situational connection is moderate, representing different facets of a runner's psychological landscape."
+  },
+  {
+    "pair_a_id": "emotion_09",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Highly relevant. Pair A mentions the sense of order a programmer gains from recording training data in Excel, while Pair B explicitly draws an analogy between 'rigor in code architecture' and 'discipline in rotating running shoes.' Both involve Strava and data logging, perfectly aligning with the dual identity logic of a 'programmer-runner.'"
+  },
+  {
+    "pair_a_id": "emotion_05",
+    "pair_b_id": "emotion_08",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Weak connection. Although both involve 'food' and 'satisfaction/security,' Pair A refers to a self-reward after discipline (a cheat meal), while Pair B concerns familial emotional support. The sources of emotion and contexts differ significantly, making it difficult to form a coherent conversation."
+  },
+  {
+    "pair_a_id": "entity_11",
+    "pair_b_id": "emotion_11",
+    "shared_entities": [
+      "2021 Hangzhou Marathon",
+      "Runner Identity"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.9,
+    "association_path": "Extremely strong connection. Pair B directly recalls and echoes the '2021 First Marathon' turning point mentioned in Pair A. The entity 'Runner Identity' completely overlaps, creating a complete narrative chain from event statement to emotional sublimation."
+  },
+  {
+    "pair_a_id": "emotion_06",
+    "pair_b_id": "behavior_12",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.1,
+    "association_path": "Minimal connection. Pair A discusses peer motivation during running, while Pair B describes habits regarding nutritional supplements. Although both fall under the sports category, they lack direct logical or situational衔接, resulting in a disjointed conversational flow."
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "entity_05",
+    "shared_entities": [
+      "Strength Training"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Moderate connection. Pair A describes a regular strength training location, while Pair B recounts an experience of stopping heavy lifting due to injury. They intersect on the 'Strength Training' entity, allowing for a comparative discussion on 'training habits vs. injury lessons.'"
+  },
+  {
+    "pair_a_id": "emotion_09",
+    "pair_b_id": "behavior_12",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Strong connection. Both use 'programmer' metaphors (Excel logic vs. code dependency libraries) to describe sports management, reflecting the same mindset. They are well-suited to appear consecutively when discussing 'geek-style training methods.'"
+  },
+  {
+    "pair_a_id": "entity_12",
+    "pair_b_id": "emotion_01",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "General connection. Pair A describes a morning startup routine, while Pair B depicts an emergency response under stress. Both utilize physical activity to regulate work status, but differ in timing and purpose, representing different slices of a lifestyle."
+  },
+  {
+    "pair_a_id": "entity_07",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [
+      "HIIT Training"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Moderate connection. Pair A mentions using HIIT for stress relief, while Pair B refers to a cheat meal after a long-distance training run. Although both involve training and psychological compensation, the training types differ (HIIT vs. LSD), requiring additional explanation for logical衔接."
+  },
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "multihop_11",
+    "shared_entities": [
+      "6:30 AM",
+      "High-efficiency work/training state"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Consistent time anchor (6:30 AM); naturally transitions from the morning run scenario to a closed-loop description of morning activation and all-day energy management, with coherent logic."
+  },
+  {
+    "pair_a_id": "multihop_06",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Excel Load Curve",
+      "Quantitative thinking/Data analysis"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "The core entity 'Excel Load Curve' matches perfectly. Both emphasize a data-driven training philosophy within an engineering context (cross-analysis vs. algorithmic thinking), resulting in an extremely strong association."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "emotion_01",
+    "shared_entities": [
+      "Stress management/Training scenarios"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "Although both relate to training, the former focuses on protective collaboration in strength training, while the latter emphasizes aerobic release under coding stress. There is no entity overlap, and the context shift is significant."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "behavior_03",
+    "shared_entities": [
+      "Diet management",
+      "Post-workout recovery"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Jointly constructs a persona of 'strict diet + high-intensity training,' naturally extending from daily bento box constraints to post-workout protein supplement strategies for recovery."
+  },
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "LSD training",
+      "Injury prevention"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "A typical 'training execution → post-workout recovery' causal chain: following an LSD long run, immediate fascia gun relaxation is performed to prevent old injuries from recurring, demonstrating tight logic."
+  },
+  {
+    "pair_a_id": "emotion_04",
+    "pair_b_id": "emotion_07",
+    "shared_entities": [
+      "Sense of achievement",
+      "Family/Partner support"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Resonance on an emotional dimension: positive feedback comes from family (father) and partners (Wang Qiang) respectively. Although the entities differ, the emotional tone is consistent (pride and excitement)."
+  },
+  {
+    "pair_a_id": "emotion_12",
+    "pair_b_id": "multihop_09",
+    "shared_entities": [
+      "Self-discipline",
+      "Sense of control/Satisfaction"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Extends from the physiological sense of control in the morning (coffee/activation) to long-term dietary self-discipline and psychological satisfaction (cheat meal mechanism), reflecting a unified overall life philosophy."
+  },
+  {
+    "pair_a_id": "emotion_08",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [
+      "Wang Qiang",
+      "Father Lin Jianguo",
+      "Support system"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "High entity overlap (Wang Qiang, Father) constructs a complete narrative loop from 'being protected' to 'giving back to family,' showcasing multi-dimensional support for character growth."
+  },
+  {
+    "pair_a_id": "emotion_03",
+    "pair_b_id": "behavior_09",
+    "shared_entities": [
+      "Fear/Prevention of injury",
+      "Self-discipline"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "The psychological shadow of an old injury (ITBS) leads to extreme self-discipline regarding schedule and training details, illustrating the psychological logic of 'fear driving behavior'."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [
+      "Saturday long-distance run",
+      "Cheat meal"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.9,
+    "association_path": "The core event (eating a cheat meal after Saturday's LSD) and the psychological mechanism (hard work first, reward later / no guilt) correspond perfectly, offering complementary descriptions of the same behavior from different angles."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Code Bug Anxiety",
+      "Mental Clarity",
+      "High-Pressure Project Phase"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Both describe the mechanism of using running (HIIT or LSD) to cope with work stress (code bugs/high-pressure projects) and achieve psychological regulation (mental clarity/staying calm). Although the specific running methods and companions differ, the core logic is highly consistent."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "emotion_10",
+    "shared_entities": [
+      "Active Recovery",
+      "Injury Prevention Awareness"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.2,
+    "association_path": "Pair_a emphasizes the importance of recovery due to injury (Iliotibial Band Syndrome), while Pair_b specifically demonstrates recovery methods (contrast baths) and the resulting physical and mental soothing, forming a 'cognition-behavior' causal loop."
+  },
+  {
+    "pair_a_id": "behavior_12",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [
+      "Code Bug Anxiety",
+      "HIIT Training",
+      "Mental Clarity"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Pair_b almost reiterates the core scenario of Pair_a (code bugs triggering anxiety -> HIIT -> mental clarity), adding only details about headphone brands and subsequent logical organization. Both describe different facets of the same event, showing an extremely strong association."
+  },
+  {
+    "pair_a_id": "emotion_06",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Chen Yu",
+      "Binjiang Running Track",
+      "Peer Pressure"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.2,
+    "association_path": "Pair_a focuses on the emotional drive caused by peer pressure, while Pair_b shifts to data-driven fatigue management and injury prevention. Although they share characters and location backgrounds, the theme jumps from 'social motivation' to 'data analysis,' resulting in moderate coherence."
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "entity_11",
+    "shared_entities": [
+      "Runner Identity"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Pair_a discusses data recording tools (Excel/Garmin), while Pair_b describes a turning point in identity recognition (first marathon). Apart from the implicit broader context of 'running,' there is a lack of direct entity or logical intersection."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [
+      "Training Discipline"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Pair_a depicts a dynamic behavior for coping with stress (running to clear the mind), while Pair_b represents static equipment management discipline. Both belong to the different lifestyle habits of the same person, but their semantic scenarios have no direct intersection."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [
+      "Training Equipment/Resource Management"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.8,
+    "association_path": "Pair_a involves human assistance (protector Wang Qiang), while Pair_b involves physical resource management (rotating running shoes). Both are part of the training support system, but the entities and scenarios are completely isolated, resulting in a weak association."
+  },
+  {
+    "pair_a_id": "emotion_09",
+    "pair_b_id": "behavior_09",
+    "shared_entities": [
+      "Programmer Mindset",
+      "Schedule/Sense of Order"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Together, both construct the persona of a 'programmer runner': Pair_a reflects the enjoyment of data order, while Pair_b demonstrates strict scheduling executed for muscle growth. Logically, they support each other, showcasing a rational and disciplined lifestyle."
+  },
+  {
+    "pair_a_id": "entity_10",
+    "pair_b_id": "emotion_09",
+    "shared_entities": [
+      "Balance Between Recovery and Training"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Pair_a describes physical recovery on Sundays (contrast baths/fascia guns), while Pair_b describes spiritual satisfaction late at night (viewing data curves). Although both are part of the training cycle, one is a passive recovery behavior and the other is active data analysis, representing a significant scene shift."
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "Strava",
+      "Data Recording",
+      "Social Sharing"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.6,
+    "association_path": "Pair_a mentions syncing data to Strava, while Pair_b immediately follows up by describing the sharing behavior after achieving results on Strava. The two are closely linked in terms of the toolchain (Strava) and behavioral flow (recording -> sharing), forming a complete storyline."
+  },
+  {
+    "pair_a_id": "emotion_08",
+    "pair_b_id": "emotion_10",
+    "shared_entities": [
+      "Sense of security/tranquility",
+      "Physical and mental recovery"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.2,
+    "association_path": "Both describe the psychological comfort and recovery mechanisms following high-intensity training: the former stems from emotional family support (braised beef), while the latter arises from physiological physical recovery (contrast baths). Together, they construct a complete picture of 'dual physical and mental restoration'."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "Self-discipline management",
+      "Resource allocation strategy"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "This reflects the runner's philosophy of resource management across different dimensions: putting 'the best steel on the cutting edge' for equipment (race shoes vs. training shoes) and practicing 'restraint during the week with rewards on the weekend' for diet. The logic is isomorphic, though the domains differ."
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "entity_08",
+    "shared_entities": [
+      "Strength training",
+      "Data-driven monitoring"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Naturally transitions from the 'execution scenario' (performing push-pull-legs training at Leke Gym) to 'quantified feedback' (recording squat and deadlift data in Excel), forming the 'action-recording' link of the training loop."
+  },
+  {
+    "pair_a_id": "multihop_01",
+    "pair_b_id": "multihop_11",
+    "shared_entities": [
+      "Recovery logic",
+      "Sleep-wake cycle closure",
+      "Leke Sports"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Together, they depict a complete 'all-day recovery system': Pair A emphasizes sleep discipline formed by memories of injury (falling asleep at 23:00), while Pair B showcases a timeline from morning activation to evening training and finally pre-sleep relaxation. The logic is highly complementary."
+  },
+  {
+    "pair_a_id": "behavior_06",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [
+      "Dietary control",
+      "Cheat meal",
+      "Long-distance training run"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.9,
+    "association_path": "A direct causal and chronological relationship: Pair A represents Sunday meal prep (cause/preparation), while Pair B represents the cheat meal after Saturday's long run (effect/reward). Together, they illustrate the dietary psychological compensation mechanism of 'hardship first, sweetness later'."
+  },
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [
+      "Long Slow Distance (LSD)",
+      "Training rhythm"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Extends from 'regular weekday training' (LSD on Tuesdays and Thursdays) to 'rewards after high-intensity weekend long runs,' demonstrating the distribution of different training intensities within the weekly plan and their corresponding psychological feedback."
+  },
+  {
+    "pair_a_id": "entity_07",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Stress management",
+      "Injury prevention",
+      "HIIT/fatigue monitoring"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.5,
+    "association_path": "The former represents an emotional, immediate stress release (HIIT triggered by code bugs), while the latter embodies rational, long-term risk control (data analysis to prevent injury recurrence), reflecting two different dimensions of coping with stress."
+  },
+  {
+    "pair_a_id": "emotion_08",
+    "pair_b_id": "multihop_09",
+    "shared_entities": [
+      "Family support/self-discipline",
+      "Dietary satisfaction",
+      "Source of motivation"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.7,
+    "association_path": "A deep intertextuality between emotion and behavior: In Pair A, the mother's braised beef provides a sense of security through 'unconditional support'; in Pair B, strict self-discipline in bringing homemade lunches is aimed at earning the satisfaction of a 'cheat meal.' Together, they form the dual emotional and material drive for persisting in training."
+  },
+  {
+    "pair_a_id": "emotion_07",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "Sense of achievement",
+      "Social recognition",
+      "Wang Qiang/WeChat Moments"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Expands from 'offline immediate feedback' (excitement from squats under Wang Qiang's spotting) to 'online delayed feedback' (receiving likes on a Strava screenshot), completely showcasing the internal and external validation paths runners use to build self-identity."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "behavior_05",
+    "shared_entities": [
+      "Self-discipline/caution",
+      "Wang Qiang",
+      "Safety principles"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.9,
+    "association_path": "Reflects the projection of the core trait of 'caution' across different scenarios: strict dietary control (weekday bento vs. weekend cheat meals) and rigorous safety confirmation in training (checking equipment + Wang Qiang's spotting). The logic is consistent."
+  },
+  {
+    "pair_a_id": "behavior_11",
+    "pair_b_id": "multihop_01",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Both revolve around different facets of running training: Pair A focuses on social sharing of training achievements and identity construction, while Pair B highlights recovery habits driven by memories of injury. Although there is no direct entity overlap, together they form a portrait of the 'serious runner,' representing logically distinct behavioral modules within the same theme."
+  },
+  {
+    "pair_a_id": "emotion_05",
+    "pair_b_id": "behavior_03",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "A classic 'diet-training' complementary logic. Pair A describes the psychological satisfaction derived from a cheat meal (reward mechanism), while Pair B details post-strength training nutritional supplementation (recovery mechanism). Together, they embody the fitness community's philosophy of balancing 'strict self-discipline' with 'moderate rewards and scientific recovery,' demonstrating a tight semantic connection."
+  },
+  {
+    "pair_a_id": "entity_11",
+    "pair_b_id": "emotion_06",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.25,
+    "association_path": "Both involve 'runner identity' or 'running motivation,' but the triggers are entirely different: Pair A is based on internal identity affirmation stemming from personal historical achievements (first marathon), whereas Pair B is driven externally by immediate peer pressure (Chen Yu). The connection is weak, linked only by the macro theme of 'persisting in running.'"
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "behavior_05",
+    "shared_entities": [
+      "Strength Training",
+      "Lefits"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "A highly relevant 'strength training' scenario. Pair A defines the training location (Lefits) and mode (split training), while Pair B describes specific safety behaviors during heavy lifting (squats) within that same setting. The two are highly consistent in terms of space, activity type, and the implied character (the fitness enthusiast), forming a complete training narrative."
+  },
+  {
+    "pair_a_id": "behavior_01",
+    "pair_b_id": "multihop_01",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.25,
+    "association_path": "These describe a morning ritual (coffee/activation) and an evening/Sunday recovery habit (massage gun/sleep), respectively. While both belong to a healthy lifestyle, the large time gap and lack of direct causal or complementary relationship between the specific actions mean their connection remains largely at the abstract level of a 'disciplined life.'"
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Right Knee Iliotibial Band Syndrome",
+      "2023",
+      "Massage Gun",
+      "Iliotibial Band"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Extremely strong causality and entity overlap. Pair A outlines the cognitive shift caused by an ITBS injury in 2023 (prioritizing recovery and anatomy), while Pair B directly demonstrates the specific behavior formed based on that cognition (using a massage gun to relax the iliotibial band to prevent recurrence). This is a typical direct mapping of 'traumatic experience -> behavioral change.'"
+  },
+  {
+    "pair_a_id": "emotion_07",
+    "pair_b_id": "emotion_10",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Complementary emotional dimensions. Pair A describes the excitement and sense of control during high-intensity training (squat PR), dominated by the sympathetic nervous system, while Pair B depicts the tranquility and soothing sensation during post-training recovery (contrast baths), dominated by the parasympathetic nervous system. Together, they form a closed loop of the emotional experience across a complete training cycle."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "emotion_11",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.25,
+    "association_path": "Weak connection. Pair A focuses on the family support system (parents, diet), while Pair B centers on personal gear and internal monologue (runner identity). Although both involve a running background, one represents external social support and the other internal psychological state, lacking a direct logical chain."
+  },
+  {
+    "pair_a_id": "entity_07",
+    "pair_b_id": "behavior_01",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.25,
+    "association_path": "Both involve regulating one's state through exercise, but with different purposes and contexts. Pair A aims to alleviate work stress (passive regulation/catharsis), while Pair B is a fixed morning ritual (active activation/habit). Beyond the commonality of 'exercise,' there is a lack of deep semantic connection."
+  },
+  {
+    "pair_a_id": "behavior_08",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Chen Yu",
+      "Binjiang Running Track"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.75,
+    "association_path": "Sharing specific characters (Chen Yu) and location (Binjiang Running Track) creates a coherent social training scenario. Pair A emphasizes the dietary reward mechanism after a long-distance run, while Pair B highlights how peer pressure in the same setting promotes self-discipline. Together, they depict the social and psychological dimensions of weekend long-distance training."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Both involve fitness scenarios, but A focuses on running to alleviate programming anxiety, while B emphasizes squat technique refinement and family guidance. There is no entity overlap, and the logical chain is broken."
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "entity_03",
+    "shared_entities": [
+      "Strength Training",
+      "Full Marathon PB"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both belong to the fitness topic. A discusses strength training locations, while B covers running shoe gear. Although the activities differ (strength vs. running), they connect naturally under the 'trainee' persona."
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Strength Training",
+      "Excel Data Analysis"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.0,
+    "association_path": "A mentions strength training, while B discusses extending athletic discipline to Excel data analysis. Both share an implicit connection regarding the work-life balance and habits of data recording."
+  },
+  {
+    "pair_a_id": "emotion_09",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "Excel Logging",
+      "Sense of Order"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Highly consistent life philosophy: A derives a sense of order from training data, while B controls diet through meal prep. Together, they reflect the programmer-athlete's pursuit of 'controllability' and 'planning'."
+  },
+  {
+    "pair_a_id": "multihop_01",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Excel Load Curve",
+      "Muscle Repair Logic"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Perfect match: A emphasizes sleep recovery, while B focuses on quantified intake and load algorithms. Together, they construct a closed loop of 'data-driven body management,' with high overlap in both entities and logic."
+  },
+  {
+    "pair_a_id": "entity_12",
+    "pair_b_id": "multihop_04",
+    "shared_entities": [
+      "Core Activation",
+      "Squat Goal of 1.5x Body Weight"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "A describes a morning startup routine, while B outlines a squat goal supported by family. Although both involve training, they lack direct causality or complementary scenarios, resulting in a weak association."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "emotion_09",
+    "shared_entities": [
+      "Packed Lunch",
+      "Excel Logging"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "A discusses diet control and cheat meals, while B addresses the sense of order from data logging. Together, they reflect a behavioral pattern of 'strict self-discipline in exchange for rewards/satisfaction'."
+  },
+  {
+    "pair_a_id": "behavior_08",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [
+      "Saturday Long-Distance Training",
+      "Asics Kayano 30"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Shared theme of 'discipline': A represents enduring hardship before enjoyment in diet, while B reflects strict rotation of gear. Both demonstrate an athlete's commitment to rules and rhythm."
+  },
+  {
+    "pair_a_id": "behavior_11",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Strava Data Screenshot",
+      "Binjiang Runway LSD"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Strong association: The 'LSD group run' in B is a specific scenario for the 'record-breaking/long-distance completion' in A. Both involve social drivers (social media vs. peer pressure) motivating the exercise."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [
+      "Nike Vaporfly 3",
+      "Squat Technique Refinement"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Weak association: A focuses on running shoes and marathon performance, while B concentrates on squat safety and anatomical knowledge. Apart from both being sports-related, there is no substantial intersection."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Training Recovery",
+      "Injury Prevention Awareness"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.1,
+    "association_path": "Naturally transitions from the nutritional support provided by the family (Entity Pair A) to proactive post-workout recovery and injury prevention measures (Entity Pair B), together forming a complete 'Train-Recover' loop."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "Training Habits",
+      "Self-Disciplined Behavior"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Both reflect the runner's self-disciplined habits, but focus respectively on 'dietary control' and 'data logging.' The contextual connection is moderate, representing parallel descriptions of a lifestyle."
+  },
+  {
+    "pair_a_id": "behavior_02",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "Workout Preparation",
+      "Regular Routine"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.2,
+    "association_path": "Shifts from a focused state during training (Behavior A) to the Sunday meal prep routine (Behavior B). While both are part of the training lifestyle, the time span and specific scenarios involve a significant jump."
+  },
+  {
+    "pair_a_id": "multihop_04",
+    "pair_b_id": "multihop_07",
+    "shared_entities": [
+      "Mental Support",
+      "Overcoming Setbacks"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Two complex narrative lines resonate strongly: A emphasizes how family support eliminates psychological burdens, while B highlights how identity affirmation sustains rehabilitation. Together, they profoundly illustrate the critical role of 'mental resilience' in breaking through limits."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "Running Routine",
+      "Psychological Regulation"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "A describes running as a means to alleviate work anxiety (pre/during run), while B describes the ritual of verifying data post-run. Although they connect chronologically, their core themes (stress relief vs. data validation) differ slightly."
+  },
+  {
+    "pair_a_id": "behavior_04",
+    "pair_b_id": "behavior_05",
+    "shared_entities": [
+      "Safety Verification",
+      "Sense of Ritual"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.2,
+    "association_path": "Draws an analogy from the 'data safety check' after a run (Behavior A) to the 'physical safety check' before strength training (Behavior B), demonstrating the protagonist's consistent rigor and caution across different sports."
+  },
+  {
+    "pair_a_id": "emotion_08",
+    "pair_b_id": "behavior_09",
+    "shared_entities": [
+      "Recovery Strategy",
+      "Family and Self-Discipline"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "A mentions the psychological security brought by family, while B refers to the strict sleep discipline executed for muscle growth. Together, they serve physical recovery from two dimensions: 'psychological backing' and 'physiological discipline'."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Dietary Control",
+      "Quantitative Thinking"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.7,
+    "association_path": "A describes specific dietary control behaviors (bringing a packed lunch), while B deeply explains the engineer's quantitative thinking logic behind this action (viewing diet as parameter tuning), forming a deep connection from 'phenomenon' to 'essence'."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "behavior_09",
+    "shared_entities": [
+      "Self-Disciplined Lifestyle",
+      "Recovery Management"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.1,
+    "association_path": "A focuses on controlling 'eating' (limiting oil and salt), while B focuses on the discipline of 'sleeping' (going to bed on time). Together, they form two major pillars of the 'Eat-Train-Sleep' iron rule for athletes and fitness enthusiasts, demonstrating tight logic."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "emotion_12",
+    "shared_entities": [
+      "Daily Training",
+      "State Transition"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.2,
+    "association_path": "A details mutual assistance and strength training within the gym, while B describes the alertness brought by morning coffee. Although both belong to training life, the connection between their scenarios (gym vs. morning at home) and themes (social/safety vs. personal awakening) is weak."
+  },
+  {
+    "pair_a_id": "behavior_06",
+    "pair_b_id": "multihop_02",
+    "shared_entities": [
+      "Sunday",
+      "Meal Prep/Diet",
+      "Weekdays/Saturday",
+      "Diet Control/Cheat Meal"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both revolve around dietary planning centered on 'Sunday.' The former involves preparing healthy meals to start the workweek, while the latter schedules a cheat meal for Sunday following a long run on Saturday. Together, they form a complementary logic of 'control' and 'compensation' within a runner's dietary cycle."
+  },
+  {
+    "pair_a_id": "multihop_01",
+    "pair_b_id": "multihop_09",
+    "shared_entities": [
+      "Weekday Discipline",
+      "Recovery/Repair",
+      "Diet Control",
+      "Cheat Meal"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "These are deeply interconnected: the former emphasizes sleep recovery due to injury, while the latter stresses dietary discipline during training to earn cheat meal allowances. Together, they construct a complete closed-loop logic where 'strict weekday discipline (sleep + diet)' supports high-intensity training and recovery."
+  },
+  {
+    "pair_a_id": "entity_07",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Project Pressure",
+      "Running/HIIT/LSD",
+      "Psychological Regulation",
+      "Work Performance"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both describe using running (HIIT or LSD) to alleviate work stress (project launches or high-pressure periods) and positively transferring the psychological state gained from exercise (calmness/composure) into the work environment, demonstrating how exercise regulates occupational stress."
+  },
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "Chen Yu",
+      "Tuesday",
+      "Unwavering",
+      "Self-Disciplined Habits"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "The two are only weakly linked through an 'unwavering' self-disciplined attitude and the time point of 'Tuesday.' The former involves social morning runs on Tuesdays, while the latter concerns Sunday evening meal prep. Although both belong to a self-disciplined lifestyle, they lack direct causal events or entity interactions."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [
+      "Nutrition/Protein",
+      "Gear/Protection",
+      "Family/Personal"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "The correlation is weak. The former discusses dietary support provided by family (beef/fish), while the latter describes personal discipline in rotating running shoes. Although both involve the broad goal of 'protecting the body/improving performance,' they lack specific entity overlap or a direct logical chain."
+  },
+  {
+    "pair_a_id": "behavior_07",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Injury Prevention",
+      "Gear/Tool Usage",
+      "Rigorous Attitude"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both reflect a rigorous attitude toward 'injury prevention.' The former uses a massage gun to relax muscles and prevent old injuries from recurring, while the latter employs shoe rotation to protect the feet and maintain optimal condition. Together, they illustrate a runner's scientific approach to body management."
+  },
+  {
+    "pair_a_id": "emotion_09",
+    "pair_b_id": "emotion_10",
+    "shared_entities": [
+      "Sense of Order/Serenity",
+      "Recovery/Relaxation",
+      "Programmer/Trainee Identity"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.3,
+    "association_path": "The former describes the 'sense of order' derived from data recording, while the latter depicts the 'serenity' brought by physical recovery. Although the scenarios differ (Excel vs. contrast baths), the core emotion in both is the psychological satisfaction and balance achieved after intense exertion, showing a highly consistent emotional tone."
+  },
+  {
+    "pair_a_id": "emotion_02",
+    "pair_b_id": "emotion_04",
+    "shared_entities": [
+      "Sense of Achievement",
+      "External Recognition",
+      "Marathon/Running"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both focus on the 'sense of achievement' derived from running and its sources. The former stems from social recognition (likes from fellow runners) after breaking a PB, while the latter arises from familial recognition (a father boasting) following a change in family attitude. Together, they constitute the dual social and familial dimensions of a runner's self-worth realization."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "behavior_02",
+    "shared_entities": [
+      "Gym",
+      "Training Focus",
+      "Auxiliary Tools/People"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Both occur in a gym/training setting. The former relies on a partner (Wang Qiang) for spotting to lift heavy weights, while the latter depends on equipment (Shokz headphones) to isolate noise and enter a focused mode. Although both are methods to improve training quality, they lack a direct event connection."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "Garmin/Data",
+      "Training Completion/Recording",
+      "Injury Experience"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "The former shifts to theoretical learning (anatomy) due to past injuries, emphasizing the importance of recovery; the latter highlights the ritual of recording data after training. While both involve a scientific approach to training, one focuses on cognitive shift and the other on behavioral habits, making the logical connection somewhat loose."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "emotion_03",
+    "shared_entities": [
+      "Right knee iliotibial band syndrome",
+      "Training hiatus in 2023"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Direct causal link: pair_a describes the injury fact and cognitive shift, while pair_b details the persistent fear and behavioral changes triggered by this event. There is high entity overlap and tight logical coherence."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "behavior_12",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "Weak association: Both fall within the fitness domain, but pair_a focuses on social protection (squats), whereas pair_b emphasizes nutritional supplementation. There is no entity overlap, and the topic shift is significant."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "emotion_08",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.5,
+    "association_path": "Extremely low association: pair_a discusses sports injuries and anatomy, while pair_b addresses family affection and a sense of security. Apart from the implied 'hardship of training,' there is no direct logical or entity connection."
+  },
+  {
+    "pair_a_id": "emotion_12",
+    "pair_b_id": "multihop_01",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Thematically related: Both involve morning habits and physical state management (alertness vs. recovery). However, pair_a focuses on activation, while pair_b emphasizes the logic of recovery post-injury, with no entity overlap."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "emotion_11",
+    "shared_entities": [
+      "Running"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Scenario-related: Both use running to regulate state, but pair_a aims for stress relief (HIIT), whereas pair_b seeks identity affirmation (marathon). The motivations differ, resulting in low entity overlap."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "emotion_01",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.5,
+    "association_path": "Extremely low association: pair_a describes family dietary support, while pair_b depicts exercise as an outlet for work-related stress. The domains span widely (family vs. work/psychology) with no direct connection."
+  },
+  {
+    "pair_a_id": "emotion_09",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Excel load curve"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Strong logical progression: pair_a proposes the sense of order gained from recording strength data in Excel, while pair_b specifically describes the practical operation of combining this data with running metrics to prevent injuries. Entities and logic are highly coherent."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "entity_06",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Thematically related: Both involve training support systems; pair_a represents family nutritional support, while pair_b signifies gym partner spotting. Although there is no entity overlap, together they construct a 'non-personal-trainer' support network."
+  },
+  {
+    "pair_a_id": "entity_12",
+    "pair_b_id": "multihop_09",
+    "shared_entities": [
+      "Black coffee",
+      "Core activation"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Complementary habits: pair_a describes morning activation routines (coffee/core), while pair_b outlines weekly strategies for balancing diet and training. Together, they form a disciplined lifestyle system with partial entity overlap."
+  },
+  {
+    "pair_a_id": "entity_12",
+    "pair_b_id": "emotion_04",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "Weak association: pair_a describes a personal morning routine, while pair_b depicts a father's emotional reaction to a marathon achievement. Apart from the implied 'running' background, there is no direct entity or logical intersection."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "emotion_11",
+    "shared_entities": [
+      "Nike Vaporfly 3"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Both revolve around the core entity 'Nike Vaporfly 3'. The former describes its functional attributes as a racing shoe and its correlation with performance, while the latter depicts the emotional experience and sense of identity when wearing it. The entities overlap completely, and the contexts are highly complementary."
+  },
+  {
+    "pair_a_id": "multihop_04",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "The former focuses on how family support drives strength training (squats), while the latter centers on how a running shoe rotation strategy impacts running performance. Although both fall under the broader topic of sports, there is no direct intersection in specific domains (strength vs. running), entity sets, or logical chains, resulting in a weak association."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 1,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.2,
+    "association_path": "The former discusses running shoe configurations and marathon results, while the latter addresses the quantitative management of nutrition and strength training through an engineering mindset. Apart from the broad context of 'sports,' there is no entity overlap, and the logical paths are entirely different, indicating almost no direct connection."
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.0,
+    "association_path": "The former describes the location and timing of strength training, while the latter details post-workout recovery behaviors (using a massage gun). Together, they form a complete 'training-recovery' loop. Although there is no specific entity overlap, the behavioral sequence is highly coherent."
+  },
+  {
+    "pair_a_id": "entity_07",
+    "pair_b_id": "emotion_02",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "The former describes alleviating work stress through HIIT, while the latter depicts the sense of achievement and social sharing after breaking a personal best (PB). Both involve the psychological regulation brought by running, but the scenarios (stress relief vs. celebration) and specific entities (Shokz vs. Garmin/Strava) differ, resulting in a moderate association."
+  },
+  {
+    "pair_a_id": "multihop_01",
+    "pair_b_id": "multihop_04",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "The former recounts recovery habits (sleep, massage gun) driven by memories of injury, while the latter tells of strength training goals fueled by family support. Although both belong to personal sports narratives, their causal chains are independent, with no entity overlap, leading to a low association."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "The former focuses on race equipment and results, while the latter highlights habits of recording data during daily training. Together, they construct a complete profile of a runner (gear enthusiast + data enthusiast). However, there is no direct interaction in specific events or entities; they represent different facets of the same theme."
+  },
+  {
+    "pair_a_id": "emotion_04",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [
+      "Father Lin Jianguo",
+      "Wang Qiang"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "The two are closely intertwined: the former describes the emotional satisfaction derived from the father's change in attitude, while the latter depicts improving techniques under Wang Qiang's protection and subsequently guiding the father. There is high entity overlap (father, Wang Qiang), and logically, they form a closed loop of 'family support - technical improvement - giving back to the family'."
+  },
+  {
+    "pair_a_id": "emotion_11",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "The former describes the sense of identity on race day, while the latter depicts the psychological compensation through diet after a long-distance training run. Both involve psychological states related to running, but one represents race-day passion and the other post-training reward. Due to significant differences in scenarios and entities, the association is average."
+  },
+  {
+    "pair_a_id": "emotion_06",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "The former describes persistence under peer pressure, while the latter depicts reinforcing identity through social media. Both involve social factors in running (offline teammates vs. online running communities), but the specific behaviors and entities differ, representing different forms of social motivation."
+  },
+  {
+    "pair_a_id": "emotion_05",
+    "pair_b_id": "emotion_12",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Both describe the positive emotional feedback derived from specific moments in a fitness lifestyle (dietary reward vs. morning kickstart). Although there is no entity overlap, they resonate strongly on the theme of 'trading discipline for control and satisfaction'."
+  },
+  {
+    "pair_a_id": "behavior_01",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "Black Coffee",
+      "Core Activation"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Pair_a mentions black coffee and core activation, while Pair_b focuses on post-run data verification. Although both belong to training behaviors, Pair_b does not include the core entity from Pair_a (black coffee), sharing only the concept of 'core activation,' resulting in a moderate association."
+  },
+  {
+    "pair_a_id": "behavior_08",
+    "pair_b_id": "multihop_09",
+    "shared_entities": [
+      "Saturday Long Run",
+      "Cheat Meal"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Pair_b fully restates and expands upon the logical chain in Pair_a (Saturday Long Run -> Cheat Meal) by adding 'weekday bento boxes' as a prerequisite. There is high entity overlap and a tight logical causal relationship."
+  },
+  {
+    "pair_a_id": "emotion_12",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "These describe the feeling of a morning kickstart versus a weekend reward, respectively. Although both fall under fitness psychology, the time跨度 is significant (early morning vs. Saturday night), there is no direct entity intersection, and the association is relatively loose."
+  },
+  {
+    "pair_a_id": "behavior_04",
+    "pair_b_id": "multihop_01",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Pair_a focuses on data verification at the end of a training session, while Pair_b focuses on recovery habits following an injury. They share only a faint connection through the concept of a 'training loop,' with no entity overlap."
+  },
+  {
+    "pair_a_id": "emotion_10",
+    "pair_b_id": "behavior_12",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "These describe active recovery (bath) and nutritional supplementation (supplements), respectively. Although both belong to the recovery category, the specific behaviors and entities are entirely different, resulting in a general level of association."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Pair_a discusses how injury leads to a cognitive shift (recognizing the importance of recovery), while Pair_b describes an equipment rotation strategy. The underlying logic is consistent (protecting the body), but there is no entity overlap, requiring inference to connect them."
+  },
+  {
+    "pair_a_id": "emotion_03",
+    "pair_b_id": "behavior_03",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Pair_a exhibits caution due to fear of injury, while Pair_b takes action for muscle recovery. Both are connected by the shared motivation of 'avoiding injury and promoting recovery'; although the entities differ, the logic is complementary."
+  },
+  {
+    "pair_a_id": "entity_07",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [
+      "Project Launch Pressure",
+      "Shokz Bone Conduction Headphones",
+      "HIIT Training"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.9,
+    "association_path": "Pair_b is essentially a detailed explanation of Pair_a, with high entity overlap. Furthermore, Pair_b explicitly articulates the 'mechanism' implied in Pair_a (trading physical fatigue for mental clarity), creating a perfect logical connection."
+  },
+  {
+    "pair_a_id": "multihop_01",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Both describe complex causal chains, but in entirely different domains (the former covers injury leading to recovery habits, while the latter covers work stress leading to stress-relief exercise). Apart from the abstract commonality of 'discipline,' there is no entity or specific logical association."
+  },
+  {
+    "pair_a_id": "entity_07",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "HIIT Training",
+      "Sense of Completion"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Naturally transitions from the motivation to relieve stress through running (Pair A) to the habit of confirming data post-run to gain a sense of completion (Pair B), forming a complete running behavior loop."
+  },
+  {
+    "pair_a_id": "emotion_04",
+    "pair_b_id": "multihop_07",
+    "shared_entities": [
+      "Father Lin Jianguo",
+      "Change in Attitude",
+      "Marathon Medal",
+      "Family Pride",
+      "2021 Hangzhou Marathon Identity"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Both involve deep emotional support, but Pair A focuses on family recognition while Pair B emphasizes self-identity and overcoming setbacks; the themes are related, but the narrative threads are independent."
+  },
+  {
+    "pair_a_id": "emotion_12",
+    "pair_b_id": "behavior_12",
+    "shared_entities": [
+      "Black Coffee",
+      "Core Activation",
+      "Alertness Switch",
+      "Morning Control",
+      "Multivitamins",
+      "Creatine"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.2,
+    "association_path": "Describes different preparatory actions within the same morning scenario: Pair A is a wake-up ritual, while Pair B is nutritional supplementation. Together, they construct the start of an efficient day with coherent logic."
+  },
+  {
+    "pair_a_id": "emotion_03",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [
+      "ITBS Injury Memory",
+      "Increased Squat Weight",
+      "Fear Psychology",
+      "Movement Check",
+      "Wang Qiang's Spotting",
+      "Squat Technique Refinement"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "The fear in Pair A leads to excessive checking of movement details, while Pair B explains how this attention to detail translates into technical refinement and extends to other areas, demonstrating tight causal logic."
+  },
+  {
+    "pair_a_id": "behavior_05",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Heavy Squats",
+      "Gear Check",
+      "Wang Qiang's Spotting",
+      "Safety Confirmation",
+      "Chen Yu",
+      "Binjiang Runway LSD"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Describes safety protocols for strength training and peer pressure in running training respectively. Although both fall under training discipline, the specific scenarios and characters do not directly intersect, resulting in moderate association."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "emotion_12",
+    "shared_entities": [
+      "Code Bug Anxiety",
+      "HIIT Training",
+      "Noise-Canceling Headphones",
+      "Mental Clearing",
+      "Black Coffee",
+      "Core Activation"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Both are regulatory mechanisms for coping with stress or starting the day (clearing the mind through exercise vs. waking up with coffee). They serve similar functions but occur at different times and contexts, lacking a direct narrative connection."
+  },
+  {
+    "pair_a_id": "behavior_05",
+    "pair_b_id": "multihop_11",
+    "shared_entities": [
+      "Heavy Squats",
+      "Gear Check",
+      "Wang Qiang's Spotting",
+      "Safety Confirmation",
+      "Morning Black Coffee and Activation",
+      "Efficient Work"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Pair A details specific safety behaviors during evening training, while Pair B describes a full-day loop from morning wake-up to evening training and recovery. The behavior in Pair A is a key link in the loop described in Pair B."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Code Bug Anxiety",
+      "HIIT Training",
+      "Noise-Canceling Headphones",
+      "Mental Clearing",
+      "Massage Gun",
+      "Iliotibial Band Release"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.6,
+    "association_path": "Pair A mentions exchanging extreme fatigue for mental clearing, while Pair B immediately follows up with post-training relaxation targeting specific areas (iliotibial band) to prevent old injuries, forming a strong logical chain of 'high-intensity training - targeted recovery'."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "multihop_04",
+    "shared_entities": [
+      "Code Bug Anxiety",
+      "HIIT Training",
+      "Noise-Canceling Headphones",
+      "Mental Clearing",
+      "Mother Zhang Hui's Stewed Beef",
+      "Father Lin Jianguo's Change in Attitude"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Pair A represents a personal stress-coping mechanism, while Pair B illustrates how the family support system underpins training goals. Together they form the protagonist's life support surface, though there is no direct event correlation."
+  },
+  {
+    "pair_a_id": "emotion_11",
+    "pair_b_id": "behavior_03",
+    "shared_entities": [
+      "Nike Vaporfly 3",
+      "Starting Line",
+      "Runner Identity",
+      "Memories of Original Intent",
+      "End of Strength Training",
+      "ON Whey Protein"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Describes the sense of identity in a running race and nutritional supplementation habits after strength training respectively. These represent different facets of the same character's training; the theme is unified, but the events lack direct causality."
+  },
+  {
+    "pair_a_id": "behavior_06",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Discipline",
+      "Long-term planning"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.25,
+    "association_path": "Both demonstrate a high degree of discipline and planning (meal prep vs. gear rotation), but the domains are entirely different (nutrition management vs. running gear strategy), lacking a direct conversational bridge."
+  },
+  {
+    "pair_a_id": "emotion_06",
+    "pair_b_id": "behavior_03",
+    "shared_entities": [
+      "Training scenario",
+      "Perseverance"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.5,
+    "association_path": "The former describes mental activity during a run, while the latter is a nutritional behavior after strength training. Although both fall under fitness, there is no overlap in context (outdoor running vs. gym), timing (early morning vs. night), or theme (psychological motivation vs. physiological recovery)."
+  },
+  {
+    "pair_a_id": "emotion_02",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [
+      "Training and reward mechanisms",
+      "Strava/Running"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Together, they construct a complete 'effort-reward' logic loop. The former gains social validation (spiritual reward) by breaking records, while the latter earns a cheat meal (material reward) through long-distance training. The topic can naturally transition from 'training achievements' to 'dietary adjustments post-training'."
+  },
+  {
+    "pair_a_id": "emotion_05",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [
+      "None"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 1,
+      "association_reasonability": 1,
+      "conversation_coherence": 1
+    },
+    "overall_score": 0.75,
+    "association_path": "The former focuses on dietary satisfaction, while the latter concerns weightlifting safety and educating one's father about nutrition. Although both involve the term 'nutrition,' the contexts are entirely different (self-reward vs. scientifically guiding others), resulting in a severe logical break."
+  },
+  {
+    "pair_a_id": "emotion_11",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "Runner identity",
+      "Strava",
+      "Social validation"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.75,
+    "association_path": "Highly correlated. The former represents an internal awakening of 'runner identity,' while the latter externalizes and reinforces this identity by sharing data on Strava. Together, they form a perfect causal or complementary relationship regarding 'identity' and 'social feedback'."
+  },
+  {
+    "pair_a_id": "behavior_12",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Systematic thinking",
+      "Data/Efficiency"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.25,
+    "association_path": "The former uses code libraries as a metaphor for the importance of supplements, while the latter uses data analysis to adjust training and prevent injuries. Although both reflect an engineer's systematic thinking, one is a fixed daily habit and the other a dynamic data analysis process, making the topic jump quite significant."
+  },
+  {
+    "pair_a_id": "entity_11",
+    "pair_b_id": "behavior_09",
+    "shared_entities": [
+      "Self-discipline"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.25,
+    "association_path": "The former is an identity shift at a life turning point (marathon), while the latter is daily sleep discipline. Apart from the abstract spirit of 'self-discipline,' there is a lack of specific entities or contextual connections, making it difficult to form a coherent conversation."
+  },
+  {
+    "pair_a_id": "behavior_01",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [
+      "Morning/Daily rituals",
+      "Coding/Work stress",
+      "Physical activation"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.25,
+    "association_path": "Both involve physical and mental regulation within the context of a 'programmer/engineer' background. The former starts the day with coffee and exercise in the morning, while the latter clears the mind through HIIT under pressure. The conversation can extend from 'daily rituals' to 'specific exercise mechanisms for coping with work stress'."
+  },
+  {
+    "pair_a_id": "behavior_12",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Creatine",
+      "ON Protein Powder",
+      "Coding/Engineering mindset",
+      "Quantitative management"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.75,
+    "association_path": "Extremely strong correlation. The former compares supplements to code libraries, while the latter details how to use an engineering mindset (input parameters, algorithmic output) to precisely quantify and adjust the same supplements (creatine, protein powder). The latter is a concrete implementation and deepening of the former's metaphor."
+  },
+  {
+    "pair_a_id": "emotion_10",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Recovery/Adjustment"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.25,
+    "association_path": "The former is a sensory experience of physical relaxation (contrast baths), while the latter is a rational, data-driven supplement adjustment. Although both serve training goals, one is a passive recovery sensation and the other an actively calculated strategy, creating a disjointed context."
+  },
+  {
+    "pair_a_id": "behavior_02",
+    "pair_b_id": "behavior_05",
+    "shared_entities": [
+      "Training Status",
+      "Safety Confirmation"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both describe the mental and behavioral preparation mechanisms before entering a specific high-intensity training scenario: the former uses headphones to isolate ambient noise and enter a focused mode, while the latter involves checking gear and confirming protection to enter a safety mode, reflecting the ritualistic nature of professional athletes."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Fatigue Analysis",
+      "Injury Prevention"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Extending from equipment classification (racing shoes vs. training shoes) to data-driven load management, both point to the core goal of 'avoiding injuries and extending athletic longevity.' The mention of preventing injury recurrence in the latter serves as a deep logical supplement to the cautious shoe usage behavior described in the former."
+  },
+  {
+    "pair_a_id": "emotion_10",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "Sunday",
+      "Active Recovery",
+      "Routine Lifestyle"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "The timelines connect seamlessly (Sunday afternoon recovery vs. Sunday evening meal prep), together forming a complete loop for the athlete's weekend of 'physical and mental restoration plus preparation for the next week,' reflecting a highly disciplined lifestyle."
+  },
+  {
+    "pair_a_id": "emotion_06",
+    "pair_b_id": "multihop_07",
+    "shared_entities": [
+      "Persistent Training",
+      "Mental Pillar"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Moving from the micro-level of peer pressure (not wanting to let teammates down) to the macro-level of identity (the runner's belief), these two aspects complement each other internally and externally, jointly explaining the deep source of motivation that enables the subject to persist in training during moments of difficulty or laziness."
+  },
+  {
+    "pair_a_id": "behavior_03",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "Dietary Control",
+      "Muscle Recovery",
+      "Nutrition Management"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.6,
+    "association_path": "These represent the 'immediacy' (post-workout protein shake) and 'planning' (Sunday meal prep) aspects of nutritional intake, respectively. Together, they build a comprehensive sports nutrition support system serving the common goals of muscle recovery and body control."
+  },
+  {
+    "pair_a_id": "emotion_04",
+    "pair_b_id": "emotion_05",
+    "shared_entities": [
+      "Sense of Fulfillment",
+      "Self-Reward",
+      "Psychological Feedback"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "This showcases two different dimensions of positive feedback mechanisms: the former stems from external social recognition (family pride), while the latter arises from internal desire satisfaction (cheat meal). Together, they maintain the psychological balance required for long-term, arduous training."
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "multihop_07",
+    "shared_entities": [
+      "Training Habits",
+      "Identity"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "The former describes specific physical training locations and convenience, while the latter depicts abstract spiritual beliefs and the rehabilitation journey. Although both belong to the topic of training, one operates in the spatial dimension and the other in the temporal/spiritual dimension; thus, their direct correlation is weak and requires connection through the implicit concept of 'training continuity'."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [
+      "Psychological Compensation",
+      "Stress Relief",
+      "Pace Control"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.4,
+    "association_path": "This perfectly illustrates the psychological contract of 'hardship first, sweetness later': the former exchanges physical exhaustion for mental clarity (resolving work anxiety), while the latter exchanges grueling long runs for culinary enjoyment (resolving dietary guilt), demonstrating a highly consistent logical structure."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "multihop_11",
+    "shared_entities": [
+      "High Efficiency",
+      "Training Loop",
+      "PB Pursuit"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "The former pursues performance breakthroughs (PB) through equipment strategy, while the latter ensures training quality through full-process management (from morning wake-up to pre-sleep recovery). Combined, they demonstrate an advanced relationship evolving from 'single-point equipment optimization' to 'systematic efficiency optimization'."
+  },
+  {
+    "pair_a_id": "emotion_06",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Precise Control",
+      "Goal Orientation",
+      "Engineer Mindset"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.9,
+    "association_path": "The former is driven by emotional peer motivation to maintain pace, while the latter is driven by rational quantitative thinking to adjust load. Together, they portray the image of an engineer-runner who combines emotional drive with scientific methods, embodying the integration of soft and hard capabilities."
+  },
+  {
+    "pair_a_id": "multihop_09",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Training Discipline",
+      "Equipment/Diet Management",
+      "Performance Goals"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Both describe optimizing performance in specific scenarios (cheat meals/race day) through strict daily discipline (diet control/rotating running shoes), reflecting a highly consistent logic of self-discipline and causal chains."
+  },
+  {
+    "pair_a_id": "entity_10",
+    "pair_b_id": "multihop_04",
+    "shared_entities": [
+      "Recovery/Support Mechanisms"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "The former focuses on active recovery methods at the physiological level, while the latter addresses family support at the psychological and nutritional levels. Although both belong to a 'support system,' the significant difference in their dimensions (physical vs. psychological/social) makes the direct conversational transition feel slightly abrupt."
+  },
+  {
+    "pair_a_id": "multihop_07",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Identity",
+      "Quantitative Mindset",
+      "Goal Persistence"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Naturally transitions from the spiritual belief of a 'runner identity' to the execution-level 'engineer's quantitative mindset,' jointly constructing a complete character portrait of the protagonist achieving high-difficulty goals (rehabilitation/squatting) despite setbacks."
+  },
+  {
+    "pair_a_id": "behavior_04",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "Strava",
+      "Data Logging",
+      "Social Validation",
+      "Sense of Workout Completion"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.9,
+    "association_path": "Extremely high entity overlap. The former is the immediate data confirmation behavior after a workout, while the latter is an extension of this behavior (sharing and validation), forming a complete 'log-share-reinforce' behavioral loop."
+  },
+  {
+    "pair_a_id": "emotion_10",
+    "pair_b_id": "multihop_04",
+    "shared_entities": [
+      "Physical-Mental Recovery/Support"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.5,
+    "association_path": "The former describes the experience of physiological relaxation while alone, whereas the latter depicts a social support scenario involving family interaction. Although both involve 'relieving burdens,' the context jumps from personal introspection to family narrative without a direct logical transition."
+  },
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "emotion_01",
+    "shared_entities": [
+      "Running Training",
+      "Stress Regulation"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Shifts from regular social training (LSD) to personal cathartic training (HIIT) for coping with work stress, demonstrating the dual function of running in different life scenarios with coherent and complementary logic."
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "behavior_09",
+    "shared_entities": [
+      "Data/Discipline",
+      "Health Goals"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.2,
+    "association_path": "The former involves quantitative management of training data, while the latter concerns disciplinary management of sleep schedules. Although both fall under a 'rigorous lifestyle,' one is a methodological tool and the other a lifestyle habit, resulting in a moderate level of association."
+  },
+  {
+    "pair_a_id": "emotion_03",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [
+      "Anxiety Coping",
+      "Return to Rationality",
+      "Training Mechanisms"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.2,
+    "association_path": "The former describes cautious behavior driven by fear of injury, while the latter outlines a strategy to actively resolve anxiety using exercise mechanisms. Together, they explore the bidirectional regulatory relationship between 'negative emotions (fear/anxiety)' and 'training behavior.'"
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [
+      "Equipment/Tool Management",
+      "Training Discipline"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Extends from the precision of data logging (Excel/Garmin) to the meticulous management of physical equipment (rotating running shoes), jointly shaping the protagonist's image as a 'geek runner' who manages training like code."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "emotion_03",
+    "shared_entities": [
+      "Squat Training",
+      "Safety Protection",
+      "Fear/Caution"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Extremely strong causal and situational association. The former mentions needing Wang Qiang's protection when attempting heavy weights, while the latter explains the reason for such caution (memories of an ITBS injury), perfectly elucidating the psychological motivation behind 'seeking protection.'"
+  },
+  {
+    "pair_a_id": "multihop_06",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Both involve training safety and injury prevention (the former prevents fatigue recurrence, the latter prevents squat-related injuries). However, the former focuses on data-driven recovery strategies, while the latter emphasizes technical improvement through interpersonal support, lacking a direct entity or causal link."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "behavior_01",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "They share only the broad context of 'running training.' The former discusses equipment strategies, while the latter discusses morning rituals, with no specific entity overlap or logical progression."
+  },
+  {
+    "pair_a_id": "behavior_03",
+    "pair_b_id": "behavior_05",
+    "shared_entities": [
+      "2023 Injury Experience",
+      "Strength Training Scenario"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Strong association. Both are directly driven by the shared context of the '2023 injury': the former represents maximizing the recovery window post-injury, while the latter reflects a cautious attitude toward confirming training safety after the injury. Together, they form a behavioral loop of 'cautious training post-trauma.'"
+  },
+  {
+    "pair_a_id": "behavior_12",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Rigorous Systematic Thinking",
+      "Maximizing Body/Equipment Efficiency"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Conceptual analogy. The former compares supplements to code dependency libraries, while the latter compares equipment rotation to the rigor of code architecture. Both share the metaphorical logic of 'managing the body/equipment with a programmer's mindset,' but lack direct entity interaction."
+  },
+  {
+    "pair_a_id": "emotion_08",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "2023 Painful Memories"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Complementarity between emotion and behavior. The former provides family emotional support as a backbone, while the latter demonstrates muscle-memory behaviors formed by the fear of injury recurrence. Together, they sustain the protagonist's psychological resilience under high-pressure training."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "emotion_04",
+    "shared_entities": [
+      "Father Lin Jianguo",
+      "Marathon Achievements"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Causality and emotional feedback. The former (strict dietary control) is a necessary means to achieve the latter (marathon medals); the father's changing attitude toward the medals in the latter serves as the highest emotional reward for the self-discipline shown in the former, forming a 'effort-recognition' loop."
+  },
+  {
+    "pair_a_id": "emotion_04",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "Father Lin Jianguo",
+      "Healthy Diet Management"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Intersection of character and lifestyle. Both mention Father Lin Jianguo and dietary control (cheat meals vs. meal prep). The former depicts the father's reaction to the results, while the latter shows the protagonist's daily behavior to maintain those results, jointly portraying a self-disciplined life supported by family."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "multihop_07",
+    "shared_entities": [
+      "Nike Vaporfly 3",
+      "Asics Kayano 30",
+      "Morning Black Coffee",
+      "2023 Injury Setback"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Extremely high association. Pair B explicitly reuses the core equipment (Vaporfly/Kayano) and habits (black coffee) from Pair A, elevating Pair A's equipment strategy into the spiritual pillar and concrete carrier of identity in Pair B to overcome the '2023 training hiatus setback,' resulting in highly coherent storytelling."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [
+      "Wang Qiang"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Weak association. They share only the character 'Wang Qiang' (in Pair A) and the training scenario. Pair B focuses on psychological dietary compensation, creating a break in the logical flow; since Wang Qiang does not appear in Pair B, effective dialogue continuity cannot be formed."
+  },
+  {
+    "pair_a_id": "behavior_09",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Self-Discipline Spirit",
+      "Code/Work Pressure",
+      "Excel Data Analysis"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Thematic resonance. The former emphasizes schedule discipline to ensure muscle growth, while the latter highlights how peer pressure extends self-discipline into late-night data analysis. Together, they construct a portrait of the 'programmer-runner' seeking balance between high-pressure work and intense training; although there is no direct entity overlap, their spiritual core is highly consistent."
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Strength training",
+      "Running shoe rotation discipline"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Both involve training habits, but the former focuses on gym-based strength training locations and routines, while the latter emphasizes running shoe equipment management and race performance. The domain overlap is low, lacking a direct logical connection."
+  },
+  {
+    "pair_a_id": "emotion_08",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [
+      "Family support",
+      "Running shoe rotation"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.5,
+    "association_path": "The former describes emotional support from family, while the latter depicts rational equipment management behavior. The emotional dimension is disconnected from the execution dimension, with no shared entities or causal links."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "Wang Qiang",
+      "Garmin Forerunner 265"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Both belong to training scenarios; the former focuses on interpersonal assistance (spotting during squats), while the latter centers on data feedback (syncing running data). Although part of the same training loop, the topic shift is abrupt, lacking a natural transition."
+  },
+  {
+    "pair_a_id": "emotion_06",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Chen Yu",
+      "Running shoe rotation discipline"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "The former emphasizes psychological motivation driven by peer pressure, while the latter highlights long-term benefits from equipment strategy. Although both aim at performance improvement, one relies on immediate psychological factors and the other on long-term physical strategies, resulting in a weak association."
+  },
+  {
+    "pair_a_id": "behavior_02",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Shokz OpenRun",
+      "Garmin data"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Highly relevant. The former describes entering a focused training state through headphones (input/process), while the latter depicts scientific analysis and recovery using data post-training (output/feedback). Together, they form a complete 'focused training – data review' loop."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "emotion_05",
+    "shared_entities": [
+      "Right knee iliotibial band syndrome",
+      "Saturday cheat meal"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "The former recounts a cautious attitude stemming from injury lessons, while the latter describes a reward mechanism within dietary control. Although both reflect self-discipline, one is driven by fear from negative experiences and the other by satisfaction from positive feedback, resulting in inconsistent emotional tones."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "emotion_08",
+    "shared_entities": [
+      "Wang Qiang",
+      "Mother Zhang Hui"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.2,
+    "association_path": "Strong association. The former describes physical protection and technical support provided by a gym partner (Wang Qiang), while the latter depicts the emotional backing and sense of security offered by a family member (mother). Together, they construct a complete support system for the protagonist ('solid backing behind me'), combining social and family support."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "entity_12",
+    "shared_entities": [
+      "Bringing homemade lunch",
+      "Black coffee"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Highly relevant. These respectively describe the protagonist's strict self-disciplined habits in 'dietary control' and 'morning routine activation.' Together, they portray a runner with a regular lifestyle and strong execution ability, representing different facets of the same character profile."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "emotion_06",
+    "shared_entities": [
+      "Nike Vaporfly 3",
+      "Chen Yu"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "The former focuses on equipment strategy (race shoes vs. training shoes), while the latter centers on psychological dynamics during running (peer pressure). Although both occur in running contexts, the topic abruptly shifts from 'objects' to 'people/psychology,' lacking a direct logical chain."
+  },
+  {
+    "pair_a_id": "multihop_03",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Chen Yu",
+      "Running shoe rotation discipline"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Strong association. Both demonstrate the protagonist's mindset of transferring principles from running (peer supervision, equipment care) to other domains (calmness at work, rigor in coding). Together, they embody the deeper theme of 'running philosophy guiding life and work.'"
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "emotion_04",
+    "shared_entities": [
+      "Strength Training",
+      "Family Emotions"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.25,
+    "association_path": "Both involve fitness scenarios (strength training vs. marathon/deadlift), but their focuses are entirely different: the former concerns post-work gym locations and plans, while the latter centers on family relationships and emotional achievements. Lacking direct intersections in characters, time, or location, the logical connection is weak."
+  },
+  {
+    "pair_a_id": "entity_11",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [
+      "Father Lin Jianguo",
+      "Training Technique/Confidence"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "A weak connection is established through the shared character 'Father Lin Jianguo.' Pair A narrates the origin of the runner's identity, while Pair B describes how refined strength training techniques benefit the family (guiding the father). Although the character overlaps, the event trajectories (marathon turning point vs. squat protection) belong to different narrative lines, resulting in moderate relevance."
+  },
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "entity_03",
+    "shared_entities": [
+      "Running Training",
+      "Gear/Scenarios"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.0,
+    "association_path": "Highly relevant running themes. Pair A describes the setting and partners for daily LSD training, while Pair B details running shoes used for training and races. In casual conversation, transitioning naturally from discussing training habits to gear selection is logical and fluid, representing different facets of the same lifestyle scenario."
+  },
+  {
+    "pair_a_id": "behavior_11",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [
+      "Training Sense of Achievement",
+      "Technical Refinement"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Both involve positive feedback from training (social recognition vs. technical confidence), but in different domains (sharing running data vs. strength training safety). Lacking specific entity overlap, the topic shift is significant, resulting in average coherence."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "multihop_11",
+    "shared_entities": [
+      "Lin Jianguo",
+      "Daily Routine Loop"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.5,
+    "association_path": "A faint connection exists solely through the character 'Lin Jianguo.' Pair A focuses on family diet and the father's attitude, while Pair B centers on personal time management from morning coffee to evening workouts. The vast difference in thematic content makes forming a natural conversational flow difficult."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "entity_08",
+    "shared_entities": [
+      "Nutrition/Recovery",
+      "Data Logging"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.25,
+    "association_path": "Thematically transitions from 'dietary nutrition intake' (Pair A) to 'training data logging' (Pair B), aligning with the logic of fitness enthusiasts focusing on 'eating and training.' Although there is no entity overlap, these are adjacent topics within the same semantic field, offering a degree of conversational coherence."
+  },
+  {
+    "pair_a_id": "emotion_08",
+    "pair_b_id": "emotion_09",
+    "shared_entities": [
+      "Mother Zhang Hui",
+      "Family vs. Personal Order"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 3.75,
+    "association_path": "An excellent contrast and complement. Pair A describes emotional support from the mother (external) via stewed beef, while Pair B depicts a sense of order from the self (internal) through Excel logging. Together, they construct the protagonist's state of 'body-mind balance.' Sharing the character 'Zhang Hui,' the emotional logic is extremely smooth."
+  },
+  {
+    "pair_a_id": "multihop_10",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Engineering Mindset",
+      "Gear/Data Quantification",
+      "Strava/Excel"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.25,
+    "association_path": "Highly consistent theme: managing sports with an engineering mindset. Pair A mentions treating gear like code, while Pair B elaborates on viewing calories and load as algorithmic parameters. Sharing concepts like 'quantitative thinking' and 'Excel/Strava,' the logic is tight, representing different expressions of the same deep-seated values."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [
+      "Self-Discipline",
+      "Reward Mechanism"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 3.75,
+    "association_path": "A perfect parallel structure. Pair A discusses restraint and rewards in diet (cheat meals), while Pair B addresses restraint and specialization in gear (race shoes). Together, they embody the protagonist's lifestyle of 'delayed gratification' and 'strict discipline,' making the topic transition natural and profound."
+  },
+  {
+    "pair_a_id": "emotion_12",
+    "pair_b_id": "multihop_07",
+    "shared_entities": [
+      "6:30 AM",
+      "Black Coffee",
+      "Runner Identity"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Extremely strong entity and semantic overlap. Pair B directly explains the deep spiritual motivation behind the behavior described in Pair A ('drinking black coffee at 6:30 AM'), stemming from the identity formed at the 2021 Hangzhou Marathon and the experience of overcoming injury. Pair B serves as the backstory and causal explanation for Pair A, achieving perfect coherence."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "Long-distance training",
+      "Cheat meals/Reward mechanisms"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Together, they form a complete feedback loop for runners: Pair A describes the physiological cycle of fueling for long-distance training through strict dietary control and scheduling cheat meals, while Pair B depicts the behavior of gaining psychological validation through social sharing after completing a long run. Both converge on the core event of 'long-distance training,' reflecting a dual mind-body training feedback mechanism."
+  },
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "multihop_02",
+    "shared_entities": [
+      "Long Slow Distance (LSD) runs",
+      "Saturday training"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.8,
+    "association_path": "Both involve 'LSD runs' as a core training method. Pair A focuses on the details of companion LSD sessions on Tuesdays and Thursdays, whereas Pair B highlights Saturday LSD runs as part of race gear testing and energy compensation strategies. Although the training type is identical, the timing (Tue/Thu vs. Sat) and focus (peer supervision vs. gear/diet strategy) differ, resulting in a moderate association."
+  },
+  {
+    "pair_a_id": "entity_10",
+    "pair_b_id": "emotion_11",
+    "shared_entities": [
+      "Nike Vaporfly 3"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.5,
+    "association_path": "Low association. Pair A focuses on passive recovery methods on Sundays (massage guns, contrast baths), while Pair B centers on the psychological state when wearing specific racing shoes (Nike Vaporfly 3) on race day. Apart from both relating to running, there is no direct intersection of events or logic."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "Sunday",
+      "Health/Recovery philosophy"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "The two are weakly linked through the timeframe of 'Sunday,' but the nature of the behaviors differs. Pair A discusses a shift in understanding the importance of 'recovery' after an injury-induced training halt (theory/history), while Pair B describes the specific practice of 'meal prepping' on Sunday evening. Together, they reflect a runner's emphasis on health management, though there is no direct causality or entity overlap."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Injury prevention",
+      "2023 injury context"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Strong logical connection. Pair A explicitly mentions the iliotibial band syndrome suffered in 2023 and the resulting cautious attitude; Pair B describes specific post-run relaxation exercises targeting the iliotibial band, directly citing the fear that 'the 2023 injury might return.' The behavior in Pair B is a direct execution of the mindset shift described in Pair A."
+  },
+  {
+    "pair_a_id": "entity_11",
+    "pair_b_id": "multihop_11",
+    "shared_entities": [
+      "None"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 1,
+      "association_reasonability": 1,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.0,
+    "association_path": "Almost no association. Pair A recounts the identity shift brought about by the first marathon in 2021 (psychological/historical), while Pair B describes a daily time-management loop from morning coffee to evening relaxation (routine process). The two share no intersection in entities, timing, or themes."
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Post-training routine"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.3,
+    "association_path": "These describe different stages of the training cycle: Pair A covers the recording and analysis of training data (quantitative feedback), while Pair B addresses post-workout physical recovery and injury prevention (physiological feedback). Although both belong to a scientific training system, they lack direct entity overlap or strong logical derivation."
+  },
+  {
+    "pair_a_id": "emotion_02",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "Strava",
+      "Breaking a Personal Best (PB)",
+      "Social validation"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Extremely high association. Pair A describes the psychological impulse to check in on Strava to gain social validation when breaking a PB, while Pair B details the specific behavior of screenshotting Strava data to share on WeChat Moments to reinforce one's identity. Both align closely in terms of the triggering event (breaking a PB), platform (Strava), motivation (social validation), and behavioral logic, acting as cause-and-effect or two sides of the same coin."
+  },
+  {
+    "pair_a_id": "behavior_01",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "None"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.5,
+    "association_path": "Weak association. Pair A refers to a morning kickoff routine (black coffee/core activation), while Pair B involves social sharing behavior after training. Both merely belong to the set of daily habits of a runner, lacking direct event connections or logical dependency."
+  },
+  {
+    "pair_a_id": "multihop_03",
+    "pair_b_id": "multihop_04",
+    "shared_entities": [
+      "None"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 1,
+      "association_reasonability": 1,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.0,
+    "association_path": "No association. Pair A discusses the positive transfer of running peer pressure to work and self-discipline, while Pair B covers how family support and gym partners facilitate breakthroughs in strength training. The two involve entirely different people, settings (track vs. gym/home), and sports disciplines (running vs. strength), with independent logical chains."
+  }
+]

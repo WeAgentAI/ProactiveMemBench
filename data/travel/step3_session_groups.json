@@ -1,0 +1,244 @@
+{
+  "sessions": [
+    {
+      "session_id": 1,
+      "timestamp_range": "2024-03-01 ~ 2024-03-03",
+      "assigned_pairs": [
+        "time_01",
+        "entity_01",
+        "behavior_01",
+        "multihop_09"
+      ],
+      "session_theme": "Kyoto Memories and Solo Confidence",
+      "conversation_seed": "Browsing Kyoto travelogues on Xiaohongshu reminded me of my solo trip there in 2018, the most confident period before my job transfer."
+    },
+    {
+      "session_id": 2,
+      "timestamp_range": "2024-03-09 ~ 2024-03-11",
+      "assigned_pairs": [
+        "time_02",
+        "entity_04",
+        "emotion_02",
+        "behavior_10"
+      ],
+      "session_theme": "Roman History and Family Bonds",
+      "conversation_seed": "While learning Italian on Duolingo, I recalled the photo my father and I took at the Colosseum in Rome; the awe I felt for those ancient ruins remains unforgettable."
+    },
+    {
+      "session_id": 3,
+      "timestamp_range": "2024-03-17 ~ 2024-03-19",
+      "assigned_pairs": [
+        "time_03",
+        "behavior_03",
+        "multihop_07",
+        "emotion_11"
+      ],
+      "session_theme": "Photography Gear and Solace in Solitude",
+      "conversation_seed": "While organizing photos from my Sony A7C II, I saw the lanterns of Hoi An and suddenly remembered the cold medicine my mother sent when I was sick—a moment that felt both lonely and warm."
+    },
+    {
+      "session_id": 4,
+      "timestamp_range": "2024-03-25 ~ 2024-03-27",
+      "assigned_pairs": [
+        "time_04",
+        "emotion_09",
+        "behavior_12",
+        "multihop_05"
+      ],
+      "session_theme": "Discount Flights and Polar Dreams",
+      "conversation_seed": "Scrolling through discount flights to the Norwegian fjords on a Friday night made Antarctica and Peru on my Bucket List feel within reach; the aurora Old K mentioned seems right before my eyes."
+    },
+    {
+      "session_id": 5,
+      "timestamp_range": "2024-04-02 ~ 2024-04-04",
+      "assigned_pairs": [
+        "time_05",
+        "entity_02",
+        "emotion_06",
+        "multihop_02"
+      ],
+      "session_theme": "Qinghai-Tibet Railway and Family Travel",
+      "conversation_seed": "Checking train schedules during the Spring Festival reminded me of my father; later, taking my parents to Universal Studios Singapore healed my past confusion with their joyful expressions."
+    },
+    {
+      "session_id": 6,
+      "timestamp_range": "2024-04-10 ~ 2024-04-12",
+      "assigned_pairs": [
+        "time_06",
+        "entity_06",
+        "multihop_08",
+        "behavior_07"
+      ],
+      "session_theme": "Zhang Wei's Travel Planning Techniques",
+      "conversation_seed": "Zhang Wei's Excel itinerary for New Zealand and Switzerland was stunning, especially the details from Interlaken to Jungfrau; her ability to uncover hidden gems is worth learning."
+    },
+    {
+      "session_id": 7,
+      "timestamp_range": "2024-04-18 ~ 2024-04-20",
+      "assigned_pairs": [
+        "time_07",
+        "entity_05",
+        "emotion_08",
+        "behavior_04"
+      ],
+      "session_theme": "Jiangnan Getaways and Thai Night Markets",
+      "conversation_seed": "After a tiring weekend exploring ancient towns in the Jiangnan region, I recalled the joy of eating fried kway teow with Lin Yue at the Chiang Mai night market; that vibrant atmosphere is something cafes just can't offer."
+    },
+    {
+      "session_id": 8,
+      "timestamp_range": "2024-04-26 ~ 2024-04-28",
+      "assigned_pairs": [
+        "time_08",
+        "emotion_12",
+        "behavior_02",
+        "multihop_03"
+      ],
+      "session_theme": "Work Anniversary and Glacier Trekking",
+      "conversation_seed": "On my work anniversary, I missed the excitement of glacier trekking in Iceland with A Jie; it was my most liberating moment after transferring roles in 2021, and driving around Reykjavik felt wonderful."
+    },
+    {
+      "session_id": 9,
+      "timestamp_range": "2024-05-04 ~ 2024-05-06",
+      "assigned_pairs": [
+        "time_09",
+        "entity_09",
+        "emotion_04",
+        "behavior_06"
+      ],
+      "session_theme": "Singles' Day Shopping and Care from Abroad",
+      "conversation_seed": "I bought a camera lens during the Singles' Day sale, but it reminded me of when I fell ill in Hoi An and Chen Xiulan specially delivered cold medicine and pickled vegetables to me—a friendship more precious than any gift."
+    },
+    {
+      "session_id": 10,
+      "timestamp_range": "2024-05-12 ~ 2024-05-14",
+      "assigned_pairs": [
+        "time_10",
+        "entity_03",
+        "emotion_03",
+        "behavior_11"
+      ],
+      "session_theme": "Chasing Auroras and Extreme Challenges",
+      "conversation_seed": "Talking with Old K about the aurora in Norway, my mind drifted to Queenstown in New Zealand; the scenes of A Jie taking me skydiving and glacier trekking are vivid in my memory—that was true adventure."
+    },
+    {
+      "session_id": 11,
+      "timestamp_range": "2024-05-20 ~ 2024-05-22",
+      "assigned_pairs": [
+        "time_11",
+        "entity_08",
+        "emotion_10",
+        "behavior_05"
+      ],
+      "session_theme": "Museum Tours and Art Collecting",
+      "conversation_seed": "Under Old K's guidance at the Uffizi Gallery in Florence, I fell in love with art; now, as Zhang Wei suggested, I collect fridge magnets and postcards on every trip as souvenirs."
+    },
+    {
+      "session_id": 12,
+      "timestamp_range": "2024-05-28 ~ 2024-05-30",
+      "assigned_pairs": [
+        "time_12",
+        "behavior_09",
+        "entity_10",
+        "multihop_10"
+      ],
+      "session_theme": "Travel Souvenirs and Content Creation",
+      "conversation_seed": "Sorting through travel souvenirs gifted by friends sparked the inspiration to write a blog post about New Zealand and Iceland, while also reviewing how the lens I bought on Singles' Day performed under the aurora."
+    },
+    {
+      "session_id": 13,
+      "timestamp_range": "2024-06-05 ~ 2024-06-07",
+      "assigned_pairs": [
+        "entity_07",
+        "behavior_08",
+        "multihop_04",
+        "emotion_01"
+      ],
+      "session_theme": "Strolling in Penang and Homesickness",
+      "conversation_seed": "While city walking along the mural streets of George Town in Penang, I suddenly felt lonely and homesick, missing the coffee at a seaside guesthouse in Dali and Chen Xiulan's caring words."
+    },
+    {
+      "session_id": 14,
+      "timestamp_range": "2024-06-13 ~ 2024-06-15",
+      "assigned_pairs": [
+        "entity_11",
+        "behavior_07",
+        "multihop_11",
+        "emotion_05"
+      ],
+      "session_theme": "Paris Strolls and Longing for Snow-Capped Peaks",
+      "conversation_seed": "The cafe in Montmartre recommended by Zhang Wei was fantastic; this kind of city walk is so relaxing, making me long again for the snow-capped mountains of Interlaken and the aurora of Reykjavik."
+    },
+    {
+      "session_id": 15,
+      "timestamp_range": "2024-06-21 ~ 2024-06-23",
+      "assigned_pairs": [
+        "entity_12",
+        "emotion_03",
+        "behavior_10",
+        "multihop_06"
+      ],
+      "session_theme": "Fushimi Inari and Clashing Styles",
+      "conversation_seed": "Recalling my solitary prayer at Fushimi Inari Taisha, that sense of tranquility stood in stark contrast to the lively debate Lin Yue, Zhang Wei, and I had about conflicting travel styles at the Chiang Mai night market."
+    },
+    {
+      "session_id": 16,
+      "timestamp_range": "2024-06-29 ~ 2024-07-01",
+      "assigned_pairs": [
+        "multihop_01",
+        "emotion_07",
+        "behavior_04",
+        "time_01"
+      ],
+      "session_theme": "Work Stress and Healing Journeys",
+      "conversation_seed": "When work stress mounts, Zhang Wei always mentions Kamakura or Kyoto; I reminisce about drinking coffee at a seaside guesthouse in Japan in 2018 and those hidden hole-in-the-wall eateries tucked away in alleys."
+    },
+    {
+      "session_id": 17,
+      "timestamp_range": "2024-07-07 ~ 2024-07-09",
+      "assigned_pairs": [
+        "multihop_12",
+        "entity_02",
+        "behavior_05",
+        "emotion_06"
+      ],
+      "session_theme": "Family-Friendly Travel Plans",
+      "conversation_seed": "Planning to take my parents to Universal Studios Singapore next year; their happiness is what matters most. I remember buying some unique tableware as souvenirs last time, which they really loved."
+    },
+    {
+      "session_id": 18,
+      "timestamp_range": "2024-07-15 ~ 2024-07-17",
+      "assigned_pairs": [
+        "emotion_05",
+        "multihop_08",
+        "time_11",
+        "behavior_02"
+      ],
+      "session_theme": "Snow Peaks, Auroras, and the Beauty of Data",
+      "conversation_seed": "Looking at the Interlaken itinerary Zhang Wei planned in Excel, I marveled at how data can display beauty, just as shocking as snow peaks and auroras; next time I drive, I'll make sure to sit by the window."
+    },
+    {
+      "session_id": 19,
+      "timestamp_range": "2024-07-23 ~ 2024-07-25",
+      "assigned_pairs": [
+        "emotion_10",
+        "behavior_06",
+        "entity_04",
+        "time_02"
+      ],
+      "session_theme": "City of Art and Family Care",
+      "conversation_seed": "The artistic atmosphere of Florence is intoxicating; it reminds me of the cold medicine my parents sent when I was in Rome. No matter how far I travel, family care remains the warmest backdrop."
+    },
+    {
+      "session_id": 20,
+      "timestamp_range": "2024-08-01 ~ 2024-08-03",
+      "assigned_pairs": [
+        "time_08",
+        "emotion_12",
+        "behavior_11",
+        "multihop_03"
+      ],
+      "session_theme": "Reflecting on Role Transfer and the Spirit of Adventure",
+      "conversation_seed": "At this mid-year review, reflecting on the changes since my role transfer in 2021, I thank the version of myself that trekked glaciers in Iceland and went skydiving in New Zealand; may I always maintain a mindset of excitement and celebration."
+    }
+  ]
+}

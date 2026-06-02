@@ -1,0 +1,1180 @@
+[
+  {
+    "id": "time_01",
+    "type": "Time Trigger",
+    "time_pattern": "Weekday mornings at 7:30",
+    "music_entity": "BBC Radio 3 Classical Music Station",
+    "natural_expression": "Every morning at 7:30, I have breakfast while using BBC Radio 3 as background music; it has become my fixed ritual to start the workday.",
+    "involved_entities": [
+      "BBC Radio 3",
+      "Breakfast Time"
+    ]
+  },
+  {
+    "id": "time_02",
+    "type": "Time Trigger",
+    "time_pattern": "Commute (Metro Line 1)",
+    "music_entity": "City Pop Playlist / Minimalist Works",
+    "natural_expression": "When squeezing onto Metro Line 1, if I'm frustrated by endless revisions to today's proposal, I listen to Philip Glass's minimalist pieces to calm down; if I'm in a good mood, I switch to City Pop and sway along with the rhythm.",
+    "involved_entities": [
+      "Metro Line 1",
+      "City Pop",
+      "Minimalism"
+    ]
+  },
+  {
+    "id": "time_03",
+    "type": "Time Trigger",
+    "time_pattern": "Wednesday and Friday evenings, 20:00-21:30",
+    "music_entity": "Hanon Finger Exercises / Debussy's 'Clair de Lune'",
+    "natural_expression": "On Wednesday and Friday evenings, piano practice is non-negotiable: I start with half an hour of Hanon exercises to warm up, then grind away at Debussy's 'Clair de Lune.' Professor Zhang always says my technique is sufficient, but that hazy tonal quality still needs more polishing.",
+    "involved_entities": [
+      "Hanon",
+      "Debussy",
+      "'Clair de Lune'",
+      "Professor Zhang"
+    ]
+  },
+  {
+    "id": "time_04",
+    "type": "Time Trigger",
+    "time_pattern": "One weekend every two months",
+    "music_entity": "Chopin's 'Nocturnes' or Self-selected Pieces for Lesson Feedback",
+    "natural_expression": "Every two months, I have to visit Professor Zhang's home to 'get scolded' during my lesson feedback. Last time, when I played Chopin's 'Nocturnes,' I was criticized again for lacking emotional subtlety, so it seems I still have more reflecting to do.",
+    "involved_entities": [
+      "Professor Zhang",
+      "Chopin",
+      "'Nocturnes'"
+    ]
+  },
+  {
+    "id": "time_05",
+    "type": "Time Trigger",
+    "time_pattern": "Weekend afternoons",
+    "music_entity": "Vinyl Records from Hangzhou Local Independent Record Stores",
+    "natural_expression": "On weekend afternoons, my favorite activity is diving into the independent record stores tucked away in Hangzhou's alleys. Like Susu, I hunt for a few vinyl records, listening to see if any offer ambient music inspiration for my next architectural proposal.",
+    "involved_entities": [
+      "Independent Record Store",
+      "Susu",
+      "Vinyl Records"
+    ]
+  },
+  {
+    "id": "time_06",
+    "type": "Time Trigger",
+    "time_pattern": "Sunny weekend afternoons",
+    "music_entity": "Debussy's 'Reflections in the Water'",
+    "natural_expression": "Whenever the weather is nice by West Lake, I take my Bluetooth speaker to sit on a bench, listening to 'Reflections in the Water' while gazing at the real lake water. That synesthetic experience greatly aids my design work.",
+    "involved_entities": [
+      "West Lake",
+      "Debussy",
+      "'Reflections in the Water'"
+    ]
+  },
+  {
+    "id": "time_07",
+    "type": "Time Trigger",
+    "time_pattern": "Before project presentations",
+    "music_entity": "Ryuichi Sakamoto's 'Async'",
+    "natural_expression": "Before heading to the conference room to present proposals to clients, I always play a segment of Ryuichi Sakamoto's 'Async'. This atmosphere helps everyone calm down and enter the spatial rhythm we aim for.",
+    "involved_entities": [
+      "Ryuichi Sakamoto",
+      "'Async'",
+      "Company Conference Room"
+    ]
+  },
+  {
+    "id": "time_08",
+    "type": "Time Trigger",
+    "time_pattern": "During high work pressure or anxiety",
+    "music_entity": "Bach's 'The Well-Tempered Clavier' or works by Philip Glass",
+    "natural_expression": "Whenever rushing deadlines triggers an anxiety spike, I retreat to my study to play Bach's 'The Well-Tempered Clavier'. Its rigorous structure and repetitive melodies instantly calm me down.",
+    "involved_entities": [
+      "Bach",
+      "'The Well-Tempered Clavier'",
+      "Philip Glass",
+      "Study"
+    ]
+  },
+  {
+    "id": "time_09",
+    "type": "Time Trigger",
+    "time_pattern": "Occasional weekend nights",
+    "music_entity": "Indie band performances at MAO Livehouse",
+    "natural_expression": "Occasionally on weekend nights, I stand in the front row at MAO Livehouse to feel the bass vibrations of rock music like my cousin does. Although Lin Zihao and I often debate whether classical music is outdated, the energy of these live performances truly helps release stress.",
+    "involved_entities": [
+      "MAO Livehouse",
+      "Lin Zihao",
+      "Indie Bands"
+    ]
+  },
+  {
+    "id": "time_10",
+    "type": "Time Trigger",
+    "time_pattern": "When feeling nostalgic or missing family",
+    "music_entity": "Joe Hisaishi's 'Summer' or childhood piano practice recordings",
+    "natural_expression": "Sometimes when I miss my grandfather deeply, I dig out my childhood piano practice recordings or listen to Joe Hisaishi's 'Summer', recalling that summer when he told me the story behind 'Moon Reflected in the Second Spring'.",
+    "involved_entities": [
+      "Joe Hisaishi",
+      "'Summer'",
+      "Lin Jianguo",
+      "Erhu"
+    ]
+  },
+  {
+    "id": "time_11",
+    "type": "Time Trigger",
+    "time_pattern": "Inspiration strikes / Late night",
+    "music_entity": "Improvised piano composition / Mobile phone recording",
+    "natural_expression": "When architectural inspiration strikes me in my study late at night, I immediately improvise some dissonant chords on the piano and record them on my phone to use as material for future ambient music demos.",
+    "involved_entities": [
+      "Improvisation",
+      "Mobile phone recording",
+      "Ambient music"
+    ]
+  },
+  {
+    "id": "time_12",
+    "type": "Time Trigger",
+    "time_pattern": "During gatherings with roommate Susu",
+    "music_entity": "Vinyl record appreciation",
+    "natural_expression": "When Susu and I are drinking in our rental apartment, she picks the vinyl records from our collection while I share the stories behind the tracks; these are our most relaxing moments.",
+    "involved_entities": [
+      "Susu",
+      "Vinyl records",
+      "Rental apartment"
+    ]
+  },
+  {
+    "id": "entity_01",
+    "type": "Entity Trigger",
+    "core_entity": "Chopin's Nocturnes",
+    "related_entities": [
+      "Lin Jianguo",
+      "Erhu"
+    ],
+    "relation": "Character Association",
+    "natural_expression": "Although Chopin is a representative of Western Romanticism, every time I play his Nocturnes, I am reminded of the chanting quality of my grandfather playing the Erhu. In fact, that Eastern beauty of linear melody shares a similar effect with Chopin's ornamentation.",
+    "involved_entities": [
+      "Chopin",
+      "Nocturnes",
+      "Lin Jianguo",
+      "Erhu"
+    ]
+  },
+  {
+    "id": "entity_02",
+    "type": "Entity Trigger",
+    "core_entity": "Xinghai Upright Piano",
+    "related_entities": [
+      "Chen Xiuying"
+    ],
+    "relation": "Character Association",
+    "natural_expression": "The old Xinghai piano at home was bought by my mother through years of frugal saving while she worked at the textile factory. Although I now use a Yamaha U1 in my study, that Xinghai piano embodies her persistent belief that 'music can transform one's temperament,' serving as the heaviest cornerstone of my musical journey.",
+    "involved_entities": [
+      "Xinghai Upright Piano",
+      "Chen Xiuying",
+      "Yamaha U1"
+    ]
+  },
+  {
+    "id": "entity_03",
+    "type": "Entity Trigger",
+    "core_entity": "Electric Guitar",
+    "related_entities": [
+      "Lin Zihao"
+    ],
+    "relation": "Comparison",
+    "natural_expression": "My cousin Lin Zihao always feels that classical music is outdated, preferring his electric guitar and rock band. However, when we tried pairing my improvised piano accompaniment with his distorted riffs, the collision between classical harmony and modern noise unexpectedly created a sense of architectural space.",
+    "involved_entities": [
+      "Electric Guitar",
+      "Lin Zihao",
+      "Piano",
+      "Rock music"
+    ]
+  },
+  {
+    "id": "entity_04",
+    "type": "Entity Trigger",
+    "core_entity": "Debussy's \"Clair de Lune\"",
+    "related_entities": [
+      "Professor Zhang"
+    ],
+    "relation": "Evaluation",
+    "natural_expression": "Professor Zhang often criticizes my performance of Debussy's \"Clair de Lune,\" saying I have technique in abundance but lack emotion. He remarks that I resemble an architect obsessed with structural precision, forgetting that Impressionist music demands an elusive haziness and the art of leaving space.",
+    "involved_entities": [
+      "Debussy",
+      "\"Clair de Lune\"",
+      "Professor Zhang"
+    ]
+  },
+  {
+    "id": "entity_05",
+    "type": "Entity Trigger",
+    "core_entity": "Vinyl Records",
+    "related_entities": [
+      "Su Su"
+    ],
+    "relation": "Character Association",
+    "natural_expression": "Although Su Su doesn't understand music theory or play any instruments, she has exquisite taste in selecting vinyl records. She often uncovers obscure City Pop gems I've never noticed, compensating for the limitations in my auditory horizon as a conservatory-trained musician.",
+    "involved_entities": [
+      "Vinyl Records",
+      "Su Su",
+      "City Pop"
+    ]
+  },
+  {
+    "id": "entity_06",
+    "type": "Entity Trigger",
+    "core_entity": "Ryuichi Sakamoto's \"Async\"",
+    "related_entities": [
+      "Ah Jie"
+    ],
+    "relation": "Scene Association",
+    "natural_expression": "When my partner Ah Jie and I discuss spatial acoustics solutions, Ryuichi Sakamoto's \"Async\" serves as our common language. He often invites me to sample piano sounds for his white noise projects, allowing us to integrate this minimalist electronic texture into our architectural atmosphere designs.",
+    "involved_entities": [
+      "Ryuichi Sakamoto",
+      "\"Async\"",
+      "Ah Jie",
+      "White Noise"
+    ]
+  },
+  {
+    "id": "entity_07",
+    "type": "Entity Trigger",
+    "core_entity": "Joe Hisaishi Anime Soundtracks",
+    "related_entities": [
+      "Lin Jianguo",
+      "Childhood"
+    ],
+    "relation": "Evaluation",
+    "natural_expression": "Many feel Joe Hisaishi's music is too populist, but for me, his melodies conceal the same narrative quality my grandfather invoked when telling stories about \"Moon Reflected in the Second Spring.\" Especially \"Summer,\" which directly connects to the warmest channels of my childhood memories.",
+    "involved_entities": [
+      "Joe Hisaishi",
+      "Anime Soundtracks",
+      "Lin Jianguo",
+      "\"Moon Reflected in the Second Spring\""
+    ]
+  },
+  {
+    "id": "entity_08",
+    "type": "Entity Trigger",
+    "core_entity": "Bach's \"The Well-Tempered Clavier\"",
+    "related_entities": [
+      "Architectural Structure"
+    ],
+    "relation": "Comparison",
+    "natural_expression": "As an architect, I often compare Bach's \"The Well-Tempered Clavier\" to Gothic cathedrals in music. Its rigorous counterpoint and mathematical logic share the same sense of ordered beauty as the structural deductions I make when drafting blueprints, serving as my ultimate tranquilizer during moments of anxiety.",
+    "involved_entities": [
+      "Bach",
+      "\"The Well-Tempered Clavier\"",
+      "Architectural Structure"
+    ]
+  },
+  {
+    "id": "entity_09",
+    "type": "Entity Trigger",
+    "core_entity": "China Musicians Association Amateur Level 10 Certificate",
+    "related_entities": [
+      "Chen Xiuying",
+      "Children's Palace"
+    ],
+    "relation": "Person Binding",
+    "natural_expression": "That Amateur Level 10 Certificate is not only proof of my persistence from the Hangzhou Children's Palace through high school, but also the greatest pride of my mother, Chen Xiuying, a textile worker. It bears witness to the twenty years during which we, mother and daughter, supported each other on our musical journey.",
+    "involved_entities": [
+      "Amateur Level 10 Certificate",
+      "Chen Xiuying",
+      "Hangzhou Children's Palace"
+    ]
+  },
+  {
+    "id": "entity_10",
+    "type": "Entity Trigger",
+    "core_entity": "Philip Glass Minimalist Works",
+    "related_entities": [
+      "Modern Architectural Design"
+    ],
+    "relation": "Comparison",
+    "natural_expression": "Philip Glass's minimalist melodies, characterized by constant repetition with subtle variations, closely resemble the modern architectural facade designs I am exploring. Both construct grand spatial rhythms through the infinite replication and slight mutation of a single element.",
+    "involved_entities": [
+      "Philip Glass",
+      "Minimalism",
+      "Modern Architecture"
+    ]
+  },
+  {
+    "id": "entity_11",
+    "type": "Entity Trigger",
+    "core_entity": "\"Moon Reflected in the Second Spring\"",
+    "related_entities": [
+      "Lin Jianguo",
+      "Abing"
+    ],
+    "relation": "Person Binding",
+    "natural_expression": "Although my grandfather, Lin Jianguo, never professionally performed \"Moon Reflected in the Second Spring,\" the expression on his face when he told stories about Abing helped me understand the suffering and resilience behind this piece. This distinctly Chinese tragic aesthetic has profoundly influenced my understanding of emotional depth in music.",
+    "involved_entities": [
+      "\"Moon Reflected in the Second Spring\"",
+      "Lin Jianguo",
+      "Abing"
+    ]
+  },
+  {
+    "id": "entity_12",
+    "type": "Entity Trigger",
+    "core_entity": "Yamaha U1 Upright Piano",
+    "related_entities": [
+      "Home Study",
+      "Hi-Fi Speakers"
+    ],
+    "relation": "Scene Binding",
+    "natural_expression": "The Yamaha U1 in the corner of my study and the hi-fi speakers by the window create my private soundscape. This space serves both as a battlefield where I grind late into the night perfecting Debussy's tones, and as a sanctuary where I listen to symphonies, allowing architectural inspiration to resonate with music.",
+    "involved_entities": [
+      "Yamaha U1",
+      "Home Study",
+      "Hi-Fi Speakers"
+    ]
+  },
+  {
+    "id": "emotion_01",
+    "type": "Emotion Trigger",
+    "emotion": "Anxiety/High Stress",
+    "direction": "Emotion -> Music",
+    "music_behavior": "Playing Bach's \"The Well-Tempered Clavier\" or Philip Glass's minimalist works",
+    "natural_expression": "When rushing through drawings until my heart races and anxiety peaks, I retreat to my study to play Bach's \"The Well-Tempered Clavier.\" The airtight structure of its counterpoint, or the constantly repeating patterns in Philip Glass's music, acts like an architectural framework to support my scattered thoughts, instantly calming me down.",
+    "involved_entities": [
+      "Anxiety",
+      "Bach",
+      "\"The Well-Tempered Clavier\"",
+      "Philip Glass",
+      "Study"
+    ]
+  },
+  {
+    "id": "emotion_02",
+    "type": "Emotional Trigger",
+    "emotion": "Sadness/Loss",
+    "direction": "Emotion -> Music",
+    "music_behavior": "Listen to Chopin's Nocturnes or Rachmaninoff's slow movements",
+    "natural_expression": "If my proposal gets rejected by the client and I feel particularly disheartened, I won't force myself to cheer up. Instead, I'll put on my headphones and listen alone to Chopin's Nocturnes or Rachmaninoff's slow movements, allowing myself to immerse in that grand melancholy, letting tears and music vent together.",
+    "involved_entities": [
+      "Sadness",
+      "Chopin",
+      "Nocturnes",
+      "Rachmaninoff"
+    ]
+  },
+  {
+    "id": "emotion_03",
+    "type": "Emotional Trigger",
+    "emotion": "Inspiration/Excitement",
+    "direction": "Emotion -> Music",
+    "music_behavior": "Improvise on piano and record with mobile phone",
+    "natural_expression": "Whenever a brilliant architectural flow suddenly flashes in my mind and I'm too excited to sit still, I rush to the piano to strike some dissonant chords at random, trying to capture the rhythm of that epiphany. I immediately record it on my phone to serve as the core motif for later ambient music demos.",
+    "involved_entities": [
+      "Inspiration",
+      "Improvisation",
+      "Mobile Recording",
+      "Ambient Music"
+    ]
+  },
+  {
+    "id": "emotion_04",
+    "type": "Emotional Trigger",
+    "emotion": "Nostalgia/Longing",
+    "direction": "Emotion -> Music",
+    "music_behavior": "Listen to Joe Hisaishi's 'Summer' or browse childhood recordings",
+    "natural_expression": "When I miss my grandfather, Lin Jianguo, especially much, I dig out old recordings of myself practicing at the Children's Palace from my childhood, or loop Joe Hisaishi's 'Summer'. That melody always pulls me back to the summer when he played the erhu for me and told stories about 'Moon Reflected in the Second Spring'.",
+    "involved_entities": [
+      "Nostalgia",
+      "Joe Hisaishi",
+      "Summer",
+      "Lin Jianguo",
+      "Erhu"
+    ]
+  },
+  {
+    "id": "emotion_05",
+    "type": "Emotional Trigger",
+    "emotion": "Calm/Focus",
+    "direction": "Music -> Emotion",
+    "music_behavior": "Listen to Debussy's 'Clair de Lune' to enter a flow state",
+    "natural_expression": "Before starting to draw complex sectional views, I play Debussy's 'Clair de Lune' once. Its hazy timbre helps wash away distracting thoughts, allowing me to quickly enter a clear, focused flow state akin to 'reflections in water', making the pen in my hand move smoothly.",
+    "involved_entities": [
+      "Calm",
+      "Debussy",
+      "Clair de Lune",
+      "Architectural Design"
+    ]
+  },
+  {
+    "id": "emotion_06",
+    "type": "Emotional Trigger",
+    "emotion": "Loneliness/Alienation",
+    "direction": "Music -> Emotion",
+    "music_behavior": "Listen to Ryuichi Sakamoto's 'Async'",
+    "natural_expression": "When working late alone in the office and feeling a sense of alienation unique to the city, Ryuichi Sakamoto's 'Async' is my perfect companion. Those fragmented electronic sounds and white noise don't try to comfort me; instead, they make me feel that this loneliness itself is a spatial existence possessing its own beauty.",
+    "involved_entities": [
+      "Loneliness",
+      "Ryuichi Sakamoto",
+      "Async",
+      "White Noise"
+    ]
+  },
+  {
+    "id": "emotion_07",
+    "type": "Emotion Trigger",
+    "emotion": "Touched/Warmth",
+    "direction": "Music -> Emotion",
+    "music_behavior": "Duet with cousin Lin Zihao on piano and electric guitar",
+    "natural_expression": "Although my cousin Lin Zihao and I often debate the merits of classical versus rock, whenever we set aside our differences and pair my piano accompaniment with his distorted electric guitar riffs, the harmonious resonance that bridges generations and styles always moves me, reminding me of music's power to connect hearts.",
+    "involved_entities": [
+      "Touched",
+      "Lin Zihao",
+      "Piano",
+      "Electric Guitar",
+      "Rock Music"
+    ]
+  },
+  {
+    "id": "emotion_08",
+    "type": "Emotion Trigger",
+    "emotion": "Relaxed/Cozy",
+    "direction": "Music -> Emotion",
+    "music_behavior": "Listening to City Pop during commute",
+    "natural_expression": "On a Friday evening, squeezed into the crowds on Metro Line 1 after work, simply putting on my headphones and switching to a City Pop playlist transforms the cramped carriage into a flowing neon street. The upbeat basslines and urban-themed lyrics instantly fill me with an unparalleled sense of relaxation and coziness.",
+    "involved_entities": [
+      "Relaxed",
+      "City Pop",
+      "Metro Line 1",
+      "Commute"
+    ]
+  },
+  {
+    "id": "emotion_09",
+    "type": "Emotion Trigger",
+    "emotion": "Awe/Struck",
+    "direction": "Music -> Emotion",
+    "music_behavior": "Feeling the bass vibration at MAO Livehouse",
+    "natural_expression": "Standing in the front row at MAO Livehouse, when the drums and low-frequency bass from an indie band directly strike my chest, the physical vibration instills a deep sense of awe for the energy of sound. This primal impact is something I rarely experience in the refined setting of a classical concert hall.",
+    "involved_entities": [
+      "Awe",
+      "MAO Livehouse",
+      "Indie Band",
+      "Bass"
+    ]
+  },
+  {
+    "id": "emotion_10",
+    "type": "Emotion Trigger",
+    "emotion": "Determined/Confident",
+    "direction": "Music -> Emotion",
+    "music_behavior": "Recalling mother Chen Xiuying buying a Xinghai piano",
+    "natural_expression": "Whenever I hit a bottleneck in my design career and feel like giving up, remembering the silhouette of my mother, Chen Xiuying, saving every penny at the textile factory to buy that Xinghai upright piano fills me with a steadfast strength. It reminds me that both music and architecture require long-term persistence to truly transform one's character.",
+    "involved_entities": [
+      "Determined",
+      "Chen Xiuying",
+      "Xinghai Upright Piano",
+      "Textile Factory"
+    ]
+  },
+  {
+    "id": "emotion_11",
+    "type": "Emotion Trigger",
+    "emotion": "Synesthesia/Immersion",
+    "direction": "Music -> Emotion",
+    "music_behavior": "Listening to Debussy's 'Reflets dans l'eau' by West Lake",
+    "natural_expression": "Sitting on a bench by West Lake, watching the real water sparkle while listening to Debussy's 'Reflets dans l'eau,' vision and hearing perfectly overlap in this moment. This synesthetic experience helped me deeply understand how Impressionist music shapes the spatial atmosphere of architecture, much like light and shadow.",
+    "involved_entities": [
+      "Synesthesia",
+      "West Lake",
+      "Debussy",
+      "'Reflets dans l'eau'"
+    ]
+  },
+  {
+    "id": "emotion_12",
+    "type": "Emotion Trigger",
+    "emotion": "Satisfaction/Achievement",
+    "direction": "Music -> Emotion",
+    "music_behavior": "Performing an original composition live at an architecture exhibition",
+    "natural_expression": "Looking back at my master's graduation exhibition, I skipped the generic background music and instead performed my own piano piece, composed based on fluid lines, to accompany my architectural proposal. Seeing the spark in the eyes of the judges and the audience, that sense of achievement from the perfect fusion of architecture and music remains the most satisfying moment of my career.",
+    "involved_entities": [
+      "Satisfaction",
+      "Master's Graduation Exhibition",
+      "Improvisation",
+      "Fusion of Architecture and Music"
+    ]
+  },
+  {
+    "id": "behavior_01",
+    "type": "Behavioral Pattern Trigger",
+    "music_activity": "Listening to a classical music radio station while having breakfast in the morning",
+    "companion_behavior": "Reviewing the day's architectural drawings or browsing design websites",
+    "context": "Weekday mornings at 7:30, at the dining table at home",
+    "natural_expression": "Every morning at 7:30, I have a habit of eating a simple breakfast while using BBC Radio 3 as background sound, simultaneously flipping through the day's architectural drawings. This dual input of visual and auditory stimuli helps me establish a sense of rational order before I even step into the office.",
+    "involved_entities": [
+      "BBC Radio 3",
+      "Breakfast",
+      "Architectural Drawings",
+      "Sense of Order"
+    ]
+  },
+  {
+    "id": "behavior_02",
+    "type": "Behavioral Pattern Trigger",
+    "music_activity": "Wearing noise-canceling headphones to listen to music during the commute",
+    "companion_behavior": "Manually switching playlists based on work mood (Minimalism/City Pop)",
+    "context": "During the commute on Metro Line 1",
+    "natural_expression": "When squeezing onto Metro Line 1, my noise-canceling headphones serve as a barrier against the chaos. I switch playlists with the same precision as tuning architectural lighting: when I'm overwhelmed by revisions, I listen to Philip Glass's minimalism to 'noise-cancel' my stress; when I'm relaxed, I switch to City Pop to lighten my step.",
+    "involved_entities": [
+      "Noise-Canceling Headphones",
+      "Metro Line 1",
+      "Playlist Switching",
+      "Philip Glass",
+      "City Pop"
+    ]
+  },
+  {
+    "id": "behavior_03",
+    "type": "Behavioral Pattern Trigger",
+    "music_activity": "Piano practice on Wednesday and Friday evenings",
+    "companion_behavior": "Strictly performing Hanon finger exercises as a warm-up before refining specific pieces",
+    "context": "Home study, in front of a Yamaha U1 piano",
+    "natural_expression": "My piano practice sessions on Wednesday and Friday evenings are sacrosanct. I have an almost compulsive habit: I must play Hanon finger exercises for half an hour to fully warm up my fingers before I dare to touch the delicate tones in Debussy's 'Clair de Lune'. Otherwise, I feel I would be letting down Professor Zhang's teachings.",
+    "involved_entities": [
+      "Hanon Finger Exercises",
+      "Piano Practice",
+      "Yamaha U1",
+      "Debussy",
+      "Professor Zhang"
+    ]
+  },
+  {
+    "id": "behavior_04",
+    "type": "Behavioral Pattern Trigger",
+    "music_activity": "Playing ambient music before presenting a proposal to the client",
+    "companion_behavior": "Carefully selecting tracks and adjusting Bluetooth speaker volume to match the spatial feel",
+    "context": "Company conference room",
+    "natural_expression": "Before presenting a proposal to the client in the conference room, I always arrive ten minutes early to carefully select a track, such as Ryuichi Sakamoto's 'Async', and meticulously adjust the Bluetooth speaker's volume. This ensures the music acts like invisible soft furnishings, guiding the meeting's rhythm into the specific spatial atmosphere we desire.",
+    "involved_entities": [
+      "Proposal Presentation",
+      "Ryuichi Sakamoto",
+      "Bluetooth Speaker",
+      "Spatial Atmosphere",
+      "Conference Room"
+    ]
+  },
+  {
+    "id": "behavior_05",
+    "type": "Behavioral Pattern Trigger",
+    "music_activity": "Weekend visits to independent record stores",
+    "companion_behavior": "Listening to vinyl while jotting down ambient music cues suitable for architectural inspiration",
+    "context": "Local independent record stores in Hangzhou",
+    "natural_expression": "When I duck into an independent record store tucked away in a Hangzhou alley on a weekend afternoon, it's not just to hunt for the vinyl records Susu recommended. I also make it a habit to carry a small notebook, immediately noting down any distinctive City Pop or minimalist tracks I hear and the architectural spaces they might suit, building a future library of inspiration.",
+    "involved_entities": [
+      "Independent record stores",
+      "Vinyl records",
+      "Inspiration notes",
+      "Susu",
+      "Ambient music"
+    ]
+  },
+  {
+    "id": "behavior_06",
+    "type": "Behavioral Pattern Trigger",
+    "music_activity": "Listening to Debussy's 'Reflets dans l'eau' by West Lake",
+    "companion_behavior": "Carrying a portable Bluetooth speaker and gazing at the lake surface to seek synesthesia",
+    "context": "A bench by West Lake",
+    "natural_expression": "On weekends with good weather, I deliberately bring my portable Bluetooth speaker to a bench by West Lake. I play Debussy's 'Reflets dans l'eau' and do nothing else but stare at the shimmering real water, attempting to capture that Impressionist quality of light and shadow through the overlap of vision and sound, for use in my facade designs.",
+    "involved_entities": [
+      "West Lake",
+      "Portable Bluetooth speaker",
+      "Debussy",
+      "'Reflets dans l'eau'",
+      "Synesthesia"
+    ]
+  },
+  {
+    "id": "behavior_07",
+    "type": "Behavioral Pattern Trigger",
+    "music_activity": "Playing Bach's 'The Well-Tempered Clavier' when anxious",
+    "companion_behavior": "Turning off the study lights, keeping only the desk lamp, and focusing on the mechanical motion of the keys",
+    "context": "Late night, home study",
+    "natural_expression": "Whenever anxiety peaks during a drafting rush, I turn off the main lights in my study, leaving only a desk lamp on, and play Bach's 'The Well-Tempered Clavier' in the darkness. The ritual of focusing on the mechanical movement of my fingers under limited light, paired with the rigorous counterpoint, quickly pulls my thoughts from chaos back into order.",
+    "involved_entities": [
+      "Anxiety",
+      "Bach",
+      "'The Well-Tempered Clavier'",
+      "Study lighting",
+      "Sense of order"
+    ]
+  },
+  {
+    "id": "behavior_08",
+    "type": "Behavioral Pattern Trigger",
+    "music_activity": "Improvising when inspiration strikes",
+    "companion_behavior": "Immediately pulling out a phone to record and verbally noting architectural associations",
+    "context": "Late night, home study or office",
+    "natural_expression": "Whenever I improvise an interesting dissonant chord on the piano late at night, my muscle memory drives me to pull out my phone and record it a second before the melody fades. I immediately speak into the recording to capture the architectural circulations that just flashed through my mind, fearing that this fleeting inspiration might otherwise be lost.",
+    "involved_entities": [
+      "Surge of inspiration",
+      "Improvisation",
+      "Phone recording",
+      "Architectural circulation",
+      "Verbal notes"
+    ]
+  },
+  {
+    "id": "behavior_09",
+    "type": "Behavioral Pattern Trigger",
+    "music_activity": "Gathering with roommate Susu to listen to vinyl",
+    "companion_behavior": "Sipping drinks while explaining the background stories of the tracks",
+    "context": "Rental apartment living room",
+    "natural_expression": "When Susu and I drink and listen to vinyl in our rental apartment, we have a tacit division of labor: she is responsible for picking out those obscure gems from her collection, while I explain the composer gossip and historical context behind each track as we sip our drinks. This sharing of 'sound plus knowledge' is our most relaxing moment.",
+    "involved_entities": [
+      "Susu",
+      "Vinyl records",
+      "Drinking",
+      "Track background",
+      "Rental apartment"
+    ]
+  },
+  {
+    "id": "behavior_10",
+    "type": "Behavior Pattern Trigger",
+    "music_activity": "Watching a Livehouse performance",
+    "companion_behavior": "Standing in the front row to feel the bass vibrations and observe crowd dynamics",
+    "context": "MAO Livehouse",
+    "natural_expression": "When I occasionally visit MAO Livehouse to see indie bands, I never look for a seat. Instead, I insist on standing in the front row, not just to feel the bass vibrations of the rock music like my cousin Lin Zihao does, but also to observe how the crowd flows with the music. This often provides unexpected inspiration for my public space designs.",
+    "involved_entities": [
+      "MAO Livehouse",
+      "Indie bands",
+      "Bass vibrations",
+      "Crowd dynamics",
+      "Public space design"
+    ]
+  },
+  {
+    "id": "behavior_11",
+    "type": "Behavior Pattern Trigger",
+    "music_activity": "Listening to Joe Hisaishi's \"Summer\" when feeling nostalgic",
+    "companion_behavior": "Searching for and playing old piano practice recordings from childhood at the Children's Palace",
+    "context": "Home study or bedroom",
+    "natural_expression": "When I miss my grandfather Lin Jianguo deeply, I don't just listen to Joe Hisaishi's \"Summer\" online; I also dig out my old piano practice recordings from my time at the Hangzhou Children's Palace stored on my hard drive. Listening to those slightly immature yet passionate notes makes me feel as if I've returned to that summer when he played the erhu and told me stories.",
+    "involved_entities": [
+      "Nostalgia",
+      "Joe Hisaishi",
+      "\"Summer\"",
+      "Old recordings",
+      "Hangzhou Children's Palace",
+      "Lin Jianguo"
+    ]
+  },
+  {
+    "id": "behavior_12",
+    "type": "Behavior Pattern Trigger",
+    "music_activity": "Discussing spatial acoustics with colleague Ah Jie",
+    "companion_behavior": "Playing piano samples on the spot for his white noise project",
+    "context": "Company studio or recording corner",
+    "natural_expression": "When discussing spatial acoustic solutions with Ah Jie, we don't just talk theory. I habitually sit at the piano and improvise a few segments based on the atmosphere he wants for him to sample. Watching him process these piano tones into white noise in real time, this 'performance plus technology' collaboration model makes our designs much more practical.",
+    "involved_entities": [
+      "Ah Jie",
+      "Spatial acoustics",
+      "Piano sampling",
+      "White noise",
+      "Collaborative design"
+    ]
+  },
+  {
+    "id": "multihop_01",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Metro Line 1",
+      "City Pop",
+      "Su Su",
+      "Vinyl records"
+    ],
+    "hops": [
+      {
+        "from": "Metro Line 1",
+        "to": "City Pop",
+        "relation": "Playlist switched based on mood during commute",
+        "source_pair": "time_02"
+      },
+      {
+        "from": "City Pop",
+        "to": "Su Su",
+        "relation": "Type of hidden gems Su Su excels at selecting",
+        "source_pair": "entity_05"
+      },
+      {
+        "from": "Su Su",
+        "to": "Vinyl records",
+        "relation": "Medium jointly appreciated during gatherings",
+        "source_pair": "time_12"
+      }
+    ],
+    "fragments": [
+      "When squeezed into Metro Line 1, I often listen to City Pop to alleviate the irritation caused by the crowding.",
+      "Speaking of City Pop, I have Su Su to thank; she always manages to dig out out-of-print singles I've never heard from her vinyl collection."
+    ],
+    "proactive_trigger": "When the user mentions commuting or listening to music on the subway, associate it with Su Su's taste in vinyl collections.",
+    "involved_entities": [
+      "Metro Line 1",
+      "City Pop",
+      "Su Su",
+      "Vinyl records"
+    ]
+  },
+  {
+    "id": "multihop_02",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Anxiety",
+      "Bach's \"The Well-Tempered Clavier\"",
+      "Architectural structure",
+      "Modern architectural design"
+    ],
+    "hops": [
+      {
+        "from": "Anxiety",
+        "to": "Bach's \"The Well-Tempered Clavier\"",
+        "relation": "Repertoire played to calm the mind",
+        "source_pair": "emotion_01"
+      },
+      {
+        "from": "Bach's \"The Well-Tempered Clavier\"",
+        "to": "Architectural structure",
+        "relation": "Compared to Gothic cathedrals in music, sharing the same sense of order and beauty",
+        "source_pair": "entity_08"
+      },
+      {
+        "from": "Architectural structure",
+        "to": "Modern architectural design",
+        "relation": "Core work content of Xiaoyun as an architect",
+        "source_pair": "entity_10"
+      }
+    ],
+    "fragments": [
+      "Every time I get so anxious from rushing deadlines, I can only rely on playing Bach's \"The Well-Tempered Clavier\" to save me; its rigorous counterpoint is incredibly healing.",
+      "I feel Bach's music is essentially the auditory version of architectural structure; this sense of order is exactly what I pursue in modern architectural design."
+    ],
+    "proactive_trigger": "When the user expresses work stress or anxiety, associate it with their pursuit of architectural order and beauty.",
+    "involved_entities": [
+      "Anxiety",
+      "Bach's \"The Well-Tempered Clavier\"",
+      "Architectural structure",
+      "Modern architectural design"
+    ]
+  },
+  {
+    "id": "multihop_03",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Professor Zhang",
+      "Debussy's Clair de Lune",
+      "West Lake",
+      "Synesthesia"
+    ],
+    "hops": [
+      {
+        "from": "Professor Zhang",
+        "to": "Debussy's Clair de Lune",
+        "relation": "The piece criticized by Professor Zhang for lacking emotional depth in Xiaoyun's performance",
+        "source_pair": "time_03"
+      },
+      {
+        "from": "Debussy's Clair de Lune",
+        "to": "West Lake",
+        "relation": "Listening to similar stylistic pieces like Reflets dans l'eau by the lake to experience synesthesia",
+        "source_pair": "time_06"
+      },
+      {
+        "from": "West Lake",
+        "to": "Synesthesia",
+        "relation": "The experience gained through the overlap of visual and auditory senses by the lake",
+        "source_pair": "emotion_11"
+      }
+    ],
+    "fragments": [
+      "Professor Zhang always says my playing of Debussy's Clair de Lune feels too much like solving math problems, lacking a bit of that hazy atmosphere.",
+      "So now I often go to West Lake on weekends, listening to Debussy while watching the water, trying to rediscover that synesthesia where sight and sound merge. Maybe next time I'll finally satisfy him during my lesson."
+    ],
+    "proactive_trigger": "When the user mentions their mentor Professor Zhang or hitting a practice plateau, recall their experience seeking inspiration by West Lake.",
+    "involved_entities": [
+      "Professor Zhang",
+      "Debussy's Clair de Lune",
+      "West Lake",
+      "Synesthesia"
+    ]
+  },
+  {
+    "id": "multihop_04",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Lin Jianguo",
+      "Erhu",
+      "Chopin's Nocturnes",
+      "Eastern Linear Melody"
+    ],
+    "hops": [
+      {
+        "from": "Lin Jianguo",
+        "to": "Erhu",
+        "relation": "The instrument his grandfather excelled at playing in his youth",
+        "source_pair": "entity_02"
+      },
+      {
+        "from": "Erhu",
+        "to": "Chopin's Nocturnes",
+        "relation": "Comparing the singing quality of the Erhu with Chopin's ornamentation",
+        "source_pair": "entity_01"
+      },
+      {
+        "from": "Chopin's Nocturnes",
+        "to": "Eastern Linear Melody",
+        "relation": "The belief that Chopin's music contains the beauty of Eastern linear melody",
+        "source_pair": "entity_01"
+      }
+    ],
+    "fragments": [
+      "Watching my grandfather Lin Jianguo play the Erhu when I was a child remains my most beautiful memory of melody.",
+      "Strangely, whenever I play Chopin's Nocturnes now, I feel those ornamentations hide the unique beauty of Eastern linear melody characteristic of the Erhu. Maybe this is the enlightenment my grandfather gave me."
+    ],
+    "proactive_trigger": "When the user mentions their grandfather or traditional folk music, recall their unique Eastern interpretation of Western classical music.",
+    "involved_entities": [
+      "Lin Jianguo",
+      "Erhu",
+      "Chopin's Nocturnes",
+      "Eastern Linear Melody"
+    ]
+  },
+  {
+    "id": "multihop_05",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Chen Xiuying",
+      "Xinghai Upright Piano",
+      "Yamaha U1",
+      "Home Study"
+    ],
+    "hops": [
+      {
+        "from": "Chen Xiuying",
+        "to": "Xinghai Upright Piano",
+        "relation": "The first piano bought by her mother through great sacrifice",
+        "source_pair": "entity_02"
+      },
+      {
+        "from": "Xinghai Upright Piano",
+        "to": "Yamaha U1",
+        "relation": "A comparative iteration from the old piano to the current one",
+        "source_pair": "entity_02"
+      },
+      {
+        "from": "Yamaha U1",
+        "to": "Home Study",
+        "relation": "The current location where the Yamaha U1 is placed",
+        "source_pair": "entity_12"
+      }
+    ],
+    "fragments": [
+      "The Xinghai piano my mother, Chen Xiuying, gritted her teeth to buy at the textile factory years ago may no longer be played, but the perseverance behind it has stayed with me.",
+      "Although this Yamaha U1 in the corner of my study has a better tone, every time I sit here to practice, I still think of that old Xinghai."
+    ],
+    "proactive_trigger": "When the user mentions their mother or family support, recall the emotional weight behind their piano practice scene in the study.",
+    "involved_entities": [
+      "Chen Xiuying",
+      "Xinghai Upright Piano",
+      "Yamaha U1",
+      "Home Study"
+    ]
+  },
+  {
+    "id": "multihop_06",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Lin Zihao",
+      "Electric Guitar",
+      "Piano",
+      "Improvisation"
+    ],
+    "hops": [
+      {
+        "from": "Lin Zihao",
+        "to": "Electric Guitar",
+        "relation": "The instrument and rock style favored by his cousin",
+        "source_pair": "entity_03"
+      },
+      {
+        "from": "Electric Guitar",
+        "to": "Piano",
+        "relation": "The stylistic collision produced by ensemble playing of these two instruments",
+        "source_pair": "entity_03"
+      },
+      {
+        "from": "Piano",
+        "to": "Improvisation",
+        "relation": "Xiaoyun's act of providing improvised accompaniment on the piano",
+        "source_pair": "emotion_03"
+      }
+    ],
+    "fragments": [
+      "My cousin Lin Zihao is an electric guitar fanatic who always says classical music is too old-fashioned.",
+      "However, last time when he improvised a solo with distorted riffs and I followed with improvised piano accompaniment, the collision between noise and harmony unexpectedly sparked my inspiration, and I recorded a demo right on the spot."
+    ],
+    "proactive_trigger": "When the user mentions their cousin or rock music, recall their experience of cross-genre improvisational creation.",
+    "involved_entities": [
+      "Lin Zihao",
+      "Electric Guitar",
+      "Piano",
+      "Improvisation"
+    ]
+  },
+  {
+    "id": "multihop_07",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Ah Jie",
+      "Ryuichi Sakamoto's Async",
+      "Company Conference Room",
+      "Spatial Atmosphere"
+    ],
+    "hops": [
+      {
+        "from": "Ah Jie",
+        "to": "Ryuichi Sakamoto's Async",
+        "relation": "A shared language when discussing spatial acoustics with a colleague",
+        "source_pair": "entity_06"
+      },
+      {
+        "from": "Ryuichi Sakamoto's Async",
+        "to": "Company Conference Room",
+        "relation": "Playing this track before presentations to adjust the atmosphere",
+        "source_pair": "time_07"
+      },
+      {
+        "from": "Company Conference Room",
+        "to": "Spatial Atmosphere",
+        "relation": "Regulating the spatial rhythm of meetings through music",
+        "source_pair": "time_07"
+      }
+    ],
+    "fragments": [
+      "My partner Ah Jie and I are die-hard fans of Ryuichi Sakamoto's Async; this album is practically the background color of our work.",
+      "Every time before presenting a proposal to a client in the company conference room, I play this track to create that premium spatial atmosphere we aim for."
+    ],
+    "proactive_trigger": "When the user mentions colleague collaboration or project presentations, recall their musical approach to creating spatial atmosphere.",
+    "involved_entities": [
+      "Ah Jie",
+      "Ryuichi Sakamoto's Async",
+      "Company Conference Room",
+      "Spatial Atmosphere"
+    ]
+  },
+  {
+    "id": "multihop_08",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "MAO Livehouse",
+      "Indie Bands",
+      "Bass Vibrations",
+      "Public Space Design"
+    ],
+    "hops": [
+      {
+        "from": "MAO Livehouse",
+        "to": "Indie Bands",
+        "relation": "Venue and performers for live shows",
+        "source_pair": "time_09"
+      },
+      {
+        "from": "Indie Bands",
+        "to": "Bass Vibrations",
+        "relation": "Physical sound energy felt live on site",
+        "source_pair": "emotion_09"
+      },
+      {
+        "from": "Bass Vibrations",
+        "to": "Public Space Design",
+        "relation": "Observing crowd flow patterns amidst vibrations inspires design",
+        "source_pair": "behavior_10"
+      }
+    ],
+    "fragments": [
+      "I occasionally visit MAO Livehouse on weekends to watch indie bands, standing in the front row to feel those chest-pounding bass vibrations.",
+      "Actually, I'm observing how the crowd flows within these sound waves; this dynamic often provides unexpected inspiration for my public space designs."
+    ],
+    "proactive_trigger": "When users mention going to a Livehouse or watching a performance, associate this with their professional habit of transforming musical experiences into design inspiration.",
+    "involved_entities": [
+      "MAO Livehouse",
+      "Indie Bands",
+      "Bass Vibrations",
+      "Public Space Design"
+    ]
+  },
+  {
+    "id": "multihop_09",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Joe Hisaishi's \"Summer\"",
+      "Nostalgia",
+      "Hangzhou Children's Palace",
+      "Amateur Grade 10 Certificate"
+    ],
+    "hops": [
+      {
+        "from": "Joe Hisaishi's \"Summer\"",
+        "to": "Nostalgia",
+        "relation": "Track that triggers longing for grandfather",
+        "source_pair": "emotion_04"
+      },
+      {
+        "from": "Nostalgia",
+        "to": "Hangzhou Children's Palace",
+        "relation": "Recalling childhood days practicing piano at the Children's Palace",
+        "source_pair": "behavior_11"
+      },
+      {
+        "from": "Hangzhou Children's Palace",
+        "to": "Amateur Grade 10 Certificate",
+        "relation": "Proof of achievement gained through persistent study at the Children's Palace",
+        "source_pair": "entity_09"
+      }
+    ],
+    "fragments": [
+      "Whenever I hear Joe Hisaishi's \"Summer,\" a wave of nostalgia hits me, making me miss the days I spent practicing piano at the Hangzhou Children's Palace as a child.",
+      "Back then, I attended classes every week without fail, which eventually earned me that Amateur Grade 10 Certificate—a medal of honor shared between my mother and me."
+    ],
+    "proactive_trigger": "When users mention childhood memories or Joe Hisaishi, associate this with key milestones in their piano learning journey.",
+    "involved_entities": [
+      "Joe Hisaishi's \"Summer\"",
+      "Nostalgia",
+      "Hangzhou Children's Palace",
+      "Amateur Grade 10 Certificate"
+    ]
+  },
+  {
+    "id": "multihop_10",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Philip Glass",
+      "Minimalism",
+      "Modern Building Facades",
+      "Repetition"
+    ],
+    "hops": [
+      {
+        "from": "Philip Glass",
+        "to": "Minimalism",
+        "relation": "Representative musical style",
+        "source_pair": "time_02"
+      },
+      {
+        "from": "Minimalism",
+        "to": "Modern Building Facades",
+        "relation": "Analogy between musical style and building facade design",
+        "source_pair": "entity_10"
+      },
+      {
+        "from": "Modern Building Facades",
+        "to": "Repetition",
+        "relation": "Design technique constructing grandeur through the repetition of single elements",
+        "source_pair": "entity_10"
+      }
+    ],
+    "fragments": [
+      "When I'm stressed rushing drawings, Philip Glass's minimalism acts as my sedative.",
+      "Look at his melodies that constantly repeat with subtle variations; they closely resemble the modern building facade designs I'm working on, both relying on the repetition of elements to construct a grand rhythm."
+    ],
+    "proactive_trigger": "When users mention minimalist music or Philip Glass, associate this with the aesthetics of repetition in their architectural designs.",
+    "involved_entities": [
+      "Philip Glass",
+      "Minimalism",
+      "Modern Building Facades",
+      "Repetition"
+    ]
+  },
+  {
+    "id": "multihop_11",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Mobile Phone Recording",
+      "Improvisation",
+      "Ambient Music Demos",
+      "Ah Jie"
+    ],
+    "hops": [
+      {
+        "from": "Mobile Phone Recording",
+        "to": "Improvisation",
+        "relation": "Tool for capturing improvised inspiration",
+        "source_pair": "emotion_03"
+      },
+      {
+        "from": "Improvisation",
+        "to": "Ambient Music Demos",
+        "relation": "Improvised melodies developed into ambient music materials for architectural proposals",
+        "source_pair": "time_11"
+      },
+      {
+        "from": "Ambient Music Demos",
+        "to": "Ah Jie",
+        "relation": "Providing demos to sound designer colleague for further processing",
+        "source_pair": "behavior_12"
+      }
+    ],
+    "fragments": [
+      "When inspiration strikes late at night, I improvise a piece on the piano and immediately record it on my phone to save it.",
+      "These recordings later became the foundation for ambient music demos; I often send them to Ah Jie to process into white noise projects suitable for architectural spaces."
+    ],
+    "proactive_trigger": "When users mention recording inspiration or using mobile phone recordings, associate this with their collaboration workflow with their colleague Ah Jie.",
+    "involved_entities": [
+      "Mobile Phone Recording",
+      "Improvisation",
+      "Ambient Music Demos",
+      "Ah Jie"
+    ]
+  },
+  {
+    "id": "multihop_12",
+    "type": "Multi-hop Trigger",
+    "chain": [
+      "Textile Factory",
+      "Chen Xiuying",
+      "Determination",
+      "Master's Graduation Exhibition"
+    ],
+    "hops": [
+      {
+        "from": "Textile Factory",
+        "to": "Chen Xiuying",
+        "relation": "Mother's work background",
+        "source_pair": "entity_02"
+      },
+      {
+        "from": "Chen Xiuying",
+        "to": "Determination",
+        "relation": "Mother's story gives the user strength to persevere",
+        "source_pair": "emotion_10"
+      },
+      {
+        "from": "Determination",
+        "to": "Master's Graduation Exhibition",
+        "relation": "Achieving the fusion of music and architecture at the graduation exhibition with this determination",
+        "source_pair": "emotion_12"
+      }
+    ],
+    "fragments": [
+      "Thinking about how my mother, Chen Xiuying, saved every penny to buy a piano despite working in such an environment at the textile factory, I feel that no difficulty is insurmountable.",
+      "It was precisely this spirit of determination that supported me in boldly playing the piano myself to accompany the architectural display at my Master's graduation exhibition, completing that perfect fusion."
+    ],
+    "proactive_trigger": "When users mention family background or their mother, associate this with the spiritual drive behind the highlight moments of their career.",
+    "involved_entities": [
+      "Textile Factory",
+      "Chen Xiuying",
+      "Determination",
+      "Master's Graduation Exhibition"
+    ]
+  }
+]

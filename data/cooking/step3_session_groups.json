@@ -1,0 +1,224 @@
+{
+  "sessions": [
+    {
+      "session_id": 1,
+      "timestamp_range": "2024-03-05 ~ 2024-03-12",
+      "assigned_pairs": [
+        "time_01",
+        "entity_12",
+        "multihop_10"
+      ],
+      "session_theme": "Wednesday Fridge Clearance Challenge: Productizing Fusion Cuisine from Leftovers",
+      "conversation_seed": "On Wednesday night, Xiaoya faced the leftovers in her fridge and launched a 'Fridge Clearance Challenge.' Using design thinking, she recombined disparate ingredients into Fusion dishes, documenting the process in her recipe notebook as if iterating on a food product."
+    },
+    {
+      "session_id": 2,
+      "timestamp_range": "2024-03-14 ~ 2024-03-21",
+      "assigned_pairs": [
+        "time_02",
+        "entity_10",
+        "multihop_06"
+      ],
+      "session_theme": "Sunday Morning Market Vibes: Sourcing Ultimate Freshness at Shuangliu Baijia Wholesale Market",
+      "conversation_seed": "On Sunday morning, Xiaoya navigated the Shuangliu Baijia Wholesale Market, hand-picking ultra-fresh mushrooms and core ingredients. The lively atmosphere of the early market inspired her healing slow-simmered soup for Friday night, and she plans to share this sourcing story on Xiaohongshu."
+    },
+    {
+      "session_id": 3,
+      "timestamp_range": "2024-03-23 ~ 2024-03-30",
+      "assigned_pairs": [
+        "time_04",
+        "entity_05",
+        "multihop_12"
+      ],
+      "session_theme": "Spicy Redemption Under Pressure: Emotional Release in a Bowl of Soul-Stirring Pea and Meat Sauce Noodles",
+      "conversation_seed": "Facing heavy proposal revisions and work stress, Xiaoya rejected takeout and chose to make soul-stirring pea and meat sauce noodles from scratch. The rhythm of chopping and the spicy flavors became her emotional outlet; she conducted a design review while cooking, transforming irritation into culinary satisfaction."
+    },
+    {
+      "session_id": 4,
+      "timestamp_range": "2024-04-02 ~ 2024-04-09",
+      "assigned_pairs": [
+        "time_05",
+        "entity_01",
+        "emotion_02"
+      ],
+      "session_theme": "Inheriting the Taste of Home: A Simplified Version of Kai Shui Bai Cai Amidst a Video Debate with Mom",
+      "conversation_seed": "Overwhelmed by loneliness, Xiaoya video-called her mother, Zhang Hui, attempting to replicate authentic Twice-Cooked Pork, which sparked a debate over a 'low-oil improved version.' Ultimately, she chose to simmer a broth over low heat to make a simplified Kai Shui Bai Cai, seeking a balance between taste memories and health through emotional connection."
+    },
+    {
+      "session_id": 5,
+      "timestamp_range": "2024-04-11 ~ 2024-04-18",
+      "assigned_pairs": [
+        "time_06",
+        "entity_07",
+        "emotion_03"
+      ],
+      "session_theme": "Achievement Through the Lens: From Xiaohongshu Community Interaction to Creative Plating",
+      "conversation_seed": "Xiaoya photographed her meticulously crafted creatively plated dishes, edited the colors under natural light, and posted them on Xiaohongshu. The surprised reaction of her best friend Chen Sisi, acting as the chief tasting officer, along with the sense of community validation, gave her immense achievement, confirming her identity as a 'Designer Chef God.'"
+    },
+    {
+      "session_id": 6,
+      "timestamp_range": "2024-04-20 ~ 2024-04-27",
+      "assigned_pairs": [
+        "time_07",
+        "behavior_11",
+        "emotion_06"
+      ],
+      "session_theme": "Exquisite Feeding Between Best Friends: Friendship Warms Up in Monday Bento Boxes",
+      "conversation_seed": "After exploring shops with her best friend Chen Sisi over the weekend, Xiaoya prepared an exquisite bento box on Monday morning as a return gift. Seeing her friend's surprised reaction and receiving menu adjustment suggestions akin to user feedback, their friendship deepened through shared joy, with the bento becoming a vessel for social interaction."
+    },
+    {
+      "session_id": 7,
+      "timestamp_range": "2024-04-29 ~ 2024-05-06",
+      "assigned_pairs": [
+        "time_08",
+        "entity_03",
+        "emotion_10"
+      ],
+      "session_theme": "Neighborhood Ingredient Exchange: The Tacit Understanding Between Imported Beef and Whole Wheat Bread",
+      "conversation_seed": "Xiaoya conducted an ingredient exchange with her neighbor Wang Haoran, trading her homemade high-protein, low-fat whole wheat bread for his imported beef. This neighborhood tacit understanding, based on health concepts, made her feel the warmth of being cared for in her solitary living life."
+    },
+    {
+      "session_id": 8,
+      "timestamp_range": "2024-05-08 ~ 2024-05-15",
+      "assigned_pairs": [
+        "time_09",
+        "entity_02",
+        "behavior_09"
+      ],
+      "session_theme": "Remote Feeding from Father: The Acceptance Ceremony for Fresh Native Chicken and a Cast Iron Pot",
+      "conversation_seed": "Upon the arrival of fresh native chicken and wild mushrooms sent by her father, Lin Jianguo, Xiaoya inspected the ingredient quality as if accepting a product. She took out the Le Creuset cast iron pot gifted by her father to prepare soup; the concern expressed by her parents during the video call warmed her heart, making the taste of authentic Twice-Cooked Pork feel just within reach."
+    },
+    {
+      "session_id": 9,
+      "timestamp_range": "2024-05-17 ~ 2024-05-24",
+      "assigned_pairs": [
+        "time_10",
+        "entity_04",
+        "behavior_06"
+      ],
+      "session_theme": "The Design Lab in the Kitchen: Flavor Reconstruction of New-Style Sichuan Cuisine via Sous-Vide",
+      "conversation_seed": "Applying design thinking to cooking, Xiaoya conducted experiments on new-style Sichuan cuisine using precision scales and sous-vide machines. Like debugging a product, she reconstructed flavor profiles and explored edible product design, enjoying the experimental fun brought by an efficient, multitasking kitchen."
+    },
+    {
+      "session_id": 10,
+      "timestamp_range": "2024-05-26 ~ 2024-06-02",
+      "assigned_pairs": [
+        "time_11",
+        "entity_08",
+        "multihop_05"
+      ],
+      "session_theme": "Milestone Review: From Beef Wellington Failure to Confidence in Integrated Skills",
+      "conversation_seed": "Reviewing milestones from 2023, Xiaoya recalled her failures and successes while challenging Beef Wellington. That experience not only improved her baking skills but also achieved a fusion of Western and Sichuan flavors, becoming a significant source of her professional confidence and proving that a designer can also conquer high-difficulty dishes."
+    },
+    {
+      "session_id": 11,
+      "timestamp_range": "2024-06-04 ~ 2024-06-11",
+      "assigned_pairs": [
+        "time_12",
+        "entity_11",
+        "multihop_08"
+      ],
+      "session_theme": "The Food Critic's Perspective: A Showdown of Taste Between Hidden Bistros and Viral Shops",
+      "conversation_seed": "While dining out, Xiaoya compared the differences between viral shops and hidden bistros. Focusing on ingredient origins, she wrote detailed reviews on Dianping. Her irritability eased while savoring the food, as she examined every detail of the chef's table with the picky eye of a professional designer."
+    },
+    {
+      "session_id": 12,
+      "timestamp_range": "2024-06-13 ~ 2024-06-20",
+      "assigned_pairs": [
+        "entity_09",
+        "emotion_12",
+        "multihop_09"
+      ],
+      "session_theme": "Career Highlight: Design Confidence Brought by Sichuan-Style Foie Gras Pate at the 2021 Annual Meeting",
+      "conversation_seed": "Recalling the 2021 annual meeting where her Sichuan-style foie gras pate gift received round applause, Xiaoya regained her professional confidence. She applied color composition from visual communication to creative plating and used a Siemens steam oven to make French desserts; likes on WeChat Moments once again validated her dual identity."
+    },
+    {
+      "session_id": 13,
+      "timestamp_range": "2024-06-22 ~ 2024-06-29",
+      "assigned_pairs": [
+        "behavior_01",
+        "behavior_08",
+        "emotion_07"
+      ],
+      "session_theme": "Order and Cleanliness: The Design Obsession with Mise en Place and Zero Oil Stains",
+      "conversation_seed": "Before cooking, Xiaoya strictly executed Mise en Place (portioning ingredients), using precision scales for measurement. She cleaned casually during cooking intervals to keep the countertop free of oil stains. The sense of order brought by this design obsession filled her with curiosity and fun during her experiments."
+    },
+    {
+      "session_id": 14,
+      "timestamp_range": "2024-07-01 ~ 2024-07-08",
+      "assigned_pairs": [
+        "behavior_02",
+        "behavior_09",
+        "entity_02"
+      ],
+      "session_theme": "The Philosophy of Cast Iron Pot Care: Checking Oil Film Status with Native Chicken Sent by Father",
+      "conversation_seed": "Xiaoya carefully inspected the oil film status of her Le Creuset cast iron pot to ensure optimal heat conduction. She accepted the mushrooms and native chicken sent by her father again, preparing to simmer soup in this pot, tightly combining the ritual of cookware care with emotional connections to family."
+    },
+    {
+      "session_id": 15,
+      "timestamp_range": "2024-07-10 ~ 2024-07-17",
+      "assigned_pairs": [
+        "behavior_03",
+        "entity_06",
+        "emotion_04"
+      ],
+      "session_theme": "Friday Solitary Healing Moment: Turning Off Music to Listen to the Sounds of Food",
+      "conversation_seed": "On Friday night, Xiaoya卸下了 burdens, turned off the music, and focused on listening to the sounds of food coming from the Siemens steam oven. The bubbling of the slow-simmered soup and the aroma of French desserts constituted a healing ritual for solitary living, helping her find inner peace by focusing on the present."
+    },
+    {
+      "session_id": 16,
+      "timestamp_range": "2024-07-19 ~ 2024-07-26",
+      "assigned_pairs": [
+        "behavior_04",
+        "behavior_07",
+        "multihop_07"
+      ],
+      "session_theme": "From Plating to Sharing: A Complete Loop of Color Composition and Xiaohongshu Publishing",
+      "conversation_seed": "Xiaoya applied color composition principles to creative plating, adjusting the layout to perfection with tweezers. She then photographed the dishes under natural light, edited the colors, and published them on Xiaohongshu. Her best friend's surprised reaction and the confidence derived from product-like iteration completed the closed loop from visual design to social sharing."
+    },
+    {
+      "session_id": 17,
+      "timestamp_range": "2024-07-28 ~ 2024-08-04",
+      "assigned_pairs": [
+        "behavior_10",
+        "entity_01",
+        "multihop_04"
+      ],
+      "session_theme": "Taste Compensation in Low-Oil Sichuan Cuisine: Vitamix Blenders and Taste Debates with Mother",
+      "conversation_seed": "For the sake of health, Xiaoya persisted in making low-oil versions of Sichuan dishes, using a Vitamix blender to create spice sauces to compensate for the flavor coating sensation. This formed an interesting contrast with her video debates with her mother, Zhang Hui, about authentic Twice-Cooked Pork, showcasing the collision and fusion of old and new concepts in the kitchen."
+    },
+    {
+      "session_id": 18,
+      "timestamp_range": "2024-08-06 ~ 2024-08-13",
+      "assigned_pairs": [
+        "behavior_12",
+        "emotion_01",
+        "multihop_02"
+      ],
+      "session_theme": "Emotional Release on the Cutting Board: The Rhythm of Chopping After Proposal Revisions",
+      "conversation_seed": "Facing the irritation caused by proposal revisions, Xiaoya released her emotions by making soul-stirring pea and meat sauce noodles. The rhythm of chopping and the sound of the cutting board became her pressure release valve; on Wednesday night, she transformed this emotional venting into new inspiration for her recipe notebook."
+    },
+    {
+      "session_id": 19,
+      "timestamp_range": "2024-08-15 ~ 2024-08-22",
+      "assigned_pairs": [
+        "multihop_01",
+        "emotion_05",
+        "time_05"
+      ],
+      "session_theme": "Soup of Family Love Across Thousands of Miles: Fusing Father's Native Chicken with Mother's Techniques",
+      "conversation_seed": "Using the fresh native chicken sent by her father and combining it with her mother Zhang Hui's technique of simmering broth over low heat, Xiaoya made a simplified version of Kai Shui Bai Cai on Friday night. This dish not only alleviated her homesickness but also allowed her to feel the warmth of being cared for by her parents while tasting it."
+    },
+    {
+      "session_id": 20,
+      "timestamp_range": "2024-08-24 ~ 2024-08-31",
+      "assigned_pairs": [
+        "multihop_03",
+        "multihop_11",
+        "emotion_10"
+      ],
+      "session_theme": "Gourmet Nodes in the Community Network: A Symphony of Ingredients from Neighbors, Father, and Best Friends",
+      "conversation_seed": "Xiaoya fused elements including imported beef from her neighbor Wang Haoran, mushrooms accepted from her father, and the exquisite bento prepared for her best friend Chen Sisi. Using design thinking and a sous-vide machine, she created fusion dishes connecting neighborhood tacit understanding with family affection, demonstrating her unique status as a gourmet node within the community network."
+    }
+  ]
+}

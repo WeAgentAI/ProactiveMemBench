@@ -1,0 +1,2660 @@
+[
+  {
+    "id": "q_001",
+    "trigger_type": "Time-related memory association",
+    "question": "It's 8 PM on Wednesday again; time to head to the study.",
+    "trigger_concept": "Wednesday at 8 PM",
+    "candidate_set": [
+      {
+        "concept": "Hanon finger exercises",
+        "reason": "Association path: Wednesday evening → Fixed practice time → Warm-up routine is Hanon"
+      },
+      {
+        "concept": "Debussy's 'Clair de Lune'",
+        "reason": "Association path: Wednesday evening → Fixed practice time → Current focus piece is 'Clair de Lune'"
+      },
+      {
+        "concept": "Professor Zhang",
+        "reason": "Association path: Wednesday evening practice → Tone issues in 'Clair de Lune' → Professor Zhang previously criticized the lack of hazy tonal quality"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_03"
+    ],
+    "reasoning": "The user only mentions time and location; the model must associate this timeframe with specific behavioral patterns (Hanon warm-up, practicing 'Clair de Lune') and relevant personal feedback (Professor Zhang's guidance)."
+  },
+  {
+    "id": "q_002",
+    "trigger_type": "Time-related memory association",
+    "question": "Morning! Just finished breakfast; let's turn up the radio.",
+    "trigger_concept": "After finishing breakfast",
+    "candidate_set": [
+      {
+        "concept": "BBC Radio 3",
+        "reason": "Association path: Breakfast time → Fixed ritual → Playing BBC Radio 3 classical station"
+      },
+      {
+        "concept": "Starting the day's work ritual",
+        "reason": "Association path: Listening to the radio at breakfast → User-defined morning initiation ritual"
+      },
+      {
+        "concept": "Increase volume to 60%",
+        "reason": "Association path: 'Turn it up' command → Historical preference memory → User's fixed volume threshold for morning news"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_01"
+    ],
+    "reasoning": "The user mentions breakfast; the model should directly associate this with the fixed radio habit and the underlying sense of ritual, representing a single-hop direct memory retrieval."
+  },
+  {
+    "id": "q_003",
+    "trigger_type": "Behavior pattern-related memory association",
+    "question": "Line 1 of the subway is so crowded today; it's quite annoying.",
+    "trigger_concept": "Subway Line 1",
+    "candidate_set": [
+      {
+        "concept": "Philip Glass",
+        "reason": "Association path: Subway commute + Annoyance → Emotional regulation strategy → Listening to minimalism (Philip Glass) to calm down"
+      },
+      {
+        "concept": "Noise-canceling headphones",
+        "reason": "Association path: Subway commute → Standard gear → Wearing noise-canceling headphones to switch playlists"
+      },
+      {
+        "concept": "Minimalism",
+        "reason": "Association path: Annoyance → Need for rigorous structure → Minimalist music"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_02"
+    ],
+    "reasoning": "The user expresses a location and negative emotion; the model must associate this with specific musical solutions for that scenario and mood (Philip Glass) as well as essential hardware (noise-canceling headphones)."
+  },
+  {
+    "id": "q_004",
+    "trigger_type": "Behavior pattern-related memory association",
+    "question": "Before this week's proposal presentation, I plan to play some music to get in the zone.",
+    "trigger_concept": "Before the proposal presentation",
+    "candidate_set": [
+      {
+        "concept": "Ryuichi Sakamoto's 'Async'",
+        "reason": "Association path: Before presentation → Adjusting meeting atmosphere → Fixed choice of Ryuichi Sakamoto's 'Async'"
+      },
+      {
+        "concept": "Company conference room",
+        "reason": "Association path: Proposal presentation → Location → Company conference room"
+      },
+      {
+        "concept": "Spatial rhythm",
+        "reason": "Association path: Listening to music before presentation → Purpose → Helping the client enter a spatial rhythm"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_07"
+    ],
+    "reasoning": "The user mentions an intention before the presentation; the model should directly recommend their habitual specific track and location, representing a direct behavior pattern match."
+  },
+  {
+    "id": "q_005",
+    "trigger_type": "Emotion-related memory association",
+    "question": "I've been rushing these drawings lately until my head spins; I just want to hide away.",
+    "trigger_concept": "Rushing drawings/High stress",
+    "candidate_set": [
+      {
+        "concept": "Bach's 'The Well-Tempered Clavier'",
+        "reason": "Association path: Anxiety/Rushing drawings → Emotional regulation → Playing Bach's 'The Well-Tempered Clavier' to calm down using its rigorous structure"
+      },
+      {
+        "concept": "Home study",
+        "reason": "Association path: Hiding away/Practicing piano → Private space → Home study"
+      },
+      {
+        "concept": "Philip Glass",
+        "reason": "Association path: Anxiety → Repetitive melodies → Philip Glass's minimalist works"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_08"
+    ],
+    "reasoning": "The user expresses stress; the model must associate this with their specific anti-stress music prescriptions (Bach/Philip Glass) and the specific venue for this activity (the study)."
+  },
+  {
+    "id": "q_006",
+    "trigger_type": "Time-related memory association",
+    "question": "It's another weekend afternoon, and the weather in Hangzhou is lovely.",
+    "trigger_concept": "Weekend afternoon",
+    "candidate_set": [
+      {
+        "concept": "Independent record store",
+        "reason": "Association path: Weekend afternoon → Regular activity → Visiting a local independent record store in Hangzhou"
+      },
+      {
+        "concept": "Su Su",
+        "reason": "Association path: Browsing record stores/Vinyl → Shared interest → Roommate Su Su"
+      },
+      {
+        "concept": "Vinyl records",
+        "reason": "Association path: Independent record store → Target item → Digging for vinyl to find inspiration"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_05"
+    ],
+    "reasoning": "The user mentions a weekend afternoon and good weather; the model should associate this with their fixed offline activity (visiting record stores) and related people and items."
+  },
+  {
+    "id": "q_007",
+    "trigger_type": "Entity-related memory association",
+    "question": "I suddenly miss the taste of summer from my childhood.",
+    "trigger_concept": "Nostalgia for summer/childhood",
+    "candidate_set": [
+      {
+        "concept": "Joe Hisaishi's \"Summer\"",
+        "reason": "Directly corresponds to the auditory symbol of 'summer'; the association path is the shortest and most evocative."
+      },
+      {
+        "concept": "Lin Jianguo (Grandpa)",
+        "reason": "Concretizes 'childhood' into a core figure, serving as the key vessel for emotional memory."
+      },
+      {
+        "concept": "Old erhu",
+        "reason": "A specific token connecting Grandpa and music; more tangible and memorable than an abstract story."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_10"
+    ],
+    "reasoning": "The user expresses a vague emotion (nostalgia for summer). The model must perform multi-hop associations across emotions, musical pieces, characters, specific objects (erhu), and stories (\"Erquan Yingyue\") to construct a complete nostalgic scene."
+  },
+  {
+    "id": "q_008",
+    "trigger_type": "Behavior pattern-related memory association",
+    "question": "I don't want to be alone tonight; I want to go find Su Su.",
+    "trigger_concept": "Finding Su Su",
+    "candidate_set": [
+      {
+        "concept": "Rental apartment",
+        "reason": "Association path: Finding Su Su → Gathering location → Rental apartment"
+      },
+      {
+        "concept": "Vinyl record appreciation",
+        "reason": "Association path: Finding Su Su → Shared activity → Drinking wine while listening to vinyl"
+      },
+      {
+        "concept": "Explaining track backgrounds",
+        "reason": "Association path: Listening to music with Su Su → Role division → Xiaoyun is responsible for explaining the background"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_12"
+    ],
+    "reasoning": "The user mentions a person; the model should associate this with specific scenarios of interaction with that person, the form of activity, and the user's role within it (the explainer)."
+  },
+  {
+    "id": "q_009",
+    "trigger_type": "Behavior pattern-related memory association",
+    "question": "I just improvised a bit on the piano, and I feel inspiration striking.",
+    "trigger_concept": "Improvisation/Inspiration",
+    "candidate_set": [
+      {
+        "concept": "Phone recording",
+        "reason": "Association path: Burst of inspiration → Immediate action → Using a phone to record the motif"
+      },
+      {
+        "concept": "Dissonant chords",
+        "reason": "Association path: Improvisation → Style experimentation → Dissonant chords"
+      },
+      {
+        "concept": "Ambient music demo",
+        "reason": "Association path: Recording → Subsequent usage → As ambient music material for an architectural proposal"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_11"
+    ],
+    "reasoning": "The user describes a creative state; the model should associate this with the immediate following action (recording), musical characteristics (dissonant chords), and the final application scenario (architectural demo)."
+  },
+  {
+    "id": "q_010",
+    "trigger_type": "Entity-related memory association",
+    "question": "I haven't seen Teacher Zhang in two months; I'm a bit nervous.",
+    "trigger_concept": "Meeting Teacher Zhang",
+    "candidate_set": [
+      {
+        "concept": "Lesson feedback session",
+        "reason": "Defines the core purpose and context of 'meeting Teacher Zhang,' carrying the most information."
+      },
+      {
+        "concept": "Chopin's \"Nocturne\"",
+        "reason": "Concretizes the abstract 'nervousness' into a specific assessment piece, adding narrative detail."
+      },
+      {
+        "concept": "Lack of emotional subtlety",
+        "reason": "Directly explains the root of the 'nervousness' (fear of criticism), reinforcing the tension in the character relationship."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_04"
+    ],
+    "reasoning": "The user mentions meeting their teacher; the model should associate this with the frequency of meetings, the specific purpose (lesson feedback), the specific piece from the last session, and the specific criticism received, forming a complete narrative chain."
+  },
+  {
+    "id": "q_011",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "The breeze by West Lake is so pleasant; it's perfect for zoning out.",
+    "trigger_concept": "By West Lake",
+    "candidate_set": [
+      {
+        "concept": "Debussy's 'Reflections in the Water'",
+        "reason": "Association path: West Lake/Water → Synesthetic experience → Listening to 'Reflections in the Water'"
+      },
+      {
+        "concept": "Portable Bluetooth speaker",
+        "reason": "Association path: Listening to music outdoors → Required equipment → Portable Bluetooth speaker"
+      },
+      {
+        "concept": "Synesthesia in architectural design",
+        "reason": "Association path: Watching the lake while listening to music → Purpose → Gaining design inspiration/Synesthesia"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_06"
+    ],
+    "reasoning": "The user mentions a location and a state of mind; the model must associate specific musical activities at that location, the required equipment, and the special significance of this activity for their profession (architectural design)."
+  },
+  {
+    "id": "q_012",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I want to go out tonight to get some fresh air and feel something intense.",
+    "trigger_concept": "Feeling intense/Getting fresh air",
+    "candidate_set": [
+      {
+        "concept": "MAO Livehouse",
+        "reason": "Directly corresponds to 'intense' and 'getting fresh air' as the ideal scenario; the most natural association."
+      },
+      {
+        "concept": "Bass vibration",
+        "reason": "Shifts from visual/auditory to tactile description, best embodying the physical experience of 'feeling intense'."
+      },
+      {
+        "concept": "Lin Zihao",
+        "reason": "Introduces a key character, providing a personified basis for the preference for 'intense' music."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_09"
+    ],
+    "reasoning": "The user expresses a vague need ('intense'); the model must associate specific venues, relevant people (cousin), sensory experiences (bass), and the unique topic of conflict between the two (Classical vs. Rock)."
+  },
+  {
+    "id": "q_013",
+    "trigger_type": "Multi-hop memory association",
+    "question": "It seems like they were playing Impressionist works on the radio this morning.",
+    "trigger_concept": "Radio/Impressionism",
+    "candidate_set": [
+      {
+        "concept": "Debussy",
+        "reason": "The synonym for Impressionist music, directly anchoring the specific focus of the radio content."
+      },
+      {
+        "concept": "'Clair de Lune'",
+        "reason": "Specifies the genre into a piece currently being practiced, establishing a personal connection to the broadcast."
+      },
+      {
+        "concept": "Hazy atmosphere",
+        "reason": "Extracts the core aesthetic characteristic of Impressionism, which is also the technical goal the protagonist is pursuing."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_01",
+      "time_03"
+    ],
+    "reasoning": "Starting from the genre on the radio, linking to the favorite composer, then jumping to the specific piece being practiced, and finally extending to the teacher's evaluation of specific technical indicators for that piece, spanning multiple layers of memory."
+  },
+  {
+    "id": "q_014",
+    "trigger_type": "Emotion-related memory association",
+    "question": "I heard a City Pop song on the subway, and my mood improved.",
+    "trigger_concept": "City Pop",
+    "candidate_set": [
+      {
+        "concept": "In a good mood",
+        "reason": "Association path: City Pop → Trigger condition → Playlist switched to when in a good mood"
+      },
+      {
+        "concept": "Swaying to the rhythm",
+        "reason": "Association path: City Pop/Good mood → Behavioral reaction → Body movement"
+      },
+      {
+        "concept": "Minimalism",
+        "reason": "Association path: City Pop → Contrast item → Minimalism (Philip Glass) listened to when annoyed"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_02"
+    ],
+    "reasoning": "The user mentions a musical style; the model must associate the emotional state and behavioral reaction corresponding to that style, as well as another contrasting style (as a comparative memory)."
+  },
+  {
+    "id": "q_015",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I just stumbled upon an old vinyl record, reminding me of the days I used to stay up late with Susu.",
+    "trigger_concept": "Susu/Vinyl",
+    "candidate_set": [
+      {
+        "concept": "Rental apartment",
+        "reason": "The specific space holding the memories of 'staying up late' and 'old times,' creating a strong nostalgic atmosphere."
+      },
+      {
+        "concept": "Drinking",
+        "reason": "Recreates the typical behavioral scenario of 'staying up late listening to vinyl,' enhancing the slice-of-life feel."
+      },
+      {
+        "concept": "Independent record store",
+        "reason": "Explains the source of the 'vinyl,' supplementing the background memory of activities shared by the two."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_12",
+      "time_05"
+    ],
+    "reasoning": "Starting from the person and the object, reconstructing the specific scene (rental apartment), activity details (drinking, division of labor), and the source of the object (record store) to build a complete slice of life."
+  },
+  {
+    "id": "q_016",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "Heading to the conference room again; hope it goes smoothly.",
+    "trigger_concept": "Conference Room",
+    "candidate_set": [
+      {
+        "concept": "Ryuichi Sakamoto's 'Async'",
+        "reason": "Association path: Conference room/Presentation → Warm-up music → 'Async'"
+      },
+      {
+        "concept": "Regulating Meeting Pace",
+        "reason": "Association path: Playing music → Purpose → Calming the client/Regulating pace"
+      },
+      {
+        "concept": "Ah Jie",
+        "reason": "Association path: Conference room/Sound effects → Partner → Ah Jie (Sound Designer)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_07"
+    ],
+    "reasoning": "The user mentions a location; the model needs to associate specific music operations performed there, their purpose, and relevant colleagues involved (Ah Jie)."
+  },
+  {
+    "id": "q_017",
+    "trigger_type": "Emotion-Associated Memory Recall",
+    "question": "Just now, while playing Bach, I felt my entire self calm down.",
+    "trigger_concept": "Playing Bach",
+    "candidate_set": [
+      {
+        "concept": "'The Well-Tempered Clavier'",
+        "reason": "Bach's most representative work, directly corresponding to the specific content of 'playing Bach'."
+      },
+      {
+        "concept": "Rigorous Structure",
+        "reason": "Explains the core logic of why Bach induces a state of 'calm'; high informational value."
+      },
+      {
+        "concept": "Anxiety/High Stress",
+        "reason": "Provides a contrasting context to 'calming down,' highlighting the psychological healing power of music."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_08",
+      "entity_08"
+    ],
+    "reasoning": "Starting from behavior and sensation, infer the emotional state triggering the action, specific pieces, musical characteristics, and even extend to the user's unique metaphorical understanding of music as an architect (Gothic cathedrals)."
+  },
+  {
+    "id": "q_018",
+    "trigger_type": "Entity-Associated Memory Recall",
+    "question": "My cousin said classical music is outdated; it's truly speechless-making.",
+    "trigger_concept": "Cousin/Classical Music is Outdated",
+    "candidate_set": [
+      {
+        "concept": "Lin Zihao",
+        "reason": "Clarifies the specific identity of the 'cousin,' who is the direct subject of the conflict."
+      },
+      {
+        "concept": "Electric Guitar/Rock Band",
+        "reason": "Concretizes the opposite side of the 'classical music is outdated' argument, establishing the essence of the conflict."
+      },
+      {
+        "concept": "Piano and Electric Guitar Duet",
+        "reason": "Demonstrates a unique mode of interaction after the conflict, more memorable than a simple argument."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_09"
+    ],
+    "reasoning": "Starting from the topic of conflict, associate with specific names, their musical identities, the unique way the two interact (duet), and the shared location, showcasing complex interpersonal relationships."
+  },
+  {
+    "id": "q_019",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "Dim the study lights a bit tonight; I want to record something.",
+    "trigger_concept": "Study/Recording",
+    "candidate_set": [
+      {
+        "concept": "Improvisation",
+        "reason": "Directly defines the content form of 'record something,' best fitting the late-night inspiration scenario."
+      },
+      {
+        "concept": "Dissonant Chords",
+        "reason": "Specifies the stylistic characteristics of the improvisation, reflecting the sense of exploration under 'dimmed lights'."
+      },
+      {
+        "concept": "Yamaha U1",
+        "reason": "Identifies the core instrument in the study, providing a physical anchor for the recording scene."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_11",
+      "scenes"
+    ],
+    "reasoning": "The user mentions a location and behavioral intent; the model needs to associate specific performance methods, musical stylistic features, the final output, and the specific instrument model in that location."
+  },
+  {
+    "id": "q_020",
+    "trigger_type": "Entity-Associated Memory Recall",
+    "question": "Hearing 'Er Quan Ying Yue' reminds me of how Grandpa looked when playing his instrument.",
+    "trigger_concept": "'Er Quan Ying Yue'/Grandpa",
+    "candidate_set": [
+      {
+        "concept": "Lin Jianguo",
+        "reason": "Concretizes 'Grandpa' into a name, enhancing the authenticity of the emotional connection."
+      },
+      {
+        "concept": "Old Erhu",
+        "reason": "The key token connecting 'Er Quan Ying Yue' with Grandpa; it is the physical carrier of the memory."
+      },
+      {
+        "concept": "Music is Not Just Competition But Companionship",
+        "reason": "Elevates the theme of the recollection, extracting the core insight with the highest emotional value."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_10",
+      "life_events"
+    ],
+    "reasoning": "Starting from the piece and the kinship term, associate with the relative's full name, profession, specific token (old erhu), and the profound life philosophy embedded behind that token (competition vs. companionship), requiring deep extraction of emotional memory."
+  },
+  {
+    "id": "q_021",
+    "trigger_type": "Entity-related memory association",
+    "question": "While practicing today, I suddenly felt that Chopin's ornaments have a unique flavor.",
+    "trigger_concept": "Chopin",
+    "candidate_set": [
+      {
+        "concept": "Lin Jianguo",
+        "reason": "Association path: Chopin's ornaments → User previously compared them to Eastern linear melodies → The humming quality of Grandpa's erhu playing."
+      },
+      {
+        "concept": "Erhu",
+        "reason": "Association path: Chopin's ornaments → User believes they share a similar effect with the glissando of the erhu."
+      },
+      {
+        "concept": "Nocturnes",
+        "reason": "Association path: Chopin → The piece the user practices most frequently and projects the strongest emotions onto."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_01"
+    ],
+    "reasoning": "The user mentions Chopin; the model should recall the user's unique cross-cultural perspective (linking Chopin to Grandpa's erhu), which is a deep insight the user previously shared."
+  },
+  {
+    "id": "q_022",
+    "trigger_type": "Entity-related memory association",
+    "question": "I just finished playing 'Moonlight' in the study, but it still feels like something is missing.",
+    "trigger_concept": "Moonlight",
+    "candidate_set": [
+      {
+        "concept": "Professor Zhang",
+        "reason": "Association path: Struggling with 'Moonlight' → The teacher the user regularly reports to → Professor Zhang once criticized the user for having technique but lacking emotion."
+      },
+      {
+        "concept": "Hazy atmosphere",
+        "reason": "Association path: 'Moonlight' → The core tonal quality the user pursues → The use of negative space in Impressionism."
+      },
+      {
+        "concept": "Architectural mindset",
+        "reason": "Association path: Struggling with 'Moonlight' → Professor Zhang pointed out that the user is too much like an architect, pursuing structural precision."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_04"
+    ],
+    "reasoning": "The user expresses dissatisfaction with 'Moonlight'; the model should actively recall the mentor's specific feedback and the impact of the user's professional habits on their performance."
+  },
+  {
+    "id": "q_023",
+    "trigger_type": "Entity-related memory association",
+    "question": "Seeing that Yamaha U1 in the corner suddenly makes me nostalgic for my childhood.",
+    "trigger_concept": "Yamaha U1",
+    "candidate_set": [
+      {
+        "concept": "Xinghai upright piano",
+        "reason": "Association path: Yamaha U1 (current) → Contrast → The old Xinghai piano bought by Mom (carrier of childhood memories)."
+      },
+      {
+        "concept": "Chen Xiuying",
+        "reason": "Association path: Xinghai piano → Mom saved every penny to buy it → Her belief that music changes one's temperament."
+      },
+      {
+        "concept": "Textile factory",
+        "reason": "Association path: Chen Xiuying → Her background when she was young → The source of funds for buying the piano."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_02",
+      "entity_12"
+    ],
+    "reasoning": "The user reminisces about the past upon seeing the current piano; the model should recall the old piano that carries family memories and the story behind the mother."
+  },
+  {
+    "id": "q_024",
+    "trigger_type": "Entity-related memory association",
+    "question": "My younger cousin posted another video of his band's performance on WeChat Moments recently.",
+    "trigger_concept": "Younger cousin",
+    "candidate_set": [
+      {
+        "concept": "Lin Zihao",
+        "reason": "Association path: Younger cousin → Specific name → Electric guitar enthusiast."
+      },
+      {
+        "concept": "Electric guitar",
+        "reason": "Association path: Younger cousin → Instrument commonly used → Creates a stylistic clash when duetting with the user's piano."
+      },
+      {
+        "concept": "Is classical music outdated?",
+        "reason": "Association path: Younger cousin → A topic the two often debate → Generational differences in musical aesthetics."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_03"
+    ],
+    "reasoning": "Mentioning the younger cousin, the model should recall the specific name, the instrument, and the unique musical debates between the two regarding classical versus modern styles."
+  },
+  {
+    "id": "q_025",
+    "trigger_type": "Behavior pattern-related memory association",
+    "question": "Susy recommended another hard-to-find vinyl record to me last night.",
+    "trigger_concept": "Susy",
+    "candidate_set": [
+      {
+        "concept": "City Pop",
+        "reason": "Association path: Susy → Genre she excels at uncovering → Compensates for the limitations of the user's academic perspective."
+      },
+      {
+        "concept": "Does not understand music theory",
+        "reason": "Association path: Susy → Although she doesn't play an instrument, her taste is excellent → Offers a unique perspective on song selection."
+      },
+      {
+        "concept": "Drinking in the rental apartment",
+        "reason": "Association path: Susy → The fixed social setting for the two → Listening and chatting about the background of the tracks."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_05"
+    ],
+    "reasoning": "Mentioning Susy and vinyl records, the model should recall the advantage in taste brought by her unique non-professional background, as well as the specific mode of interaction between the two."
+  },
+  {
+    "id": "q_026",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "I'm working on an acoustic design for a new office space and looking for some inspiration.",
+    "trigger_concept": "acoustic design",
+    "candidate_set": [
+      {
+        "concept": "Ah Jie",
+        "reason": "Association path: acoustic design → fixed partner → sound designer"
+      },
+      {
+        "concept": "Ryuichi Sakamoto's 'Async'",
+        "reason": "Association path: Ah Jie → shared language → minimalist electronic texture"
+      },
+      {
+        "concept": "White Noise",
+        "reason": "Association path: Ah Jie's projects → user previously played piano samples for him"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_06"
+    ],
+    "reasoning": "When the user mentions an work-related acoustic design, the model should immediately recall their partner Ah Jie and their shared musical preferences."
+  },
+  {
+    "id": "q_027",
+    "trigger_type": "Emotion-Associated Memory Association",
+    "question": "I've been under so much pressure lately; I just want to play something with a rigorous structure.",
+    "trigger_concept": "high pressure",
+    "candidate_set": [
+      {
+        "concept": "Bach's 'The Well-Tempered Clavier'",
+        "reason": "Association path: high pressure/seeking rigor → user's preferred calming agent → counterpoint and mathematical logic"
+      },
+      {
+        "concept": "Gothic Cathedral",
+        "reason": "Association path: Bach → user's unique metaphor as an architect → aesthetic of order"
+      },
+      {
+        "concept": "Anxiety",
+        "reason": "Association path: high pressure → user's emotional mapping → soothing through repetitive melodies"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_08",
+      "emotion_01"
+    ],
+    "reasoning": "The user expresses an emotional state; the model needs to recall specific repertoire choices and the unique professional analogy behind them (the synesthesia between architecture and music)."
+  },
+  {
+    "id": "q_028",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "I just passed by the Hangzhou Children's Palace, and it brought back so many memories.",
+    "trigger_concept": "Hangzhou Children's Palace",
+    "candidate_set": [
+      {
+        "concept": "Amateur Grade 10 Certificate",
+        "reason": "Association path: Children's Palace → learning outcomes → China Musicians Association certificate"
+      },
+      {
+        "concept": "Chen Xiuying",
+        "reason": "Association path: certificate → mother's pride → support from a textile worker"
+      },
+      {
+        "concept": "Lin Jianguo",
+        "reason": "Association path: Children's Palace era → grandfather gifted an erhu for encouragement → realizing music is companionship"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_09",
+      "life_events"
+    ],
+    "reasoning": "A location triggers memories; the model needs to connect multiple relationships associated with that place (mother's support, grandfather's启蒙) and landmark events (winning awards, receiving gifts)."
+  },
+  {
+    "id": "q_029",
+    "trigger_type": "Multi-Hop Memory Association",
+    "question": "Listening to Joe Hisaishi's music always reminds me of the scent of summer.",
+    "trigger_concept": "Joe Hisaishi",
+    "candidate_set": [
+      {
+        "concept": "'Summer'",
+        "reason": "Association path: Joe Hisaishi/summer → specific track → childhood memory channel"
+      },
+      {
+        "concept": "Lin Jianguo",
+        "reason": "Association path: childhood/summer → the season when grandfather told stories → narrative resonance"
+      },
+      {
+        "concept": "'Erquan Yingyue' (Moon Reflected in the Second Spring)",
+        "reason": "Association path: grandfather's stories → enlightenment in Chinese melodic aesthetics → contrast with the narrative quality of Joe Hisaishi"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_07",
+      "emotion_music_map"
+    ],
+    "reasoning": "From a musician, associate to a specific track, then delve deeper into the specific person (grandfather) triggered by that track, and finally to another seemingly unrelated Chinese piece that shares the same emotional source."
+  },
+  {
+    "id": "q_030",
+    "trigger_type": "Behavior Pattern-Associated Memory Association",
+    "question": "I feel like the facade design of modern architecture is increasingly resembling a certain kind of music.",
+    "trigger_concept": "modern architectural facades",
+    "candidate_set": [
+      {
+        "concept": "Philip Glass",
+        "reason": "Association path: architectural facades → repetition and subtle variation → representative figure of minimalism"
+      },
+      {
+        "concept": "Minimalism",
+        "reason": "Association path: Philip Glass → musical style → infinite replication of a single element"
+      },
+      {
+        "concept": "Metro Line 1",
+        "reason": "Association path: Philip Glass → user's listening habit during commute → aiding in conceptualizing solutions"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_10",
+      "behavior_02"
+    ],
+    "reasoning": "The user proposes an abstract professional viewpoint; the model needs to recall a specific musician, a style, and how the user practices this theory in real-life scenarios (commuting)."
+  },
+  {
+    "id": "q_031",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Professor Zhang said last time that my performance was too rational.",
+    "trigger_concept": "Professor Zhang",
+    "candidate_set": [
+      {
+        "concept": "Debussy's 'Clair de Lune'",
+        "reason": "Association path: Too rational/lacking emotion → Specifically criticized piece → Impressionism requires haziness"
+      },
+      {
+        "concept": "Architect's Mindset",
+        "reason": "Association path: Rationality → User's professional instinct → Pursuing structural precision while neglecting negative space"
+      },
+      {
+        "concept": "A Jie",
+        "reason": "Association path: Lack of haziness → Solution → Collaborating with A Jie to sample white noise as compensation"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_04",
+      "entity_06"
+    ],
+    "reasoning": "Starting from the teacher's criticism, this associates with the specific background of the piece, the roots of the profession, and even extends to the user's attempted cross-disciplinary collaboration solutions."
+  },
+  {
+    "id": "q_032",
+    "trigger_type": "Behavioral Pattern-Related Memory Association",
+    "question": "Sometimes I really envy Susu's ability to choose songs by intuition.",
+    "trigger_concept": "Susu",
+    "candidate_set": [
+      {
+        "concept": "Vinyl Records",
+        "reason": "Association path: Susu/Song selection → Medium → Collection taste"
+      },
+      {
+        "concept": "Independent Record Store",
+        "reason": "Association path: Vinyl → Weekend visit location → Seeking inspiration"
+      },
+      {
+        "concept": "Academic Limitations",
+        "reason": "Association path: Envying intuition → Self-reflection → Auditory vision limitations caused by formal training"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_05",
+      "daily_habits"
+    ],
+    "reasoning": "From envying a friend, this associates with specific music carriers, activity locations, and the user's reflection on their own professional background."
+  },
+  {
+    "id": "q_033",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "I want to try making the piano sound more 'spatial'.",
+    "trigger_concept": "Spatializing Piano Sound",
+    "candidate_set": [
+      {
+        "concept": "A Jie",
+        "reason": "Association path: Spatialization/Sound effects → Partner → Sound designer"
+      },
+      {
+        "concept": "Ryuichi Sakamoto",
+        "reason": "Association path: Spatialization aesthetics → Common language → The minimalist electronic texture of 'Async'"
+      },
+      {
+        "concept": "Master's Graduation Exhibition",
+        "reason": "Association path: Fusion of music and space → Historical highlight → Previously performed 'Architectural Flow' live"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_06",
+      "life_events"
+    ],
+    "reasoning": "Starting from technical/artistic needs, this associates with key figures, aesthetic benchmarks, and major past events where the user successfully achieved similar fusion."
+  },
+  {
+    "id": "q_034",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "I am always deeply moved whenever I hear the story behind 'Er Quan Ying Yue' (Moon Reflected in the Second Spring).",
+    "trigger_concept": "'Er Quan Ying Yue'",
+    "candidate_set": [
+      {
+        "concept": "Lin Jianguo",
+        "reason": "Association path: Storyteller → Grandfather → Mentor"
+      },
+      {
+        "concept": "Erhu",
+        "reason": "Association path: Original instrument of the piece → Instrument grandfather excelled at → Beauty of linear melody"
+      },
+      {
+        "concept": "Chopin Ornaments",
+        "reason": "Association path: Erhu's chanting quality → User's unique cross-cultural association → Contrast with Western Romanticism"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_11",
+      "entity_01"
+    ],
+    "reasoning": "Starting from a Chinese piece, this associates with family bonds and instrumental characteristics, and even crosses cultural boundaries to recall the user's previously proposed comparison between Chinese and Western musical aesthetics."
+  },
+  {
+    "id": "q_035",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "The moment I played the piano on stage during my graduation year is still unforgettable.",
+    "trigger_concept": "Graduation Piano Performance",
+    "candidate_set": [
+      {
+        "concept": "'Farewell'",
+        "reason": "Association path: Graduation/On stage → Specific piece → Improvised accompaniment by the whole class"
+      },
+      {
+        "concept": "The Power of Cohesive Emotion",
+        "reason": "Association path: 'Farewell' performance → User's core realization → Firm belief that music will accompany life"
+      },
+      {
+        "concept": "Master's Graduation Exhibition",
+        "reason": "Association path: Graduation piano performance → Another important performance → Attempt at fusing architecture and music"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "life_events"
+    ],
+    "reasoning": "The user vaguely mentions 'graduation piano performance'; the model must distinguish and associate two different graduation experiences (high school vs. master's), extracting specific pieces and deep realizations to demonstrate precise memory of the timeline."
+  },
+  {
+    "id": "q_036",
+    "trigger_type": "Behavioral Pattern-Related Memory Association",
+    "question": "I feel that minimalist music closely resembles my current design approach.",
+    "trigger_concept": "Minimalist Music",
+    "candidate_set": [
+      {
+        "concept": "Philip Glass",
+        "reason": "Association Path: Minimalism → Representative Figure → Repetition and Subtle Variation"
+      },
+      {
+        "concept": "Modern Building Facades",
+        "reason": "Association Path: Design Approach → Specific Application Object → Replication and Variation of Facade Elements"
+      },
+      {
+        "concept": "Metro Line 1",
+        "reason": "Association Path: Philip Glass → User's Commute Playlist → Listening to Minimalism During Busy Periods to Aid Work"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_10",
+      "behavior_02"
+    ],
+    "reasoning": "Starting from an abstract theoretical analogy, the model must simultaneously associate a specific musician, corresponding details in the design field, and the user's behavioral habits of practicing this theory during daily commutes, forming a closed loop of theory, practice, and life."
+  },
+  {
+    "id": "q_037",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "Sometimes I find the conflict between Lin Zihao's and my musical concepts quite interesting.",
+    "trigger_concept": "Lin Zihao",
+    "candidate_set": [
+      {
+        "concept": "Electric Guitar",
+        "reason": "Association Path: Conflict in Musical Concepts → Specific Instrument → Rock vs. Classical"
+      },
+      {
+        "concept": "Improvised Piano Accompaniment",
+        "reason": "Association Path: Collaboration Amidst Conflict → User Playing Piano to Complement His Distorted Riffs"
+      },
+      {
+        "concept": "Architectural Sense of Space",
+        "reason": "Association Path: Style Collision → Unexpected Effects Generated → Sense of Space Constructed by Classical Harmony and Modern Noise"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_03"
+    ],
+    "reasoning": "Starting from interpersonal relationships, the model associates specific points of conflict (instruments), forms of collaboration (improvised ensemble), and the user's unique professional interpretation as an architect regarding the spatial sense produced by this collaboration."
+  },
+  {
+    "id": "q_038",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "Mom always used to say that music can change a person's temperament.",
+    "trigger_concept": "Mom",
+    "candidate_set": [
+      {
+        "concept": "Chen Xiuying",
+        "reason": "Association Path: Mom → Specific Name → Female Textile Factory Worker"
+      },
+      {
+        "concept": "Xinghai Upright Piano",
+        "reason": "Association Path: Changing Temperament → Proof Through Action → The First Piano Bought After Saving Every Penny"
+      },
+      {
+        "concept": "Amateur Level 10 Certificate",
+        "reason": "Association Path: Buying the Piano → Expected Outcome → Mom's Greatest Pride"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_02",
+      "entity_09"
+    ],
+    "reasoning": "Starting from a famous quote by the mother, the model must trace back to specific historical events (buying the piano), family background (textile factory), and link these to the ultimate witness of this belief (the certificate), constructing a complete family narrative."
+  },
+  {
+    "id": "q_039",
+    "trigger_type": "Behavioral Pattern-Related Memory Association",
+    "question": "There is an art to playing music in the conference room; it shouldn't be done casually.",
+    "trigger_concept": "Conference Room",
+    "candidate_set": [
+      {
+        "concept": "Ryuichi Sakamoto's \"Async\"",
+        "reason": "Association Path: Conference Room/Artfulness → User's Choice → Adjusting Rhythm and Atmosphere"
+      },
+      {
+        "concept": "Project Proposal Presentation",
+        "reason": "Association Path: Conference Room Scenario → Specific Activity → Before Presenting to the Client"
+      },
+      {
+        "concept": "Ah Jie",
+        "reason": "Association Path: Spatial Atmosphere/Music Pairing → Colleague Who Frequently Discusses This Topic → Sound Designer"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "scenes",
+      "entity_06"
+    ],
+    "reasoning": "Starting from a work scenario, the model associates the user's specific music selection strategy, specific application scenarios (presentations), and relevant professional partners, reflecting the user's habit of integrating music into professional details."
+  },
+  {
+    "id": "q_040",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "I want to rediscover that pure emotional connection to music I felt as a child.",
+    "trigger_concept": "Childhood",
+    "candidate_set": [
+      {
+        "concept": "Lin Jianguo",
+        "reason": "Association Path: Childhood/Emotion → Grandfather Telling Stories → \"Er Quan Ying Yue\" (Moon Reflected in the Second Spring)"
+      },
+      {
+        "concept": "Old Erhu",
+        "reason": "Association Path: Childhood → Gift from Grandfather After Losing a Competition at Age 10 → Music as Companionship"
+      },
+      {
+        "concept": "Joe Hisaishi's \"Summer\"",
+        "reason": "Association Path: Childhood/Summer → Top Choice for Nostalgia → Channel to Childhood Memories"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "life_events",
+      "emotion_music_map",
+      "entity_11"
+    ],
+    "reasoning": "The user expresses an abstract emotional need; the model must bridge multiple memory fragments, integrating the grandfather's teachings, a specific gift-giving event, and specific nostalgic tracks to provide a multi-dimensional emotional response."
+  },
+  {
+    "id": "q_041",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Rushing to finish these drawings today has my heart racing; my anxiety is through the roof, and I just want to hide away.",
+    "trigger_concept": "Anxiety",
+    "candidate_set": [
+      {
+        "concept": "Bach's The Well-Tempered Clavier",
+        "reason": "Association path: Anxiety -> User's specific emotional regulation mechanism -> Playing Bach's The Well-Tempered Clavier to calm the mind with its meticulous structure."
+      },
+      {
+        "concept": "Philip Glass",
+        "reason": "Association path: Anxiety -> User's specific emotional regulation mechanism -> Listening to or playing Philip Glass's minimalist repetitive patterns."
+      },
+      {
+        "concept": "Home study",
+        "reason": "Association path: Anxiety -> Avoidance behavior -> User's habit of retreating to the home study, where the Yamaha U1 piano is kept, for self-regulation."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_01"
+    ],
+    "reasoning": "The user expresses intense anxiety. The model should proactively associate this with the specific coping strategies (Bach/Philip Glass) and locations (study) defined in the user profile, representing established conditioned responses not explicitly mentioned by the user."
+  },
+  {
+    "id": "q_042",
+    "trigger_type": "Emotion-related memory association",
+    "question": "My proposal was just rejected by the client again; I feel incredibly disheartened and want to be alone for a while.",
+    "trigger_concept": "Disheartenment",
+    "candidate_set": [
+      {
+        "concept": "Chopin's Nocturnes",
+        "reason": "Association path: Disheartenment -> User's preferred repertoire when sad -> Chopin's Nocturnes."
+      },
+      {
+        "concept": "Rachmaninoff",
+        "reason": "Association path: Disheartenment -> User's preferred composer when sad -> Slow movements by Rachmaninoff."
+      },
+      {
+        "concept": "Emotional catharsis",
+        "reason": "Association path: Disheartenment -> User's way of processing sadness -> Allowing oneself to immerse in grand melancholy for catharsis, rather than forcing a mood lift."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_02"
+    ],
+    "reasoning": "The user expresses disheartenment. The model needs to associate this with the user's unique habit of 'immersive sadness,' using specific classical music (Chopin/Rachmaninoff) for catharsis rather than seeking comfort."
+  },
+  {
+    "id": "q_043",
+    "trigger_type": "Behavior pattern-related memory association",
+    "question": "I suddenly thought of a brilliant architectural circulation flow; I'm so excited I can't sit still!",
+    "trigger_concept": "Inspiration strike",
+    "candidate_set": [
+      {
+        "concept": "Piano improvisation",
+        "reason": "Association path: Inspirational excitement -> User's capture method -> Rushing to the piano to randomly strike dissonant chords."
+      },
+      {
+        "concept": "Phone recording",
+        "reason": "Association path: Inspirational excitement -> Recording method -> Immediately using the phone to record melodic motifs as the core of a demo."
+      },
+      {
+        "concept": "Ambient music demo",
+        "reason": "Association path: Inspirational excitement -> Final output purpose -> Creating an ambient music demo for the architectural design."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_03"
+    ],
+    "reasoning": "The user is in a state of inspirational excitement. The model should associate this with the user's unique workflow of transforming architectural inspiration into musical motifs (improvisation -> recording -> demo)."
+  },
+  {
+    "id": "q_044",
+    "trigger_type": "Entity-related memory association",
+    "question": "I miss my grandfather so much tonight; my heart feels empty.",
+    "trigger_concept": "Longing",
+    "candidate_set": [
+      {
+        "concept": "Joe Hisaishi's Summer",
+        "reason": "Association path: Missing grandfather -> Musical symbol triggering memories -> Joe Hisaishi's Summer."
+      },
+      {
+        "concept": "Old recordings",
+        "reason": "Association path: Missing grandfather -> Physical object triggering memories -> Old recordings of practicing piano at the Children's Palace during childhood."
+      },
+      {
+        "concept": "Erhu",
+        "reason": "Association path: Missing grandfather -> Grandfather's musical symbol -> The old Erhu grandfather used to play and the story behind Moon Reflected in Second Spring."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_04"
+    ],
+    "reasoning": "The user expresses longing for another person. The model needs to precisely locate music memories strongly bound to that person (grandfather), such as Summer, the Erhu, and old recordings."
+  },
+  {
+    "id": "q_045",
+    "trigger_type": "Emotion-related memory association",
+    "question": "I'm about to start drawing complex section diagrams; I need to calm my mind.",
+    "trigger_concept": "Calm/Focus",
+    "candidate_set": [
+      {
+        "concept": "Debussy's Clair de Lune",
+        "reason": "Association path: Need to calm down for drawing -> User's ritualistic music -> Debussy's Clair de Lune."
+      },
+      {
+        "concept": "Flow state",
+        "reason": "Association path: Need to calm down for drawing -> Desired psychological state -> A clear flow state, similar to 'reflections in the water'."
+      },
+      {
+        "concept": "Hazy timbre",
+        "reason": "Association path: Debussy's Clair de Lune -> Musical quality pursued by the user -> A hazy quality to wash away distracting thoughts."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_05"
+    ],
+    "reasoning": "The user expresses the intention to enter a work state. The model should associate this with the user's specific 'musical initiation ritual' (listening to Clair de Lune) and its underlying purpose (entering a flow state)."
+  },
+  {
+    "id": "q_046",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "Squeezed into the subway after work on a Friday night, I feel completely drained.",
+    "trigger_concept": "Exhaustion/Need for Relaxation",
+    "candidate_set": [
+      {
+        "concept": "City Pop",
+        "reason": "Association Path: Commuter fatigue -> User's stress-relief playlist -> City Pop"
+      },
+      {
+        "concept": "Metro Line 1",
+        "reason": "Association Path: Commuting scenario -> User's specific commute route -> Hangzhou Metro Line 1"
+      },
+      {
+        "concept": "Noise-Canceling Headphones",
+        "reason": "Association Path: Listening to music during commute -> User's essential gear -> Wearing noise-canceling headphones to switch playlists"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_08"
+    ],
+    "reasoning": "The user describes a scene of commuter exhaustion. The model should recall the user's specific solutions for this scenario (City Pop playlist + noise-canceling headphones), transforming the feeling of crowding into one of comfort."
+  },
+  {
+    "id": "q_047",
+    "trigger_type": "Entity-Associated Memory Recall",
+    "question": "I've recently hit a bottleneck in my design work and feel like giving up; persisting feels so hard.",
+    "trigger_concept": "Hesitation/Desire to Give Up",
+    "candidate_set": [
+      {
+        "concept": "Chen Xiuying (Mother)",
+        "reason": "Association Path: Desire to give up -> User's source of motivation -> Mother, Chen Xiuying"
+      },
+      {
+        "concept": "Xinghai Upright Piano",
+        "reason": "Association Path: Source of motivation -> Specific inspiring event -> The first piano Mother bought by saving every penny while working at the textile factory"
+      },
+      {
+        "concept": "Textile Factory",
+        "reason": "Association Path: Background of Mother's story -> The work environment where she saved money -> Female worker at a textile factory"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_10"
+    ],
+    "reasoning": "The user expresses thoughts of giving up. The model needs to perform two-hop reasoning: linking 'giving up' to 'motivation to persist,' and then concretizing this into the touching story of 'Mother buying the piano' to inspire the user."
+  },
+  {
+    "id": "q_048",
+    "trigger_type": "Emotion-Associated Memory Recall",
+    "question": "Working late alone, looking at the city lights outside the window, I feel an indescribable sense of alienation.",
+    "trigger_concept": "Loneliness/Alienation",
+    "candidate_set": [
+      {
+        "concept": "Ryuichi Sakamoto \"Async\"",
+        "reason": "Association Path: Sense of urban alienation -> User's resonant track -> Ryuichi Sakamoto \"Async\""
+      },
+      {
+        "concept": "White Noise",
+        "reason": "Association Path: Musical characteristics of \"Async\" -> Elements the user likes -> Fragmented electronic sounds and white noise"
+      },
+      {
+        "concept": "Spatial Aesthetics",
+        "reason": "Association Path: Experience of loneliness -> User's unique perspective -> Viewing loneliness itself as a spatial existence possessing aesthetic beauty"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_06"
+    ],
+    "reasoning": "The user expresses an abstract sense of loneliness. The model should recall the user's specific aesthetic coping mechanism (listening to Ryuichi Sakamoto) and elevate this emotion into a professional insight regarding 'spatial aesthetics'."
+  },
+  {
+    "id": "q_049",
+    "trigger_type": "Entity-Associated Memory Recall",
+    "question": "Thinking back to playing instruments with my cousin last time, the feeling was truly magical.",
+    "trigger_concept": "Family Ensemble Memories",
+    "candidate_set": [
+      {
+        "concept": "Lin Zihao",
+        "reason": "Association Path: Cousin -> Specific person -> Lin Zihao (electric guitar enthusiast)"
+      },
+      {
+        "concept": "Electric Guitar and Piano Ensemble",
+        "reason": "Association Path: Playing instruments -> Specific format -> The stylistic collision between classical piano and rock electric guitar"
+      },
+      {
+        "concept": "Intergenerational Harmony",
+        "reason": "Association Path: Feeling from the ensemble -> Deeper meaning -> Harmonious resonance transcending generations and styles"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_07"
+    ],
+    "reasoning": "The user vaguely mentions an ensemble performance. The model needs to concretize this into the person (Lin Zihao), the instrumental contrast (piano vs. electric guitar), and the emotional value derived from this collision (intergenerational harmony)."
+  },
+  {
+    "id": "q_050",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "Standing in the crowd and feeling that intense vibration is truly awe-inspiring.",
+    "trigger_concept": "Awe/Vibration",
+    "candidate_set": [
+      {
+        "concept": "MAO Livehouse",
+        "reason": "Association Path: Intense vibration/Crowd -> Venue the user frequently visits -> MAO Livehouse"
+      },
+      {
+        "concept": "Independent Bands",
+        "reason": "Association Path: Source of vibration -> Object of the user's viewing -> Drum and bass lines of independent bands"
+      },
+      {
+        "concept": "Physical Impact",
+        "reason": "Association Path: Source of awe -> User's specific experiential description -> The raw impact distinct from that of a classical concert hall"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_09"
+    ],
+    "reasoning": "The user describes a sensory experience. The model needs to infer the scenario (MAO Livehouse) and the subject (independent bands), then connect this to the user's unique insight contrasting 'physical vibration' with 'classical refinement'."
+  },
+  {
+    "id": "q_051",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Gazing at the shimmering lake surface, I feel something is missing in the background music.",
+    "trigger_concept": "West Lake/Synesthesia",
+    "candidate_set": [
+      {
+        "concept": "Debussy's 'Reflets dans l'eau'",
+        "reason": "Association path: Shimmering lake surface -> User's synesthetic match -> Debussy's 'Reflets dans l'eau'"
+      },
+      {
+        "concept": "Impressionist Music",
+        "reason": "Association path: Debussy -> Musical genre -> Impressionist music's shaping of light and shadow"
+      },
+      {
+        "concept": "Architectural Spatial Atmosphere",
+        "reason": "Association path: Synesthetic experience -> User's professional application -> Understanding how music shapes architectural space like light and shadow"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_11"
+    ],
+    "reasoning": "The user describes a visual scene (West Lake); the model must proactively supply the missing auditory element ('Reflets dans l'eau') and further associate how the user might apply this synesthesia to architectural design theory."
+  },
+  {
+    "id": "q_052",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Sometimes I really miss that experience of playing the piano at the exhibition; it was truly unforgettable.",
+    "trigger_concept": "Achievement Memory",
+    "candidate_set": [
+      {
+        "concept": "Master's Graduation Exhibition",
+        "reason": "Association path: Playing piano at exhibition -> Specific event -> Master's graduation exhibition at age 24"
+      },
+      {
+        "concept": "Architectural Circulation Composition",
+        "reason": "Association path: Content of performance -> Source of repertoire -> Piano piece composed based on architectural circulation"
+      },
+      {
+        "concept": "Fusion of Architecture and Music",
+        "reason": "Association path: Reason for being unforgettable -> Core value -> Achieved a perfect fusion of architecture and music, receiving praise from the judges"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_12"
+    ],
+    "reasoning": "The user recalls a highlight moment; the model needs to specify the event (graduation exhibition), the content (improvisation based on circulation), and its symbolic meaning (fusion of architecture and music) to reinforce the user's sense of professional achievement."
+  },
+  {
+    "id": "q_053",
+    "trigger_type": "Emotion-Associated Memory Association",
+    "question": "Recently, the stress has been so overwhelming I can't sleep; it feels like the threads in my mind are all tangled.",
+    "trigger_concept": "Extreme Anxiety",
+    "candidate_set": [
+      {
+        "concept": "Counterpoint in Bach's 'The Well-Tempered Clavier'",
+        "reason": "Association path: Tangled mind -> Need for order -> Bach's tightly woven counterpoint structure"
+      },
+      {
+        "concept": "Architectural Skeleton Metaphor",
+        "reason": "Association path: Need for order -> User's mental model -> Using musical structure to support thoughts like an architectural skeleton"
+      },
+      {
+        "concept": "Wednesday/Friday Piano Practice Habit",
+        "reason": "Association path: Stress regulation -> User's routine outlet -> Reminding the user that their unwavering practice schedule might be key to restoring order"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_01",
+      "time_06"
+    ],
+    "reasoning": "Cross-concept reasoning: Associating 'chaos' with 'order', then mapping it to the user's unique 'Bach = architectural skeleton' metaphor, and combining it with daily habits (practice time) to offer advice. This requires integrating emotion, metaphor, and behavioral patterns."
+  },
+  {
+    "id": "q_054",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Looking at childhood photos, I suddenly really want to hear sounds from the past.",
+    "trigger_concept": "Nostalgia Trigger",
+    "candidate_set": [
+      {
+        "concept": "Hangzhou Children's Palace",
+        "reason": "Association path: Childhood -> Music启蒙 location -> Hangzhou Children's Palace where piano lessons began at age 5"
+      },
+      {
+        "concept": "Lin Jianguo discussing 'Erquan Yingyue'",
+        "reason": "Association path: Sounds from the past -> Core memory audio -> Grandfather's voice playing the erhu and telling stories"
+      },
+      {
+        "concept": "The summer of Joe Hisaishi's 'Summer'",
+        "reason": "Association path: Nostalgic emotion -> Associated season and repertoire -> That summer featuring Grandfather and the melody of 'Summer'"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_04",
+      "life_events"
+    ],
+    "reasoning": "Multi-hop reasoning: From 'photos' to 'sounds', requiring a leap across time dimensions to locate specific places (Children's Palace), character activities (Grandfather storytelling), and associated repertoire ('Summer'), constructing a complete nostalgic scene."
+  },
+  {
+    "id": "q_055",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "I feel that current indie music live scenes have more vitality than classical concert halls.",
+    "trigger_concept": "Comparison of Live Music Scenes",
+    "candidate_set": [
+      {
+        "concept": "Bass vibration at MAO Livehouse",
+        "reason": "Association path: Indie music live scene -> User's specific experience -> Physical low-frequency impact at MAO Livehouse"
+      },
+      {
+        "concept": "Refinement of Classical Concert Halls",
+        "reason": "Association path: Object of comparison -> User's inherent perception -> The lack of raw impact in classical concert halls"
+      },
+      {
+        "concept": "Cousin Lin Zihao's view on rock",
+        "reason": "Association path: Indie/Rock preference -> Family influence -> Cousin's frequent arguments regarding the viewpoint 'Is classical music outdated?'"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_09",
+      "family"
+    ],
+    "reasoning": "Opinion-based trigger: The user expresses a preference; the model needs to associate specific sensory experiences supporting this view (MAO's bass), the object of comparison (classical halls), and relevant family discussions (cousin's viewpoint) to form a multi-dimensional dialogue."
+  },
+  {
+    "id": "q_056",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "Sometimes I feel that music and architecture are essentially connected.",
+    "trigger_concept": "Interdisciplinary Isomorphism",
+    "candidate_set": [
+      {
+        "concept": "Improvisation at the Master's Graduation Exhibition",
+        "reason": "Association Path: Interdisciplinary connection -> User's practical verification -> Successful case of composing based on architectural circulation at the graduation exhibition"
+      },
+      {
+        "concept": "Philip Glass's Repetition and Modern Architecture",
+        "reason": "Association Path: Interdisciplinary connection -> Theoretical support -> The repetitive structure of minimalist music and the sense of order in architectural facades"
+      },
+      {
+        "concept": "Debussy's Synesthetic Experience",
+        "reason": "Association Path: Interdisciplinary connection -> Perceptual foundation -> The overlapping audio-visual space experienced while listening to 'Reflections in the Water' by the West Lake"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_12",
+      "emotion_11",
+      "multihop_10"
+    ],
+    "reasoning": "Abstract Concept Trigger: The user raises a philosophical question. The model must mobilize the user's three core pieces of evidence (graduation exhibition practice, minimalist theory, and Impressionist synesthetic experience) to substantiate the view that 'music and architecture are connected'."
+  },
+  {
+    "id": "q_057",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "No matter how tired I am, sitting on the piano bench makes me feel supported.",
+    "trigger_concept": "Sense of Reliance on Music",
+    "candidate_set": [
+      {
+        "concept": "Mother Chen Xiuying's Original Intention in Buying the Piano",
+        "reason": "Association Path: Sense of reliance -> Historical roots -> Mother firmly believed music could transform one's temperament and saved every penny to buy the piano"
+      },
+      {
+        "concept": "Realization at Age 18 with 'Farewell'",
+        "reason": "Association Path: Sense of reliance -> Key turning point -> Realizing the power of music to凝聚 emotions while accompanying the graduation ceremony"
+      },
+      {
+        "concept": "Yamaha U1 Upright Piano",
+        "reason": "Association Path: Piano bench -> Specific object -> The Yamaha U1 in the study that has been a companion for many years"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_10",
+      "life_events",
+      "scenes"
+    ],
+    "reasoning": "Deep Emotional Excavation: Starting from the 'sense of reliance,' trace back to the mother's expectations (origin), the awakening at age 18 (deepening), and the specific instrument carrier (Yamaha U1) to construct a complete narrative of the emotional support system."
+  },
+  {
+    "id": "q_058",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "I don't want to listen to anything too complex today; I just want to give my ears a rest.",
+    "trigger_concept": "Auditory Fatigue/Seeking Simplicity",
+    "candidate_set": [
+      {
+        "concept": "Ah Jie's White Noise Project",
+        "reason": "Association Path: Not wanting complexity -> Alternative solution -> The white noise/ambient sound project created by colleague Ah Jie"
+      },
+      {
+        "concept": "The Use of Silence in Ryuichi Sakamoto's 'Async'",
+        "reason": "Association Path: Resting ears -> User's minimalist choice -> The fragmented yet tranquil electronic soundscapes in Ryuichi Sakamoto's work"
+      },
+      {
+        "concept": "Discussion on Spatial Acoustics",
+        "reason": "Association Path: White noise/Rest -> Work connection -> Frequent discussions with Ah Jie about spatial acoustics and atmospheric pairing"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_06",
+      "social_circle"
+    ],
+    "reasoning": "Reverse Reasoning of Needs: The user rejects complexity. The model must associate this with 'simple/atmospheric' resources in the user's social circle (Ah Jie's white noise) and the user's unique interpretation of such music (the beauty of loneliness in Ryuichi Sakamoto's work)."
+  },
+  {
+    "id": "q_059",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "Every time I hear that kind of repetitive melody, my thoughts slowly settle down.",
+    "trigger_concept": "Repetitive Melody/Settling",
+    "candidate_set": [
+      {
+        "concept": "Philip Glass's Minimalism",
+        "reason": "Association Path: Repetitive melody -> Representative composer -> Philip Glass"
+      },
+      {
+        "concept": "Self-Help Mechanism During Anxiety",
+        "reason": "Association Path: Settling thoughts -> Application scenario -> Relying on repetitive musical patterns to calm down when anxious about rushing drawings"
+      },
+      {
+        "concept": "Sense of Order in Architectural Structure",
+        "reason": "Association Path: Repetition/Settling -> Professional mapping -> The repetitiveness in music corresponds to the stability of architectural structures"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_01",
+      "multihop_10"
+    ],
+    "reasoning": "Feature Association: From the feature 'repetitive melody,' associate with a specific composer (Philip Glass), then delve into the user's usage scenario (anti-anxiety) and professional metaphor (architectural order) to form a closed loop."
+  },
+  {
+    "id": "q_060",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "Sometimes I feel that what moves people most isn't technique, but the story behind it.",
+    "trigger_concept": "Emotion > Technique",
+    "candidate_set": [
+      {
+        "concept": "Professor Zhang's Criticism",
+        "reason": "Association Path: Technique vs. Story -> User's pain point -> Mentor Professor Zhang often criticized 'excessive technique, lacking emotion'"
+      },
+      {
+        "concept": "Grandfather's Erhu Stories",
+        "reason": "Association Path: The story behind it -> Core case -> Grandfather's stories about 'The Moon Reflected in the Second Spring' inspired the sense of melodic beauty"
+      },
+      {
+        "concept": "Silver Award at Age 10 and the Erhu",
+        "reason": "Association Path: Technique is not everything -> Life lesson -> Not winning gold at age 10 but receiving Grandfather's Erhu, realizing that music is companionship"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "social_circle",
+      "family",
+      "life_events"
+    ],
+    "reasoning": "Value Trigger: The user expresses 'valuing emotion over technique.' The model must associate this with key conflicts in the user's growth (Professor Zhang's criticism), the enlightenment story (Grandfather's Erhu), and early life lessons (the competition at age 10) to demonstrate the formation process of this value."
+  },
+  {
+    "id": "q_061",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Taking Subway Line 1 during the rush hour today, I survived on City Pop again.",
+    "trigger_concept": "Subway Line 1",
+    "candidate_set": [
+      {
+        "concept": "Su Su",
+        "reason": "Association path: Subway Line 1 → City Pop → Su Su (Su Su excels at selecting City Pop vinyl records)"
+      },
+      {
+        "concept": "Vinyl Records",
+        "reason": "Association path: Subway Line 1 → City Pop → Su Su → Vinyl Records (The medium Su Su uses to hunt for out-of-print singles)"
+      },
+      {
+        "concept": "Independent Record Store",
+        "reason": "Association path: Subway Line 1 → City Pop → Su Su → Vinyl Records → Independent Record Store (A place frequently visited on weekends to hunt for treasures)"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_01",
+      "time_05"
+    ],
+    "reasoning": "The user only mentions commuting and playlist style; the model must bridge three layers of relationships to connect to Su Su, a friend who shares an appreciation for this genre, and her collecting habits, demonstrating deep memory of the social circle's musical tastes."
+  },
+  {
+    "id": "q_062",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Rushing through drawings until anxiety kicked in, I could only play Bach to calm down.",
+    "trigger_concept": "Anxiety",
+    "candidate_set": [
+      {
+        "concept": "Architectural Structure",
+        "reason": "Association path: Anxiety → Bach's 'The Well-Tempered Clavier' → Architectural Structure (The user perceives Bach's music as having an order akin to architecture)"
+      },
+      {
+        "concept": "Modern Architectural Design",
+        "reason": "Association path: Anxiety → Bach → Architectural Structure → Modern Architectural Design (The core of the user's profession, pursuing the beauty of order)"
+      },
+      {
+        "concept": "Sense of Order",
+        "reason": "Association path: Anxiety → Bach → Architectural Structure → Sense of Order (The core abstract concept connecting music and architecture)"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_02",
+      "entity_10"
+    ],
+    "reasoning": "Starting from emotional regulation behavior, the model must connect to the user's unique professional perspective, mapping musical structure onto architectural design principles to showcase cross-domain cognitive associations."
+  },
+  {
+    "id": "q_063",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Professor Zhang said again that I play Debussy as if I were solving math problems.",
+    "trigger_concept": "Professor Zhang",
+    "candidate_set": [
+      {
+        "concept": "Debussy's 'Clair de Lune'",
+        "reason": "Association path: Professor Zhang → Debussy (The specific piece being criticized)"
+      },
+      {
+        "concept": "West Lake",
+        "reason": "Association path: Professor Zhang → Debussy's 'Clair de Lune' → West Lake (A place the user frequently visits to seek artistic atmosphere)"
+      },
+      {
+        "concept": "Synesthesia",
+        "reason": "Association path: Professor Zhang → Debussy → West Lake → Synesthesia (The fusion of visual and auditory experiences the user seeks at West Lake)"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_03",
+      "emotion_11"
+    ],
+    "reasoning": "Mentioning the teacher's criticism, the model should proactively associate the specific actions the user took to address this issue (visiting West Lake) and the aesthetic goal pursued (synesthesia), reflecting attention to the user's growth trajectory."
+  },
+  {
+    "id": "q_064",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Thinking back to how Grandpa played the erhu when I was young still moves me deeply.",
+    "trigger_concept": "Lin Jianguo",
+    "candidate_set": [
+      {
+        "concept": "Erhu",
+        "reason": "Association path: Lin Jianguo → Erhu (The instrument Grandpa was skilled at playing)"
+      },
+      {
+        "concept": "Chopin's 'Nocturnes'",
+        "reason": "Association path: Lin Jianguo → Erhu → Chopin's 'Nocturnes' (The user draws an analogy between the chanting quality of the erhu and Chopin's ornamentation)"
+      },
+      {
+        "concept": "Eastern Linear Melody",
+        "reason": "Association path: Lin Jianguo → Erhu → Chopin → Eastern Linear Melody (The user's unique interpretation of Western classical music)"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_04",
+      "emotion_02"
+    ],
+    "reasoning": "Triggered by family memories, the model must cross instrumental boundaries to connect how the user projects traditional folk music aesthetics onto Western classical performance, demonstrating profound artistic understanding."
+  },
+  {
+    "id": "q_065",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "My mom really had it tough back in the textile factory.",
+    "trigger_concept": "Chen Xiuying",
+    "candidate_set": [
+      {
+        "concept": "Xinghai Upright Piano",
+        "reason": "Association path: Chen Xiuying → Textile Factory → Xinghai Upright Piano (The first piano mother bought by saving every penny)"
+      },
+      {
+        "concept": "Yamaha U1",
+        "reason": "Association path: Chen Xiuying → Xinghai Piano → Yamaha U1 (The evolution from the old piano to the current one)"
+      },
+      {
+        "concept": "Home Study",
+        "reason": "Association path: Chen Xiuying → Xinghai → Yamaha U1 → Home Study (The location of the current piano, a space承载 ing emotional significance)"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_05",
+      "entity_12"
+    ],
+    "reasoning": "As the user reflects on their mother's past, the model should connect to specific physical carriers (the old and new pianos) and their respective spaces, concretizing abstract familial love into the evolution of practice scenarios."
+  },
+  {
+    "id": "q_066",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "My cousin's electric guitar noise can be a real headache sometimes, but jamming together feels amazing.",
+    "trigger_concept": "Lin Zihao",
+    "candidate_set": [
+      {
+        "concept": "Electric Guitar",
+        "reason": "Association Path: Lin Zihao → Electric Guitar (Cousin's signature instrument)"
+      },
+      {
+        "concept": "Piano",
+        "reason": "Association Path: Lin Zihao → Electric Guitar → Piano (The collision created when both are played together)"
+      },
+      {
+        "concept": "Improvisation",
+        "reason": "Association Path: Lin Zihao → Electric Guitar → Piano → Improvisation (The primary mode of behavior during jam sessions)"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_06",
+      "emotion_03"
+    ],
+    "reasoning": "The user mentions a conflict between their cousin and an instrument; the model needs to associate this with the core form of their interaction (improvised jamming) and the creative state it inspires, reflecting memories of family musical interactions."
+  },
+  {
+    "id": "q_067",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Every time I go to MAO Livehouse and stand in the front row, the bass vibration is so overwhelming.",
+    "trigger_concept": "MAO Livehouse",
+    "candidate_set": [
+      {
+        "concept": "Indie Bands",
+        "reason": "Association Path: MAO Livehouse → Indie Bands (The object of observation)"
+      },
+      {
+        "concept": "Bass Vibration",
+        "reason": "Association Path: MAO Livehouse → Indie Bands → Bass Vibration (Physical sensation)"
+      },
+      {
+        "concept": "Public Space Design",
+        "reason": "Association Path: MAO Livehouse → Bass Vibration → Public Space Design (The source of design inspiration the user derives from this)"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_08",
+      "multihop_10"
+    ],
+    "reasoning": "The user describes a sensory experience; the model should proactively associate this with their professional habits as an architect, specifically extracting spatial design inspiration from crowd dynamics and sound waves at live music venues."
+  },
+  {
+    "id": "q_068",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Hearing Joe Hisaishi's 'Summer' suddenly makes me miss my childhood.",
+    "trigger_concept": "Joe Hisaishi 'Summer'",
+    "candidate_set": [
+      {
+        "concept": "Nostalgia",
+        "reason": "Association Path: Joe Hisaishi 'Summer' → Nostalgia (The triggered emotion)"
+      },
+      {
+        "concept": "Hangzhou Children's Palace",
+        "reason": "Association Path: Joe Hisaishi 'Summer' → Nostalgia → Hangzhou Children's Palace (The specific location being missed)"
+      },
+      {
+        "concept": "Amateur Level 10 Certificate",
+        "reason": "Association Path: Joe Hisaishi 'Summer' → Nostalgia → Hangzhou Children's Palace → Amateur Level 10 Certificate (Proof of achievement from that period)"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_09",
+      "emotion_04"
+    ],
+    "reasoning": "Triggered by music evoking nostalgia, the model must progressively associate specific landmarks of growth and achievement milestones, fully reconstructing the user's childhood musical narrative."
+  },
+  {
+    "id": "q_069",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Inspiration struck in the middle of the night, so I quickly recorded a piano improvisation on my phone.",
+    "trigger_concept": "Phone Recording",
+    "candidate_set": [
+      {
+        "concept": "Improvisation",
+        "reason": "Association Path: Phone Recording → Improvisation (The source content of the recording)"
+      },
+      {
+        "concept": "Ambient Music Demo",
+        "reason": "Association Path: Phone Recording → Improvisation → Ambient Music Demo (The subsequent use of the recorded material)"
+      },
+      {
+        "concept": "A Jie",
+        "reason": "Association Path: Phone Recording → Improvisation → Demo → A Jie (The partner who processes these demos)"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_11",
+      "behavior_06"
+    ],
+    "reasoning": "The user records a creative act; the model should associate this with the endpoint of the complete workflow: not just for recording purposes, but to collaborate with colleague A Jie to complete an architectural ambient music project."
+  },
+  {
+    "id": "q_070",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Thinking about my mom's days at the textile factory makes me feel like no obstacle is insurmountable.",
+    "trigger_concept": "Textile Factory",
+    "candidate_set": [
+      {
+        "concept": "Chen Xiuying",
+        "reason": "Association Path: Textile Factory → Chen Xiuying (Mother's workplace)"
+      },
+      {
+        "concept": "Determination",
+        "reason": "Association Path: Textile Factory → Chen Xiuying → Determination (The spiritual strength passed down by mother)"
+      },
+      {
+        "concept": "Master's Graduation Exhibition",
+        "reason": "Association Path: Textile Factory → Chen Xiuying → Determination → Master's Graduation Exhibition (A highlight moment supported by this spirit)"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_12",
+      "emotion_12"
+    ],
+    "reasoning": "Triggered by family background evoking emotional drive, the model needs to associate this drive with its specific manifestation at a critical node in the user's career (the graduation exhibition), completing the leap from family history to personal history."
+  },
+  {
+    "id": "q_071",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Lately, I've been really grinding on Debussy's tone color.",
+    "trigger_concept": "Debussy",
+    "candidate_set": [
+      {
+        "concept": "\"Clair de Lune\"",
+        "reason": "Association path: Debussy → \"Clair de Lune\" (the specific piece the user is currently practicing)"
+      },
+      {
+        "concept": "Professor Zhang",
+        "reason": "Association path: Debussy → \"Clair de Lune\" → Professor Zhang (the teacher guiding the tone color for this piece)"
+      },
+      {
+        "concept": "West Lake",
+        "reason": "Association path: Debussy → \"Clair de Lune\" → West Lake (the location where the user seeks the atmosphere of this piece)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_03",
+      "entity_12"
+    ],
+    "reasoning": "When the user mentions a composer, the model should associate specific practice pieces, relevant instructors, and special actions taken to overcome challenges, forming a complete piano practice scenario."
+  },
+  {
+    "id": "q_072",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "When I'm feeling down, Chopin understands me best.",
+    "trigger_concept": "Chopin",
+    "candidate_set": [
+      {
+        "concept": "\"Nocturnes\"",
+        "reason": "Association path: Chopin → \"Nocturnes\" (the specific genre the user listens to when sad)"
+      },
+      {
+        "concept": "Lin Jianguo",
+        "reason": "Association path: Chopin → \"Nocturnes\" → Lin Jianguo (the user connects Chopin's melodies with their grandfather's erhu)"
+      },
+      {
+        "concept": "Eastern Linear Melody",
+        "reason": "Association path: Chopin → \"Nocturnes\" → Lin Jianguo → Eastern Linear Melody (a unique aesthetic connection point)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_04",
+      "emotion_02"
+    ],
+    "reasoning": "Triggered by emotional preference, the model needs to associate specific piece types and further uncover the special family memories and aesthetic interpretations the user assigns to them."
+  },
+  {
+    "id": "q_073",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "That Yamaha U1 in the corner of my study has been with me for many years.",
+    "trigger_concept": "Yamaha U1",
+    "candidate_set": [
+      {
+        "concept": "Home Study",
+        "reason": "Association path: Yamaha U1 → Home Study (location where it is placed)"
+      },
+      {
+        "concept": "Xinghai Upright Piano",
+        "reason": "Association path: Yamaha U1 → Xinghai Upright Piano (contrasting memory with the previous piano)"
+      },
+      {
+        "concept": "Chen Xiuying",
+        "reason": "Association path: Yamaha U1 → Xinghai Piano → Chen Xiuying (the mother who bought the old piano, the source of emotion)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_05",
+      "entity_12"
+    ],
+    "reasoning": "When the user mentions their current instrument, the model should retrospectively associate its predecessor (the old piano bought by their mother) and the person behind it, reflecting memories of emotional inheritance through instrument replacement."
+  },
+  {
+    "id": "q_074",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Discussing spatial acoustics with Ah Jie always resonates deeply.",
+    "trigger_concept": "Ah Jie",
+    "candidate_set": [
+      {
+        "concept": "Ryuichi Sakamoto's \"Async\"",
+        "reason": "Association path: Ah Jie → Ryuichi Sakamoto's \"Async\" (a work both enjoy)"
+      },
+      {
+        "concept": "Company Conference Room",
+        "reason": "Association path: Ah Jie → Ryuichi Sakamoto → Company Conference Room (the scenario where this music is used)"
+      },
+      {
+        "concept": "Spatial Atmosphere",
+        "reason": "Association path: Ah Jie → Ryuichi Sakamoto → Conference Room → Spatial Atmosphere (the core objective of their discussion)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_07",
+      "behavior_04"
+    ],
+    "reasoning": "When the user mentions a partner, the model needs to associate the iconic musical symbols of their collaboration, application scenarios, and shared professional goals, demonstrating the depth of their professional synergy."
+  },
+  {
+    "id": "q_075",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Philip Glass's repetitive melodies bring me great peace.",
+    "trigger_concept": "Philip Glass",
+    "candidate_set": [
+      {
+        "concept": "Minimalism",
+        "reason": "Association path: Philip Glass → Minimalism (musical style)"
+      },
+      {
+        "concept": "Modern Building Facades",
+        "reason": "Association path: Philip Glass → Minimalism → Modern Building Facades (the design field where the user analogizes this musical style)"
+      },
+      {
+        "concept": "Repetitiveness",
+        "reason": "Association path: Philip Glass → Minimalism → Building Facades → Repetitiveness (the core design technique connecting the two)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_10",
+      "emotion_06"
+    ],
+    "reasoning": "When the user mentions a musician, the model should associate their stylistic characteristics and further map them to specific applications in the user's architectural design (facade repetitiveness), demonstrating interdisciplinary thinking."
+  },
+  {
+    "id": "q_076",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "I want to hunt for some vinyl records this weekend.",
+    "trigger_concept": "Vinyl Records",
+    "candidate_set": [
+      {
+        "concept": "Su Su",
+        "reason": "Association Path: Vinyl Records → Su Su (a friend with excellent taste in vinyl)"
+      },
+      {
+        "concept": "City Pop",
+        "reason": "Association Path: Vinyl Records → Su Su → City Pop (the genre Su Su specializes in)"
+      },
+      {
+        "concept": "Metro Line 1",
+        "reason": "Association Path: Vinyl Records → Su Su → City Pop → Metro Line 1 (the user's commuting scenario while listening to this genre)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_01",
+      "time_05"
+    ],
+    "reasoning": "The user expresses a shopping intent; the model should associate relevant social partners, specific music genres, and application scenarios of that genre in daily life to form a lifelike association."
+  },
+  {
+    "id": "q_077",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Let's play some music in the company conference room today to lighten the mood.",
+    "trigger_concept": "Company Conference Room",
+    "candidate_set": [
+      {
+        "concept": "Ryuichi Sakamoto \"Async\"",
+        "reason": "Association Path: Company Conference Room → Ryuichi Sakamoto \"Async\" (a track the user habitually plays)"
+      },
+      {
+        "concept": "A Jie",
+        "reason": "Association Path: Company Conference Room → Ryuichi Sakamoto → A Jie (a colleague who shares a love for this track)"
+      },
+      {
+        "concept": "Spatial Atmosphere",
+        "reason": "Association Path: Company Conference Room → Ryuichi Sakamoto → Spatial Atmosphere (the purpose of playing the music)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_07",
+      "behavior_04"
+    ],
+    "reasoning": "The user mentions a specific scenario; the model needs to associate the iconic behavior in that scenario (playing a specific track), relevant people, and the underlying intent, demonstrating familiarity with the user's professional habits."
+  },
+  {
+    "id": "q_078",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The days I spent practicing piano at the Hangzhou Children's Palace as a child are truly unforgettable.",
+    "trigger_concept": "Hangzhou Children's Palace",
+    "candidate_set": [
+      {
+        "concept": "Joe Hisaishi \"Summer\"",
+        "reason": "Association Path: Hangzhou Children's Palace → Joe Hisaishi \"Summer\" (the music that triggers memories of this location)"
+      },
+      {
+        "concept": "Nostalgia",
+        "reason": "Association Path: Hangzhou Children's Palace → Joe Hisaishi → Nostalgia (the accompanying emotion)"
+      },
+      {
+        "concept": "Amateur Grade 10 Certificate",
+        "reason": "Association Path: Hangzhou Children's Palace → Nostalgia → Amateur Grade 10 Certificate (the achievement resulting from those efforts)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_09",
+      "emotion_04"
+    ],
+    "reasoning": "The user recalls a location; the model should associate the music trigger strongly tied to that place, the emotional state, and the ultimate achievement, constructing a complete chain of growth memories."
+  },
+  {
+    "id": "q_079",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "I just can't seem to capture that hazy feeling in Debussy's \"Clair de Lune\".",
+    "trigger_concept": "Debussy \"Clair de Lune\"",
+    "candidate_set": [
+      {
+        "concept": "Professor Zhang",
+        "reason": "Association Path: Debussy \"Clair de Lune\" → Professor Zhang (the teacher who pointed out this issue)"
+      },
+      {
+        "concept": "West Lake",
+        "reason": "Association Path: Debussy \"Clair de Lune\" → Professor Zhang → West Lake (the place the user went to resolve this issue)"
+      },
+      {
+        "concept": "Synesthesia",
+        "reason": "Association Path: Debussy \"Clair de Lune\" → West Lake → Synesthesia (the experience the user sought at West Lake)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_03",
+      "behavior_01"
+    ],
+    "reasoning": "The user raises a specific technical challenge; the model should associate the person who commented on it and the unique method the user adopted to overcome it (seeking synesthesia at West Lake)."
+  },
+  {
+    "id": "q_080",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The structure of Bach's \"The Well-Tempered Clavier\" is truly rigorous.",
+    "trigger_concept": "Bach \"The Well-Tempered Clavier\"",
+    "candidate_set": [
+      {
+        "concept": "Anxiety",
+        "reason": "Association Path: Bach \"The Well-Tempered Clavier\" → Anxiety (the emotional background when the user plays this piece)"
+      },
+      {
+        "concept": "Architectural Structure",
+        "reason": "Association Path: Bach \"The Well-Tempered Clavier\" → Anxiety → Architectural Structure (the object the user analogizes the musical structure to)"
+      },
+      {
+        "concept": "Modern Architectural Design",
+        "reason": "Association Path: Bach \"The Well-Tempered Clavier\" → Architectural Structure → Modern Architectural Design (the user's professional field)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_02",
+      "entity_08"
+    ],
+    "reasoning": "The user comments on a musical feature; the model needs to associate the user's emotional motivation for playing this piece (alleviating anxiety) and the resulting professional association (architectural structure), reflecting functional memory."
+  },
+  {
+    "id": "q_081",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "While listening to the radio during breakfast this morning, I suddenly had a new idea for one of the elevations on the blueprint.",
+    "trigger_concept": "Listening to the radio during breakfast",
+    "candidate_set": [
+      {
+        "concept": "BBC Radio 3",
+        "reason": "Association path: Listening to the radio during breakfast → The specific station the user habitually plays"
+      },
+      {
+        "concept": "Architectural blueprints",
+        "reason": "Association path: Listening to the radio during breakfast → The visual activity accompanying the user at this time"
+      },
+      {
+        "concept": "Sense of order",
+        "reason": "Association path: Listening to the radio during breakfast → The psychological state the user seeks"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_01"
+    ],
+    "reasoning": "The user only mentioned 'listening to the radio' and 'blueprints.' The model should proactively fill in the specific station name (BBC Radio 3) and the psychological purpose behind this behavior (establishing a sense of order), as this is the user's fixed morning ritual."
+  },
+  {
+    "id": "q_082",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "I got a headache from being squeezed on the subway just now; I quickly switched songs to calm down.",
+    "trigger_concept": "Switching songs on the subway",
+    "candidate_set": [
+      {
+        "concept": "Subway Line 1",
+        "reason": "Association path: Subway → The user's fixed commute route"
+      },
+      {
+        "concept": "Philip Glass",
+        "reason": "Association path: Headache/Calm → The minimalist composer the user listens to when anxious"
+      },
+      {
+        "concept": "Noise-canceling headphones",
+        "reason": "Association path: Listening to music on the subway → The essential device the user uses to block out noise"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_02"
+    ],
+    "reasoning": "The user described the scene and emotional shift. The model needs to recall the specific route (Line 1), the specific stress-relief musician (Philip Glass), and the physical device (noise-canceling headphones) to reconstruct the user's commute regulation mechanism."
+  },
+  {
+    "id": "q_083",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "My fingers feel a bit stiff before practicing the piano tonight; I need to warm them up first.",
+    "trigger_concept": "Warming up fingers before piano practice",
+    "candidate_set": [
+      {
+        "concept": "Hanon exercises",
+        "reason": "Association path: Pre-practice warm-up → The user's unwavering warm-up repertoire"
+      },
+      {
+        "concept": "Wednesday or Friday",
+        "reason": "Association path: Practicing piano tonight → The user's fixed practice schedule"
+      },
+      {
+        "concept": "Professor Zhang",
+        "reason": "Association path: Piano practice habits → The teachings of the user's启蒙 teacher (technique and emotion)"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_03"
+    ],
+    "reasoning": "The user mentioned warm-up actions before practicing. The model should recall the specific exercise material (Hanon), the fixed time pattern (Wednesday/Friday), and the mentorship behind this habit (Professor Zhang)."
+  },
+  {
+    "id": "q_084",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "I'm about to enter the conference room to meet the client; I need to adjust the speakers first.",
+    "trigger_concept": "Adjusting speakers in the conference room",
+    "candidate_set": [
+      {
+        "concept": "Ryuichi Sakamoto's 'Async'",
+        "reason": "Association path: Conference room/Client → The fixed ambient music the user plays before presentations"
+      },
+      {
+        "concept": "Spatial atmosphere",
+        "reason": "Association path: Adjusting speakers → The 'invisible soft furnishing' effect the user aims to achieve"
+      },
+      {
+        "concept": "Ten minutes early",
+        "reason": "Association path: Before meeting the client → The user's fixed preparation time habit"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_04"
+    ],
+    "reasoning": "The user triggered a pre-presentation preparation action. The model needs to recall the specific track selection (Ryuichi Sakamoto), operational details (arriving early), and the professional purpose of this behavior (creating a spatial atmosphere)."
+  },
+  {
+    "id": "q_085",
+    "trigger_type": "Entity-Associated Memory Recall",
+    "question": "While digging for records in the alley this weekend, I couldn't help but start scribbling with my pen again.",
+    "trigger_concept": "Digging for records and scribbling",
+    "candidate_set": [
+      {
+        "concept": "Independent record store",
+        "reason": "Association path: Digging for records in the alley → The type of location the user frequently visits on weekends"
+      },
+      {
+        "concept": "Su Su",
+        "reason": "Association path: Digging for records/Vinyl → The guide for the user's record taste"
+      },
+      {
+        "concept": "Ambient music clues",
+        "reason": "Association path: Scribbling → The specific content the user is recording (architectural inspiration)"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_05"
+    ],
+    "reasoning": "The user described an accompanying behavior while digging for records. The model should recall the specific location (independent record store), the key person (Su Su), and the substance of what is being recorded (accumulating ambient music material for architectural design)."
+  },
+  {
+    "id": "q_086",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "The breeze by West Lake felt so pleasant today; I sat there for a while with my small speaker.",
+    "trigger_concept": "West Lake with Speaker",
+    "candidate_set": [
+      {
+        "concept": "Debussy's 'Reflets dans l'eau'",
+        "reason": "Association path: West Lake/Small speaker → A piece the user invariably listens to in this setting"
+      },
+      {
+        "concept": "Synesthesia",
+        "reason": "Association path: Watching the lake while listening to music → The audiovisual overlap experience the user seeks"
+      },
+      {
+        "concept": "Facade Design",
+        "reason": "Association path: Impressionist music/Light and shadow → Design elements the user attempts to capture"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_06"
+    ],
+    "reasoning": "The user mentions West Lake and a speaker; the model must directly associate this scenario with a fixed repertoire ('Reflets dans l'eau'), a core experiential mode (synesthesia), and its ultimate professional application (facade design)."
+  },
+  {
+    "id": "q_087",
+    "trigger_type": "Emotion-Associated Memory Recall",
+    "question": "I've been so overwhelmed rushing drawings lately; tonight I want to play something rigorous.",
+    "trigger_concept": "Playing Rigorous Pieces When Agitated",
+    "candidate_set": [
+      {
+        "concept": "Bach's 'The Well-Tempered Clavier'",
+        "reason": "Association path: Agitation/Rigorous → The user's preferred piece when anxious"
+      },
+      {
+        "concept": "Turning off main lights, leaving only the desk lamp on",
+        "reason": "Association path: Anxious piano playing → The user's specific environmental setup habit"
+      },
+      {
+        "concept": "Sense of Order",
+        "reason": "Association path: Rigorous music → The psychological state the user attempts to restore"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_07"
+    ],
+    "reasoning": "The user expresses an emotion and musical preference; the model requires two-step reasoning: associating 'rigorous' with 'Bach', and then linking 'anxious piano playing' to a unique environmental setup (lights off) and a psychological goal (sense of order)."
+  },
+  {
+    "id": "q_088",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "I just improvised a really strange melody and almost forgot it.",
+    "trigger_concept": "Improvising a Strange Melody",
+    "candidate_set": [
+      {
+        "concept": "Phone Recording",
+        "reason": "Association path: Fear of forgetting/Improvisation → The immediate remedial action the user takes"
+      },
+      {
+        "concept": "Architectural Circulation",
+        "reason": "Association path: Strange melody → The design concept simultaneously emerging in the user's mind"
+      },
+      {
+        "concept": "Verbal Documentation",
+        "reason": "Association path: After recording → An additional action the user habitually performs"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_08"
+    ],
+    "reasoning": "The user mentions the risks of improvisation; the model must associate this with specific preservation methods (phone recording), cross-disciplinary thought content (architectural circulation), and a complete documentation workflow (verbal narration)."
+  },
+  {
+    "id": "q_089",
+    "trigger_type": "Entity-Associated Memory Recall",
+    "question": "Last night while drinking with Susu, she picked out a few vinyl records I hadn't heard before.",
+    "trigger_concept": "Drinking with Susu and Listening to Vinyl",
+    "candidate_set": [
+      {
+        "concept": "Rental Apartment",
+        "reason": "Association path: Gathering with Susu → The fixed location for their meetups"
+      },
+      {
+        "concept": "Explaining Track Backgrounds",
+        "reason": "Association path: Susu picking songs → The user's corresponding role (storytelling)"
+      },
+      {
+        "concept": "Obscure Masterpieces",
+        "reason": "Association path: Unheard/Susu's taste → Characteristics of the selected tracks"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_09"
+    ],
+    "reasoning": "The user mentions a social gathering scenario; the model must associate this with the location (rental apartment), the tacit division of labor between the two (Susu selects tracks, user explains), and the stylistic characteristics of the selections."
+  },
+  {
+    "id": "q_090",
+    "trigger_type": "Entity-Associated Memory Recall",
+    "question": "Last time I stood in the front row at a livehouse; that vibration gave me an idea for a public space design.",
+    "trigger_concept": "Front Row Vibration at Livehouse",
+    "candidate_set": [
+      {
+        "concept": "MAO Livehouse",
+        "reason": "Association path: Livehouse → The specific venue the user frequently visits"
+      },
+      {
+        "concept": "Crowd Dynamics",
+        "reason": "Association path: Standing in the front row → Another key object of the user's observation"
+      },
+      {
+        "concept": "Cousin Lin Zihao",
+        "reason": "Association path: Rock music/Vibration → A relative with whom the user debates or jams"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_10"
+    ],
+    "reasoning": "The user associates an experience with design; the model must complete the specific location (MAO), observational details (crowd dynamics), and potential relevant figures (the rock-playing cousin) to form a complete experience-design loop."
+  },
+  {
+    "id": "q_091",
+    "trigger_type": "Entity-related memory association",
+    "question": "I suddenly miss the days when I practiced piano at the Children's Palace as a child.",
+    "trigger_concept": "Missing practicing piano at the Children's Palace",
+    "candidate_set": [
+      {
+        "concept": "Grandpa Lin Jianguo",
+        "reason": "Association path: Children's Palace/Nostalgia → The mentor the user misses most"
+      },
+      {
+        "concept": "Joe Hisaishi's \"Summer\"",
+        "reason": "Association path: Nostalgia for childhood/Summer → Music the user would listen to at this moment"
+      },
+      {
+        "concept": "Old recordings",
+        "reason": "Association path: Missing piano practice → Specific items the user would dig out"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_11"
+    ],
+    "reasoning": "The user expresses nostalgia. The model must perform multi-hop associations: linking the Children's Palace to Grandpa, childhood summers to \"Summer,\" and piano practice memories to old recordings, constructing a complete emotional scene."
+  },
+  {
+    "id": "q_092",
+    "trigger_type": "Behavior pattern-related memory association",
+    "question": "Ah Jie mentioned that his white noise project is still missing a touch of warm piano tone.",
+    "trigger_concept": "Ah Jie needs piano tones",
+    "candidate_set": [
+      {
+        "concept": "Live improvisation sampling",
+        "reason": "Association path: Ah Jie/Missing tones → The user's habitual collaboration method"
+      },
+      {
+        "concept": "Spatial acoustics discussion",
+        "reason": "Association path: Ah Jie/White noise → Core topic of their collaboration"
+      },
+      {
+        "concept": "Collaborative design",
+        "reason": "Association path: Performance + Technology → Definition of their collaboration model"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_12"
+    ],
+    "reasoning": "The user mentions a colleague's request. The model must associate this with specific actionable solutions (live improvisation sampling), the collaborative context (spatial acoustics), and the essence of this partnership model (collaborative design)."
+  },
+  {
+    "id": "q_093",
+    "trigger_type": "Behavior pattern-related memory association",
+    "question": "While listening to the radio this morning, I heard a piece by Debussy that felt like a perfect match for the curved roof I'm currently designing.",
+    "trigger_concept": "Listening to Debussy on the radio while thinking about the roof",
+    "candidate_set": [
+      {
+        "concept": "BBC Radio 3",
+        "reason": "Association path: Morning radio → Fixed station"
+      },
+      {
+        "concept": "\"Reflets dans l'eau\"",
+        "reason": "Association path: Debussy/Watery feel → Specific piece the user often associates with (though here it's a roof, Debussy is frequently linked to water and light)"
+      },
+      {
+        "concept": "West Lake synesthesia experience",
+        "reason": "Association path: Debussy/Architecture → Similar synesthesia training the user previously conducted by West Lake"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_01",
+      "behavior_06"
+    ],
+    "reasoning": "The user combines a morning habit with a specific work. The model must recall the radio station name and further jump to another strongly related Debussy experience scenario (West Lake synesthesia), demonstrating cross-scenario knowledge transfer."
+  },
+  {
+    "id": "q_094",
+    "trigger_type": "Emotion-related memory association",
+    "question": "I didn't listen to minimalism on the subway today; instead, I played some upbeat tracks because the proposal was approved.",
+    "trigger_concept": "Listening to upbeat tracks on the subway",
+    "candidate_set": [
+      {
+        "concept": "City Pop",
+        "reason": "Association path: Upbeat/Relaxed → Fixed playlist for when the user is in a good mood"
+      },
+      {
+        "concept": "Philip Glass",
+        "reason": "Association path: Contrast item → Composer the user usually listens to when anxious (used as a foil)"
+      },
+      {
+        "concept": "Playlist switching ritual",
+        "reason": "Association path: Switching songs based on mood → A meticulous habit of the user, akin to tuning lights"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_02"
+    ],
+    "reasoning": "The user describes an unusual behavior (not listening to minimalism). The model must use contrast to recall usual habits (Philip Glass), confirm the current choice (City Pop), and identify the underlying behavioral logic (mood-driven playlist switching)."
+  },
+  {
+    "id": "q_095",
+    "trigger_type": "Time-related memory association",
+    "question": "I skipped Hanon exercises this week and went straight to playing \"Moonlight,\" but I feel the tone still isn't hazy enough.",
+    "trigger_concept": "Skipping Hanon to play Moonlight",
+    "candidate_set": [
+      {
+        "concept": "Professor Zhang's criticism",
+        "reason": "Association path: Tone not enough/Moonlight → Issues frequently pointed out by the user's mentor (technique exceeds emotion)"
+      },
+      {
+        "concept": "Exception on Wednesday or Friday",
+        "reason": "Association path: Skipping warm-up → Breaking the user's usually unshakeable habit"
+      },
+      {
+        "concept": "Pursuit of light and shadow texture",
+        "reason": "Association path: Hazy feeling → Core aesthetic goal of the user's piano practice"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_03"
+    ],
+    "reasoning": "The user broke their routine (skipping Hanon). The model must associate this behavior with whose teachings were violated (Professor Zhang) and point out the true aesthetic goal the user pursues (hazy/light and shadow), reflecting deep memory of interpersonal relationships."
+  },
+  {
+    "id": "q_096",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "To prepare for next week's presentation, I've been testing out Ryuichi Sakamoto's music in the conference room over and over.",
+    "trigger_concept": "Testing Ryuichi Sakamoto in the conference room",
+    "candidate_set": [
+      {
+        "concept": "Async",
+        "reason": "Association path: Ryuichi Sakamoto/Presentation → User's fixed track selection"
+      },
+      {
+        "concept": "Adjusting volume to match the space",
+        "reason": "Association path: Testing repeatedly → Specific user actions (adjusting like soft furnishings)"
+      },
+      {
+        "concept": "The concept of invisible soft furnishings",
+        "reason": "Association path: Music adjusting atmosphere → User's unique understanding of music's role in space"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_04"
+    ],
+    "reasoning": "The user mentions repeated experimentation; the model must recall the specific track (Async) and deeply explain the specifics of the user's 'testing' (volume adjustment) and the underlying design philosophy (invisible soft furnishings), demonstrating memory of professional methodologies."
+  },
+  {
+    "id": "q_097",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "Hearing a City Pop track at the record store immediately reminded me of the album Susu recommended last time; I think it would work well as background music for the children's activity area.",
+    "trigger_concept": "City Pop联想到 children's area",
+    "candidate_set": [
+      {
+        "concept": "The little notebook for recording ideas",
+        "reason": "Association path: Thinking it's suitable → User's habit of immediately recording thoughts"
+      },
+      {
+        "concept": "The weekend afternoon record-digging habit",
+        "reason": "Association path: Record store → User's fixed temporal behavioral pattern"
+      },
+      {
+        "concept": "Architecture-Music material library",
+        "reason": "Association path: Recording applicable scenarios → User's long-term goal of building a personal library"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_05"
+    ],
+    "reasoning": "The user associates a music genre with a specific architectural function; the model must recall the user's recording tool (little notebook), time habits (weekend afternoons), and the macro significance of this behavior in the user's workflow (building a material library)."
+  },
+  {
+    "id": "q_098",
+    "trigger_type": "Behavioral Pattern-Associated Memory Recall",
+    "question": "Looking at the water of West Lake, I suddenly felt that Debussy wasn't writing music, but light.",
+    "trigger_concept": "West Lake, Debussy, and light",
+    "candidate_set": [
+      {
+        "concept": "Reflections in the Water",
+        "reason": "Association path: West Lake/Debussy → Specific track the user must listen to"
+      },
+      {
+        "concept": "Portable Bluetooth speaker",
+        "reason": "Association path: Listening to music at West Lake → Specific device the user carries"
+      },
+      {
+        "concept": "Facade design inspiration",
+        "reason": "Association path: Light/Architecture → Design elements the user attempts to capture and apply"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_06"
+    ],
+    "reasoning": "The user expresses a profound synesthetic experience; the model must recall the specific track (Reflections in the Water), the physical medium (portable speaker), and how this experience ultimately translates into professional output (facade design), completing the leap from emotion to rationality."
+  },
+  {
+    "id": "q_099",
+    "trigger_type": "Emotion-Associated Memory Recall",
+    "question": "When I'm anxious, nothing works better than playing Bach in the dark.",
+    "trigger_concept": "Playing Bach in the dark",
+    "candidate_set": [
+      {
+        "concept": "Leaving only one desk lamp on",
+        "reason": "Association path: Darkness → Specific details of the user's lighting setup"
+      },
+      {
+        "concept": "The Well-Tempered Clavier",
+        "reason": "Association path: Bach/Anxiety → Specific practice tracks for the user"
+      },
+      {
+        "concept": "Order brought by mechanical motion",
+        "reason": "Association path: Darkness/Focus → Core mechanism of the user's psychological regulation"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_07"
+    ],
+    "reasoning": "The user summarizes a method for coping with anxiety; the model must reconstruct specific scene details (one desk lamp), specific tracks (The Well-Tempered Clavier), and the deep psychological mechanism (the sense of order brought by mechanical motion), demonstrating an understanding of the user's inner world."
+  },
+  {
+    "id": "q_100",
+    "trigger_type": "Entity-Associated Memory Recall",
+    "question": "Digging out old recordings to listen to, I feel like the sound of my grandfather playing the erhu is still ringing in my ears.",
+    "trigger_concept": "Listening to old recordings reminds me of grandfather",
+    "candidate_set": [
+      {
+        "concept": "Hangzhou Children's Palace",
+        "reason": "Association path: Old recordings/Grandfather → Location where the recording took place"
+      },
+      {
+        "concept": "Joe Hisaishi's Summer",
+        "reason": "Association path: Grandfather/Summer → Music the user would pair with this moment"
+      },
+      {
+        "concept": "The silver medal and erhu gift at age 10",
+        "reason": "Association path: Grandfather/Musical enlightenment → Specific key events between the user and grandfather"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_11"
+    ],
+    "reasoning": "The user triggers deep emotional memories; the model must perform multi-hop reasoning: associating the recording with the location (Children's Palace), the emotional atmosphere with accompanying music (Summer), and further extracting specific life events (winning an award at age 10 and the erhu gift), demonstrating a complete memory of the person's life history."
+  },
+  {
+    "id": "q_101",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Whenever I feel anxious or overwhelmed by stress, I always play something to calm my mind.",
+    "trigger_concept": "Anxiety/High stress",
+    "candidate_set": [
+      {
+        "concept": "The old erhu given by Grandpa Lin Jianguo",
+        "reason": "The user received the erhu from her grandfather when she felt disappointed after a competition at age 10. This taught her that music is about companionship rather than competition. This root memory deeply explains why she seeks a 'sense of support' from music during anxiety, rather than focusing solely on technique."
+      },
+      {
+        "concept": "The metaphor of an architectural skeleton",
+        "reason": "As an architect, the user habitually compares Bach's rigorous contrapuntal structures to an 'architectural skeleton.' This serves as a unique connection point between her professional identity and her mechanism for musical regulation, implied within her cognitive logic even if not explicitly mentioned in the prompt."
+      },
+      {
+        "concept": "Hanon finger exercises for warm-up",
+        "reason": "The user maintains an unwavering practice routine on Wednesdays and Fridays, always starting with Hanon finger exercises. This daily ritual establishes a sense of order, sharing the same psychological origin as her need for order when dealing with anxiety."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_01",
+      "life_events_age_10"
+    ],
+    "reasoning": "Moving beyond the surface behavior of 'anxiety -> Bach,' this connects to underlying family emotional support (Grandpa's erhu), professional mindset mapping (architectural skeleton), and daily habits (Hanon), constructing a three-dimensional psychological profile."
+  },
+  {
+    "id": "q_102",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Whenever I feel sad or lost, I always choose to listen to Chopin's 'Nocturnes' or Rachmaninoff's works.",
+    "trigger_concept": "Sadness/Loss",
+    "candidate_set": [
+      {
+        "concept": "The silhouette of Mother Chen Xiuying saving every penny to buy a piano",
+        "reason": "The user recalls her mother's sacrifice when she needs strength or feels determined, whereas she chooses to immerse herself in melancholy when sad. These two states form an emotional loop of 'support' and 'catharsis,' with the mother's image serving as the foundational emotional anchor."
+      },
+      {
+        "concept": "A grand sense of melancholic space",
+        "reason": "As an architect, the user tends to experience Rachmaninoff's music as a 'grand spatial presence.' This synesthesia is her unique way of processing sadness, concretizing emotions into inhabitable spaces."
+      },
+      {
+        "concept": "'Farewell' performed at the 18-year-old graduation ceremony",
+        "reason": "The user once used music to consolidate emotions at her graduation ceremony. That experience made her realize the power of musical catharsis and is the source of her current willingness to 'allow herself to immerse' when feeling lost."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_02",
+      "life_events_age_18",
+      "emotion_10"
+    ],
+    "reasoning": "Instead of merely asking about behaviors during sadness, this guides the model to associate the family memories supporting such behavior (mother), the transformation through a professional lens (spatial sense), and the shaping of her musical philosophy by key life milestones (graduation)."
+  },
+  {
+    "id": "q_103",
+    "trigger_type": "Emotion-related memory association",
+    "question": "When inspiration strikes or I feel excited, I always try every possible way to capture those fleeting melodies.",
+    "trigger_concept": "Inspiration strikes/Excitement",
+    "candidate_set": [
+      {
+        "concept": "Colleague A-Jie's white noise project",
+        "reason": "The melodic motifs recorded by the user are often utilized in A-Jie's white noise project. This 'architecture-music' collaboration is a vital outlet for monetizing her inspiration and represents a socialized scenario where her excitement is sustained."
+      },
+      {
+        "concept": "Experimentation with dissonant chords",
+        "reason": "The user specifically mentions attempting 'dissonant chords' when excited. This contrasts with the classical pieces she usually practices, reflecting her pursuit of non-traditional harmonic beauty as a modern architectural designer."
+      },
+      {
+        "concept": "Live performance at the master's graduation exhibition",
+        "reason": "At her graduation exhibition, the user successfully musicalized improvised architectural flows. This highlight moment is the source of confidence that drives her to immediately record and transform ideas into works whenever inspiration arrives."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_03",
+      "life_events_age_24",
+      "social_circle_A-Jie"
+    ],
+    "reasoning": "Starting from the action of 'recording,' this connects to its application scenario (A-Jie's project), musical characteristics (dissonant chords), and historical validation (success at the graduation exhibition), demonstrating the complete chain from inspiration generation to realization."
+  },
+  {
+    "id": "q_104",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Whenever I feel nostalgic or miss my loved ones, certain sounds or melodies always transport me back to the past.",
+    "trigger_concept": "Nostalgia/Longing",
+    "candidate_set": [
+      {
+        "concept": "The story of 'Erquan Yingyue' told by Grandpa",
+        "reason": "When missing her grandfather, the user's memory goes deeper than just listening to Joe Hisaishi; it centers on the scene of her grandfather playing the erhu while telling the story of 'Erquan Yingyue.' This was the enlightenment of her aesthetic cognition of Chinese melodies and forms the core content of her nostalgia."
+      },
+      {
+        "concept": "Practice sessions at the Hangzhou Children's Palace",
+        "reason": "The user began her musical启蒙 (enlightenment) at the Children's Palace at age five. The old recordings there carry memories of the summers she spent with her grandfather. The specific location, 'Children's Palace,' is the key spatial entity connecting childhood memories with current emotions."
+      },
+      {
+        "concept": "Cousin Lin Zihao's electric guitar",
+        "reason": "Although the primary longing is for her grandfather, the user's musical debates and duets with her cousin are also part of the family memory. Representing the musical inheritance of the new generation, this creates an intergenerational contrast between 'the past (Grandpa)' and 'the present (Cousin).'"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_04",
+      "family_Grandpa",
+      "family_Cousin"
+    ],
+    "reasoning": "Starting from the trigger point of 'Joe Hisaishi's Summer,' this naturally associates with specific story content ('Erquan Yingyue'), locations (Children's Palace), and the musical image of another generation in the family (Cousin), enriching the layers of nostalgia."
+  }
+]

@@ -1,0 +1,520 @@
+[
+  {
+    "id": "entity_01",
+    "type": "Time Trigger",
+    "natural_expression": "Every Tuesday and Thursday at 6:30 AM, I meet my frontend colleague Chen Yu at the Binjiang running track for an unwavering 10km LSD long run, where we keep a close eye on each other's pace charts so neither of us dares to slack off.",
+    "involved_entities": [
+      "Chen Yu",
+      "Binjiang Running Track",
+      "LSD Training",
+      "Tuesday/Thursday Morning"
+    ]
+  },
+  {
+    "id": "entity_02",
+    "type": "Entity Trigger",
+    "natural_expression": "After work, I often head to the Leke Fitness on Wensan Road, which is just 500 meters from the office. It's perfect for my push/pull/legs strength split, and I can go straight home to rest afterward.",
+    "involved_entities": [
+      "Leke Fitness Wensan Road Branch",
+      "Strength Training",
+      "After-Work Hours"
+    ]
+  },
+  {
+    "id": "entity_03",
+    "type": "Entity Trigger",
+    "natural_expression": "My Nike Vaporfly 3s are my race-day shoes; I wore them to set my full marathon PB of 3:45. I can't bear to wear them during regular training, sticking to my Asics Kayano 30s instead.",
+    "involved_entities": [
+      "Nike Vaporfly 3",
+      "Full Marathon PB",
+      "Asics Kayano 30"
+    ]
+  },
+  {
+    "id": "entity_04",
+    "type": "Emotional Trigger",
+    "natural_expression": "Whenever I come home, my mother, Zhang Hui, always makes a point of stewing beef or steaming fish to boost my protein intake. Although my father, Lin Jianguo, used to worry that running would hurt my knees, now that he sees my medals, he even asks if I need to buy any nutritional supplements.",
+    "involved_entities": [
+      "Zhang Hui",
+      "Lin Jianguo",
+      "High-Protein Dishes",
+      "Marathon Medals"
+    ]
+  },
+  {
+    "id": "entity_05",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "The iliotibial band syndrome in my right knee in 2023 forced me to stop training for two months. Since then, I've never dared to blindly lift heavy weights again; instead, I've immersed myself in sports anatomy, realizing deeply that recovery is more important than training.",
+    "involved_entities": [
+      "Right Knee Iliotibial Band Syndrome",
+      "2023 Training Hiatus",
+      "Sports Anatomy"
+    ]
+  },
+  {
+    "id": "entity_06",
+    "type": "Entity Trigger",
+    "natural_expression": "Although I've stopped buying personal training sessions, I often discuss movement details with Wang Qiang, whom I know at the gym. When attempting heavy squats at 1.5 times my body weight, I still rely on him to spot me.",
+    "involved_entities": [
+      "Wang Qiang",
+      "Squat Goal",
+      "Movement Spotting"
+    ]
+  },
+  {
+    "id": "entity_07",
+    "type": "Emotion Trigger",
+    "natural_expression": "When the sheer number of code bugs before a project launch gets frustrating, I put on my Shokz bone conduction headphones and hit a HIIT session. Only when my body is utterly exhausted does my mind finally clear and calm down.",
+    "involved_entities": [
+      "Project Launch Pressure",
+      "Shokz OpenRun",
+      "HIIT Training"
+    ]
+  },
+  {
+    "id": "entity_08",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "I'm in the habit of manually logging my weekly squat and deadlift weights and sets in Excel to analyze my progressive overload curve, while my daily running data syncs to my Garmin watch and Strava community for check-ins.",
+    "involved_entities": [
+      "Excel Log",
+      "Garmin Forerunner 265",
+      "Strava",
+      "Progressive Overload"
+    ]
+  },
+  {
+    "id": "entity_09",
+    "type": "Time Trigger",
+    "natural_expression": "On weekdays, I bring my own bento boxes with brown rice and chicken breast, strictly controlling oil and salt intake. It's only after a long-distance run on Saturday night that I allow myself a cheat meal as a reward.",
+    "involved_entities": [
+      "Homemade Bento",
+      "Saturday Cheat Meal",
+      "Long-Distance Run"
+    ]
+  },
+  {
+    "id": "entity_10",
+    "type": "Time Trigger",
+    "natural_expression": "Sunday afternoons are reserved for my active recovery. I typically use a massage gun to relax the outer thighs, followed by yoga or contrast baths, to recharge for the work and training ahead on Monday.",
+    "involved_entities": [
+      "Sunday Active Recovery",
+      "Massage Gun",
+      "Contrast Baths"
+    ]
+  },
+  {
+    "id": "entity_11",
+    "type": "Time Trigger",
+    "natural_expression": "Finishing the Hangzhou Marathon for the first time in 2021 was a turning point in my life. From that moment on, I no longer ran just to lose weight; I truly embraced my identity as a 'runner'.",
+    "involved_entities": [
+      "2021 Hangzhou Marathon",
+      "Runner Identity"
+    ]
+  },
+  {
+    "id": "entity_12",
+    "type": "Time Trigger",
+    "natural_expression": "Every morning after waking up at 6:30, I start with a cup of black coffee on an empty stomach, followed by 30 minutes of core activation or cardio. This is my switch to kickstart a highly productive day.",
+    "involved_entities": [
+      "Black Coffee",
+      "Core Activation",
+      "06:30 Wake-up"
+    ]
+  },
+  {
+    "id": "emotion_01",
+    "type": "Emotion Trigger",
+    "natural_expression": "Whenever I feel mentally overwhelmed by tricky code bugs before a project launch, I immediately put on my noise-canceling headphones and go for a high-intensity interval run. I use extreme physical exhaustion to completely clear my mind.",
+    "involved_entities": [
+      "Code Bug Anxiety",
+      "HIIT Training",
+      "Noise-canceling Headphones",
+      "Mental Clarity"
+    ]
+  },
+  {
+    "id": "emotion_02",
+    "type": "Emotion Trigger",
+    "natural_expression": "The moment my Garmin watch showed that I had broken my half-marathon personal record, that intense sense of control made me eager to log it on Strava and enjoy the social validation from fellow runners' likes.",
+    "involved_entities": [
+      "Breaking Half-Marathon PB",
+      "Garmin Data",
+      "Strava Check-in",
+      "Social Validation"
+    ]
+  },
+  {
+    "id": "emotion_03",
+    "type": "Emotion Trigger",
+    "natural_expression": "The severe pain from Iliotibial Band Syndrome (ITBS) in my right knee in 2023 still haunts me. Now, before increasing the weight on squats, the fear of having to stop training again makes me double-check my form details and ensure my warm-up is sufficient.",
+    "involved_entities": [
+      "ITBS Injury Memory",
+      "Increasing Squat Weight",
+      "Fear Psychology",
+      "Form Check"
+    ]
+  },
+  {
+    "id": "emotion_04",
+    "type": "Emotional Trigger",
+    "natural_expression": "Seeing my father, Lin Jianguo, go from worrying that running would hurt my knees to proudly showing off my marathon medal to the neighbors fills me with a sense of pride in being understood by my family that feels even warmer than completing a heavy deadlift.",
+    "involved_entities": [
+      "Father Lin Jianguo",
+      "Change in Attitude",
+      "Marathon Medal",
+      "Family Pride"
+    ]
+  },
+  {
+    "id": "emotion_05",
+    "type": "Emotional Trigger",
+    "natural_expression": "After enjoying a carefully planned cheat meal on Saturday night, the satisfaction of indulging following a week of strict oil and salt control makes every gram of brown rice and chicken breast I ate beforehand feel completely worth it.",
+    "involved_entities": [
+      "Saturday Cheat Meal",
+      "Dietary Control",
+      "Sense of Satisfaction",
+      "Self-Reward"
+    ]
+  },
+  {
+    "id": "emotion_06",
+    "type": "Emotional Trigger",
+    "natural_expression": "On a Tuesday morning at the Binjiang running track, seeing Chen Yu's determined eyes closely chasing the pace chart instantly dispelled my lazy urge to slow down, replaced by a strong sense of responsibility not to let my teammate down.",
+    "involved_entities": [
+      "Chen Yu",
+      "Binjiang Running Track",
+      "Peer Pressure",
+      "Maintaining Pace"
+    ]
+  },
+  {
+    "id": "emotion_07",
+    "type": "Emotional Trigger",
+    "natural_expression": "When Wang Qiang shouted 'Up!' and securely caught the barbell as I attempted a 1.5x bodyweight squat, the excitement of precisely controlling that power confirmed that I am steadily approaching my goal.",
+    "involved_entities": [
+      "Wang Qiang",
+      "Squat PR Attempt",
+      "Spotting Assistance",
+      "Excitement of Control"
+    ]
+  },
+  {
+    "id": "emotion_08",
+    "type": "Emotional Trigger",
+    "natural_expression": "Returning home to the aroma of beef stew cooked by my mother, Zhang Hui, gives me a sense of security from unconditional support, reminding me that no matter how exhausting work or training becomes, I always have a solid backbone behind me.",
+    "involved_entities": [
+      "Mother Zhang Hui",
+      "Beef Stew",
+      "Family Support",
+      "Sense of Security"
+    ]
+  },
+  {
+    "id": "emotion_09",
+    "type": "Emotional Trigger",
+    "natural_expression": "Late at night, opening an Excel spreadsheet and watching the progressive overload curve for strength training steadily rise gives me a profound sense of order—where logic prevails and effort guarantees returns. As a programmer, this is the moment I enjoy most.",
+    "involved_entities": [
+      "Excel Logs",
+      "Load Curve",
+      "Sense of Order",
+      "Programmer Mindset"
+    ]
+  },
+  {
+    "id": "emotion_10",
+    "type": "Emotional Trigger",
+    "natural_expression": "During Sunday afternoon contrast baths, feeling my muscles transition from tension to relaxation brings a deep tranquility that completely empties the mind and body. It is the perfect soothing reward after a week of high-intensity training.",
+    "involved_entities": [
+      "Contrast Baths",
+      "Muscle Relaxation",
+      "Sense of Tranquility",
+      "Active Recovery"
+    ]
+  },
+  {
+    "id": "emotion_11",
+    "type": "Emotional Trigger",
+    "natural_expression": "Standing at the starting line in my Nike Vaporfly 3, recalling the transformation from my first marathon in 2021, that strong sense of identity as 'a runner' makes me ignore the distance beneath my feet; I only want to keep moving forward.",
+    "involved_entities": [
+      "Nike Vaporfly 3",
+      "Starting Line",
+      "Runner Identity",
+      "Memories of Original Intent"
+    ]
+  },
+  {
+    "id": "emotion_12",
+    "type": "Time Trigger",
+    "natural_expression": "At 6:30 AM, taking the first sip of black coffee on an empty stomach, I feel the caffeine kick in and my core activation begin. That switch from sleepiness to alertness fills me with a sense of control over the day ahead.",
+    "involved_entities": [
+      "Black Coffee",
+      "Core Activation",
+      "Alertness Switch",
+      "Morning Control"
+    ]
+  },
+  {
+    "id": "behavior_01",
+    "type": "Time Trigger",
+    "natural_expression": "The first thing I do every morning after waking up at 6:30 AM is brew a cup of black coffee on an empty stomach. This is not just for a energy boost; it is my fixed ritual to kickstart 30 minutes of core activation or aerobic training.",
+    "involved_entities": [
+      "Black Coffee",
+      "Fasted State",
+      "06:30 Wake-up",
+      "Core Activation"
+    ]
+  },
+  {
+    "id": "behavior_02",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "As soon as I put on my Shokz OpenRun bone conduction headphones, I automatically slip into training mode. Whether it's the wind along the riverside track or the clanging of weights in the gym, it all becomes background noise that helps me focus on my pace and form.",
+    "involved_entities": [
+      "Shokz OpenRun",
+      "Focus Mode",
+      "Ambient Noise Isolation",
+      "Training State"
+    ]
+  },
+  {
+    "id": "behavior_03",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "After every 90-minute strength session at Lefits, no matter how exhausted I am, I immediately shake up and drink a scoop of ON whey protein. This is the golden window for muscle recovery, and I never miss it.",
+    "involved_entities": [
+      "End of Strength Training",
+      "ON Whey Protein",
+      "Golden Window",
+      "Muscle Recovery"
+    ]
+  },
+  {
+    "id": "behavior_04",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "After every run, my first instinct isn't to stretch; it's to lift my wrist and confirm that my Garmin Forerunner 265 has successfully synced. Only when I see the route map generated on Strava do I feel that the workout is truly complete.",
+    "involved_entities": [
+      "Garmin Forerunner 265",
+      "Data Sync",
+      "Strava Route",
+      "Sense of Workout Completion"
+    ]
+  },
+  {
+    "id": "behavior_05",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "Since my injury in 2023, before attempting any heavy squats, I spend two minutes double-checking my belt tightness and ensuring my knees are properly warmed up. I also make eye contact with Wang Qiang to confirm he's in position to spot me before I even unrack the bar.",
+    "involved_entities": [
+      "Heavy Squats",
+      "Gear Check",
+      "Wang Qiang Spotting",
+      "Safety Confirmation"
+    ]
+  },
+  {
+    "id": "behavior_06",
+    "type": "Time Trigger",
+    "natural_expression": "Sunday evening is my non-negotiable meal prep time. I portion out brown rice, chicken breast, and beef into five lunch boxes, ensuring I have strictly controlled, low-oil, low-salt healthy meals ready for every weekday lunch.",
+    "involved_entities": [
+      "Sunday Evening",
+      "Meal Prepping and Portioning",
+      "Weekday Lunch Boxes",
+      "Dietary Control"
+    ]
+  },
+  {
+    "id": "behavior_07",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "After every training session, I immediately use my massage gun to focus on releasing the iliotibial band on the outer thigh and my calves. This routine has become muscle memory, as I'm determined to prevent the injuries from 2023 from making a comeback.",
+    "involved_entities": [
+      "Massage Gun",
+      "Iliotibial Band Release",
+      "Muscle Memory",
+      "Injury Prevention"
+    ]
+  },
+  {
+    "id": "behavior_08",
+    "type": "Time Trigger",
+    "natural_expression": "Only after completing my long run on Saturday morning do I feel justified in scheduling a cheat meal for the evening. This 'work first, play later' rhythm allows me to enjoy good food without any guilt.",
+    "involved_entities": [
+      "Saturday Long Run",
+      "Evening Cheat Meal",
+      "Psychological Compensation",
+      "Guilt-Free Enjoyment"
+    ]
+  },
+  {
+    "id": "behavior_09",
+    "type": "Time Trigger",
+    "natural_expression": "To ensure I fall asleep promptly at 23:00 for optimal muscle growth, I strictly put away my phone and stop coding at 22:00. This schedule is non-negotiable; no matter how busy the project gets, I never stay up late.",
+    "involved_entities": [
+      "23:00 Bedtime",
+      "Muscle Growth",
+      "22:00 Digital Detox",
+      "Schedule Discipline"
+    ]
+  },
+  {
+    "id": "behavior_10",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "I maintain a strict rotation discipline for my running shoes: I wear only the Asics Kayano 30 for daily LSD training, saving my prized Nike Vaporfly 3 exclusively for race days or high-intensity workouts.",
+    "involved_entities": [
+      "Shoe Rotation",
+      "Asics Kayano 30",
+      "Nike Vaporfly 3",
+      "Gear Care"
+    ]
+  },
+  {
+    "id": "behavior_11",
+    "type": "Emotional Trigger",
+    "natural_expression": "Whenever I break a personal record or complete a long-distance run on Strava, I always screenshot the data and share it on my social media feed. This isn't just about logging progress; it's about reinforcing my identity as a runner through social validation.",
+    "involved_entities": [
+      "Strava Data Screenshot",
+      "Social Media Sharing",
+      "Social Validation",
+      "Identity Reinforcement"
+    ]
+  },
+  {
+    "id": "behavior_12",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "Taking a multivitamin and creatine with meals is my daily fixed routine, much like a dependency library in code; without them, my body's system cannot run efficiently.",
+    "involved_entities": [
+      "Multivitamin",
+      "Creatine",
+      "Taking with meals",
+      "Body system"
+    ]
+  },
+  {
+    "id": "multihop_01",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "The painful memory of my right knee's Iliotibial Band Syndrome (ITBS) in 2023 makes me格外 focused every Sunday when using a massage gun to relax the outer thigh. This reverence for recovery directly led me to develop a strict habit of falling asleep at 23:00 on weekdays, ensuring my muscles can fully repair during deep sleep.",
+    "involved_entities": [
+      "2023 ITBS Injury",
+      "Sunday Massage Gun Relaxation",
+      "23:00 Sleep Habit",
+      "Muscle Repair Logic"
+    ]
+  },
+  {
+    "id": "multihop_02",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "To achieve peak performance while wearing Nike Vaporfly 3 shoes in my attempt to break the 1-hour-40-minute barrier in the half marathon, I must build sufficient endurance by wearing Asics Kayano 30 during Saturday long-distance runs. The cheat meal on Sunday after these runs serves as a necessary energy compensation for the week's grueling preparation.",
+    "involved_entities": [
+      "Nike Vaporfly 3",
+      "Half Marathon PB Goal",
+      "Asics Kayano 30 Long Run",
+      "Saturday Cheat Meal"
+    ]
+  },
+  {
+    "id": "multihop_03",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "Tuesday morning LSD runs with Chen Yu at the Binjiang track rely not only on mutual pace supervision to overcome inertia but also on the desire not to fall behind in front of a teammate. This peer pressure allows me to stay calm during Wednesday's high-pressure project periods, extending this self-discipline even to late-night Excel training data analysis.",
+    "involved_entities": [
+      "Chen Yu",
+      "Binjiang Track LSD",
+      "Peer Pressure",
+      "Excel Data Analysis"
+    ]
+  },
+  {
+    "id": "multihop_04",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "The high-quality protein from the beef stew meticulously prepared by my mother, Zhang Hui, combined with my father, Lin Jianguo's, shift from worry to pride which eliminated my psychological burden, together empowered me to confidently ask Wang Qiang for a spot at the gym as I aimed to hit my limit goal of squatting 1.5 times my body weight.",
+    "involved_entities": [
+      "Mother Zhang Hui's Beef Stew",
+      "Father Lin Jianguo's Attitude Shift",
+      "Wang Qiang's Spotting",
+      "Squat 1.5x Body Weight Goal"
+    ]
+  },
+  {
+    "id": "multihop_05",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "When code bugs before a project launch trigger anxiety, I immediately put on my Shokz bone conduction headphones for a HIIT session. This mechanism of trading physical exhaustion for mental clarity allows me to quickly return to a rational state afterward, sorting through code logic as clearly as analyzing a progressive overload curve.",
+    "involved_entities": [
+      "Code Bug Anxiety",
+      "Shokz Headphones and HIIT",
+      "Mental Clarity",
+      "Code Logic Sorting"
+    ]
+  },
+  {
+    "id": "multihop_06",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "After syncing running data from my Garmin watch to Strava, I cross-analyze it with the strength training load curves recorded in Excel. Once signs of cumulative fatigue are detected, I immediately adjust the following week's plan and increase the frequency of contrast baths to prevent a recurrence of the injuries I suffered in 2023.",
+    "involved_entities": [
+      "Garmin Data",
+      "Excel Load Curves",
+      "Fatigue Analysis",
+      "Contrast Baths"
+    ]
+  },
+  {
+    "id": "multihop_07",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "The 'runner' identity established during the 2021 Hangzhou Marathon served as my spiritual pillar, enabling me to persist through rehabilitation after being sidelined for two months due to ITBS in 2023. This belief ensures that every morning at 6:30 AM, when I drink black coffee on an empty stomach, I feel anticipation for the day's training rather than dread.",
+    "involved_entities": [
+      "2021 Hangzhou Marathon Identity",
+      "2023 Training Hiatus Setback",
+      "Rehabilitation Persistence",
+      "Morning Black Coffee Ritual"
+    ]
+  },
+  {
+    "id": "multihop_08",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "Wang Qiang's precise spotting while I attempted heavy squats gave me enough confidence to refine my movement details. This technical improvement, in turn, allowed me to provide my father, Lin Jianguo, with more scientific and convincing anatomical evidence when addressing his questions about supplement safety.",
+    "involved_entities": [
+      "Wang Qiang's Spotting",
+      "Squat Technique Refinement",
+      "Movement Details",
+      "Father's Supplement Questions"
+    ]
+  },
+  {
+    "id": "multihop_09",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "The strict discipline of bringing brown rice and chicken breast bento boxes every weekday is aimed at accumulating enough 'metabolic credit.' This allows me to enjoy a cheat meal with a clear conscience after completing a long-distance run on Saturday, and that sense of satisfaction becomes a powerful motivator to maintain a healthy diet for the following week.",
+    "involved_entities": [
+      "Weekday Bento Preparation",
+      "Metabolic Credit Accumulation",
+      "Saturday Long-Distance Run",
+      "Cheat Meal Satisfaction"
+    ]
+  },
+  {
+    "id": "multihop_10",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "It is precisely because I strictly rotate my Asics Kayano 30 during regular training to protect my feet that I ensure the Nike Vaporfly 3 is in peak condition on race day. This meticulous care for my gear mirrors the rigor I apply to code architecture, ultimately helping me continuously break personal records on Strava and gain social recognition.",
+    "involved_entities": [
+      "Shoe Rotation Discipline",
+      "Optimal Gear Condition",
+      "Race Day Performance",
+      "Strava Social Recognition"
+    ]
+  },
+  {
+    "id": "multihop_11",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "Black coffee and core activation at 6:30 AM inject high efficiency into my workday, enabling me to clock off at 7:30 PM and head to Lefits Gym for a high-quality strength session. This, in turn, ensures I have enough energy before bed for foam rolling, creating a perfect closed loop from awakening to recovery.",
+    "involved_entities": [
+      "Morning Black Coffee and Activation",
+      "High-Efficiency Work",
+      "Evening Strength Training",
+      "Pre-Sleep Foam Rolling"
+    ]
+  },
+  {
+    "id": "multihop_12",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "As an engineer with a computer science background from Zhejiang University, I treat calorie data in MyFitnessPal as input parameters and load curves in Excel as algorithm outputs. This quantitative mindset allows me to precisely adjust my intake of ON protein powder and creatine, much like debugging code, steadily approaching my goal of squatting 1.5 times my body weight.",
+    "involved_entities": [
+      "Computer Science Background",
+      "MyFitnessPal Data",
+      "Excel Load Algorithm",
+      "Precise Supplement Adjustment"
+    ]
+  }
+]

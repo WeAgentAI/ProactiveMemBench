@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "q_001",
+    "trigger_type": "Time-related memory association",
+    "question": "Suddenly reminded of that cold night in the winter of 2021.",
+    "trigger_concept": "Winter 2021",
+    "candidate_set": [
+      {
+        "concept": "Downstairs from the office",
+        "reason": "The user found Mochi next to a trash bin downstairs from their office while heading home after working late in the winter of 2021."
+      },
+      {
+        "concept": "Ringworm treatment",
+        "reason": "When Mochi was first adopted in the winter of 2021, he suffered from severe ringworm and required two months of treatment to fully recover."
+      },
+      {
+        "concept": "Cardboard box",
+        "reason": "At the time, Mochi had been abandoned inside a cardboard box, which is a key detail of the adoption story."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggered by the specific adoption timeframe, associating it with the location, the pet's health condition, and specific items from the scene."
+  },
+  {
+    "id": "q_002",
+    "trigger_type": "Time-related memory association",
+    "question": "The memory of that ordeal Mochi went through in 2023 keeps coming back.",
+    "trigger_concept": "2023 accident",
+    "candidate_set": [
+      {
+        "concept": "Plastic string",
+        "reason": "In 2023, the specific foreign object Mochi accidentally ingested was a plastic string, which caused an intestinal obstruction."
+      },
+      {
+        "concept": "Emergency room memory",
+        "reason": "That accident happened late at night; Lin Xiao took Mochi to the emergency room, marking the turning point where she realized pets are family."
+      },
+      {
+        "concept": "Small items",
+        "reason": "After this incident, Lin Xiao began strictly storing all small household items to prevent accidental ingestion from happening again."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggered by the year and a negative event, associating it with the cause of illness, the medical scenario, and subsequent behavioral changes."
+  },
+  {
+    "id": "q_003",
+    "trigger_type": "Time-related memory association",
+    "question": "Every day at 8 PM when I get home from work, the first thing I usually do is change my clothes.",
+    "trigger_concept": "Off work at 20:00",
+    "candidate_set": [
+      {
+        "concept": "Cat wand",
+        "reason": "Lin Xiao's habit is to play with Mochi using a cat wand for 20 minutes immediately after getting home to burn off his energy."
+      },
+      {
+        "concept": "Leonardo canned food",
+        "reason": "After playtime ends, she feeds him a meal of wet food; Leonardo is one of her preferred brands."
+      },
+      {
+        "concept": "Comb",
+        "reason": "While feeding him, she also takes the opportunity to comb Mochi and remove loose fur."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggered by a fixed evening time, associating it with three specific interactive behaviors and items that occur consecutively during that period."
+  },
+  {
+    "id": "q_004",
+    "trigger_type": "Time-related memory association",
+    "question": "During the big cleaning session every Saturday morning, I mainly focus on deep vacuuming.",
+    "trigger_concept": "Deep vacuuming",
+    "candidate_set": [
+      {
+        "concept": "Cat hair",
+        "reason": "The primary purpose of deep vacuuming is to clean up the cat hair shed by Mochi."
+      },
+      {
+        "concept": "Cat bed",
+        "reason": "The Saturday morning routine includes washing the cat bed and blankets."
+      },
+      {
+        "concept": "Nail trimming",
+        "reason": "Saturday morning is also the fixed time for checking and trimming Mochi's nails."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggered by the weekly cleaning schedule, associating it with the cleaning target, items to be washed, and grooming tasks performed simultaneously."
+  },
+  {
+    "id": "q_005",
+    "trigger_type": "Time-related memory association",
+    "question": "I still remember that during our first move, we specifically chose a house with a large balcony for Mochi's sake.",
+    "trigger_concept": "First move",
+    "candidate_set": [
+      {
+        "concept": "Enclosed balcony",
+        "reason": "When moving in 2022, having an enclosed balcony was one of the key conditions Lin Xiao prioritized."
+      },
+      {
+        "concept": "Pheromone spray",
+        "reason": "To prevent Mochi from experiencing stress during the move, pheromone spray was specifically used to help him adapt."
+      },
+      {
+        "concept": "Sense of responsibility",
+        "reason": "The experience of accompanying Mochi throughout the entire moving process reflects Lin Xiao's sense of responsibility in treating her pet as family."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggered by the milestone event of moving, associating it with housing features, auxiliary tools, and emotional shifts."
+  },
+  {
+    "id": "q_006",
+    "trigger_type": "Time-related memory association",
+    "question": "During those late nights working overtime when I felt lonely, Mochi would always silently stay by my side.",
+    "trigger_concept": "Overtime nights",
+    "candidate_set": [
+      {
+        "concept": "Keyboard",
+        "reason": "Mochi likes to lie on the keyboard to 'supervise' work or jump onto the desk during late-night overtime sessions."
+      },
+      {
+        "concept": "Monitor",
+        "reason": "Mochi often rests beside the monitor, rubbing its head against Lin Xiao's hand to provide companionship."
+      },
+      {
+        "concept": "Anxiety relief",
+        "reason": "This companionship significantly reduces Lin Xiao's work stress and feelings of loneliness within 10 minutes."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggered by a specific work scenario and time, associating the pet's specific interaction locations and the emotional value they bring."
+  },
+  {
+    "id": "q_007",
+    "trigger_type": "Time-related memory association",
+    "question": "Now, the topic Lin's mother always asks about during every video call is feedback on the photos.",
+    "trigger_concept": "Photo feedback",
+    "candidate_set": [
+      {
+        "concept": "Homemade chicken jerky",
+        "reason": "After Lin's mother softened her attitude, she occasionally mails homemade chicken jerky as snacks for Mochi."
+      },
+      {
+        "concept": "Mochi videos",
+        "reason": "The shift in Lin's mother's attitude began after seeing the videos of Mochi that Lin Xiao sent."
+      },
+      {
+        "concept": "Lin's mother",
+        "reason": "Changing from opposition to care, Lin's mother is the family member whose attitude has shifted most noticeably."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggered by current communication habits, associating the past turning point in attitude and current material support."
+  },
+  {
+    "id": "q_008",
+    "trigger_type": "Time-related memory association",
+    "question": "Although Lin's father doesn't say much, the fact that he once bought a heater for the cat is truly touching.",
+    "trigger_concept": "Buying a heater for the cat",
+    "candidate_set": [
+      {
+        "concept": "Bank transfer",
+        "reason": "Lin's father secretly transferred money to Lin Xiao, with the note 'For buying a heater for the cat'."
+      },
+      {
+        "concept": "Screen",
+        "reason": "During video calls, Lin's father only dares to look at the cat through the screen, not quite knowing how to interact."
+      },
+      {
+        "concept": "Taciturn",
+        "reason": "This is a personality trait of Lin's father, contrasting with his silent support."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggered by the father's specific behavior, associating the concrete form of the action, interaction limitations, and personality background."
+  },
+  {
+    "id": "q_009",
+    "trigger_type": "Time-related memory association",
+    "question": "The place Chen Chen and I often go to for weekend gatherings is that pet-friendly park.",
+    "trigger_concept": "Pet-friendly park",
+    "candidate_set": [
+      {
+        "concept": "Golden Retriever",
+        "reason": "Chen Chen owns a Golden Retriever, who is another main character during our gatherings."
+      },
+      {
+        "concept": "Hangzhou Pet-Friendly Park",
+        "reason": "The two of us often arrange to meet at a specific pet-friendly park in Hangzhou for gatherings."
+      },
+      {
+        "concept": "Pet supplies",
+        "reason": "During our gatherings, we often recommend reliable pet supplies to each other."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggered by a social activity scenario, associating the friend's pet type, specific location, and conversation topics."
+  },
+  {
+    "id": "q_010",
+    "trigger_type": "Time-related memory association",
+    "question": "Besides treating patients, Dr. Zhang also interacts with Lin Xiao in the community group regularly.",
+    "trigger_concept": "Dr. Zhang",
+    "candidate_set": [
+      {
+        "concept": "Moments",
+        "reason": "Dr. Zhang often comments on the cat-raising daily life that Lin Xiao shares on Moments."
+      },
+      {
+        "concept": "An'an Pet Hospital",
+        "reason": "This is the hospital where Dr. Zhang works and a medical institution that Lin Xiao trusts deeply."
+      },
+      {
+        "concept": "Vaccines",
+        "reason": "Dr. Zhang is responsible for every check-up and vaccination for Mochi, serving as the primary connection point between doctor and patient."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggered by interpersonal relationships, associating interaction channels outside of consultation hours, workplace, and core service content."
+  },
+  {
+    "id": "q_011",
+    "trigger_type": "Time-related memory association",
+    "question": "Mochi showed absolutely no interest in that expensive electric mouse toy.",
+    "trigger_concept": "Electric mouse",
+    "candidate_set": [
+      {
+        "concept": "Corrugated cardboard scratcher",
+        "reason": "Compared to expensive toys, Mochi prefers simple corrugated cardboard scratchers."
+      },
+      {
+        "concept": "Feather fishing rod toy",
+        "reason": "The electric fishing rod with feathers is one of Mochi's favorite toys."
+      },
+      {
+        "concept": "Preferences",
+        "reason": "This reflects Mochi's unique preferences, favoring simple or highly interactive toys over merely expensive electronic ones."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggered by a negative preference, leading to associations with specific items of positive preference and the underlying logic of those preferences."
+  },
+  {
+    "id": "q_012",
+    "trigger_type": "Time-related memory association",
+    "question": "After the accidental ingestion crisis in 2023, Lin Xiao immediately purchased coverage for Mochi.",
+    "trigger_concept": "Accidental ingestion crisis",
+    "candidate_set": [
+      {
+        "concept": "Pet health insurance",
+        "reason": "The ingestion incident prompted Lin Xiao to purchase pet health insurance to mitigate future risks."
+      },
+      {
+        "concept": "Pet first aid knowledge",
+        "reason": "Following the crisis, Lin Xiao proactively began learning pet first aid knowledge."
+      },
+      {
+        "concept": "History of intestinal obstruction",
+        "reason": "The direct reasons for purchasing insurance and learning new skills were Mochi's prior history of intestinal obstruction."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Triggered by a crisis event, leading to associations with subsequent defensive measures (insurance, knowledge) and the specific name of the medical history."
+  },
+  {
+    "id": "q_013",
+    "trigger_type": "Time-related memory association",
+    "question": "The 'alarm clock' that wakes Lin Xiao up every morning at 7:30 is actually the automatic feeder.",
+    "trigger_concept": "Automatic feeder",
+    "candidate_set": [
+      {
+        "concept": "Mochi",
+        "reason": "Actually, it is Mochi stepping on Lin Xiao to wake him up; he is the real 'alarm clock'."
+      },
+      {
+        "concept": "Litter box",
+        "reason": "The first action after waking up is usually cleaning the litter box."
+      },
+      {
+        "concept": "Fresh drinking water",
+        "reason": "The morning routine also includes replacing the fresh drinking water."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggered by morning equipment and time, leading to associations with the actual awakener and subsequent cleaning and feeding actions."
+  },
+  {
+    "id": "q_014",
+    "trigger_type": "Time-related memory association",
+    "question": "The main reason for visiting the pet store every quarter is specifically for the professional degreasing treatment.",
+    "trigger_concept": "Professional degreasing",
+    "candidate_set": [
+      {
+        "concept": "Nail grinding",
+        "reason": "During quarterly visits to the pet store, professional nail grinding is performed in addition to degreasing."
+      },
+      {
+        "concept": "Imported shampoo",
+        "reason": "In contrast, when Lin Xiao bathes Mochi at home every two weeks, he uses imported shampoo."
+      },
+      {
+        "concept": "Silver shaded British Shorthair",
+        "reason": "As a Silver shaded British Shorthair, the tail is prone to becoming oily, making 'degreasing' a specific grooming requirement."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggered by periodic professional grooming, leading to associations with other services performed at the same time, comparisons with home care, and breed-specific characteristics."
+  },
+  {
+    "id": "q_015",
+    "trigger_type": "Time-related memory association",
+    "question": "The skin disease Mochi suffered from when first arriving home was ringworm.",
+    "trigger_concept": "History of ringworm",
+    "candidate_set": [
+      {
+        "concept": "Ear mites",
+        "reason": "During the initial adoption period, Mochi suffered from both severe ringworm and ear mites."
+      },
+      {
+        "concept": "Medication treatment",
+        "reason": "Both conditions were cured after two months of medication treatment."
+      },
+      {
+        "concept": "2021 adoption experience",
+        "reason": "These health issues occurred during the winter of 2021, right after adoption."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggered by a specific medical history, leading to associations with a concurrent disease, the treatment method, and the temporal context in which it occurred."
+  },
+  {
+    "id": "q_016",
+    "trigger_type": "Time-related memory association",
+    "question": "When Lin Xiao is under high stress, holding Mochi for a while quickly calms her down.",
+    "trigger_concept": "Anxiety relief",
+    "candidate_set": [
+      {
+        "concept": "Purring sound",
+        "reason": "Lin Xiao calms her emotions by feeling the cat's purring and body warmth."
+      },
+      {
+        "concept": "Sofa",
+        "reason": "She usually picks up Mochi and curls up on the sofa for self-soothing."
+      },
+      {
+        "concept": "10 minutes",
+        "reason": "Data shows that emotions typically stabilize significantly within 10 minutes."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggered by the outcome of emotional regulation, leading to associations with specific sensory experiences, locations, and quantified time."
+  },
+  {
+    "id": "q_017",
+    "trigger_type": "Time-related memory association",
+    "question": "Mochi instantly wakes up from sleep as soon as he hears the sound of a Lizzy can being opened.",
+    "trigger_concept": "Lizzy canned food",
+    "candidate_set": [
+      {
+        "concept": "Sound of opening a can",
+        "reason": "Mochi is extremely sensitive to the sound of a can being opened and wakes up instantly."
+      },
+      {
+        "concept": "Possessiveness",
+        "reason": "This reaction reflects Mochi's strong possessiveness toward Lin Xiao and his food."
+      },
+      {
+        "concept": "Part freeze-dried treats",
+        "reason": "Besides Lizzy canned food, Part freeze-dried treats are also a staple snack for Lin Xiao and may trigger a similar reaction."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggered by a specific food brand, leading to associations with the auditory signal that causes the reaction, personality traits, and other similar foods."
+  },
+  {
+    "id": "q_018",
+    "trigger_type": "Time-related memory association",
+    "question": "During the move in 2022, Lin Xiao took several days off to stay with the cat the entire time.",
+    "trigger_concept": "First move",
+    "candidate_set": [
+      {
+        "concept": "Two days",
+        "reason": "To prevent Mochi from experiencing stress, Lin Xiao specifically took two days off to accompany him throughout the process."
+      },
+      {
+        "concept": "Pet-friendly",
+        "reason": "This was one of the primary criteria for selecting the house at the time, alongside having an enclosed balcony."
+      },
+      {
+        "concept": "Future Sci-Tech City",
+        "reason": "The new house is located near Future Sci-Tech City in Yuhang District, which was the destination of the move."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Triggered by the moving event, leading to associations with the specific time commitment, house selection criteria, and geographical location."
+  },
+  {
+    "id": "q_019",
+    "trigger_type": "Time-related memory association",
+    "question": "When choosing staple food for the cat, Lin Xiao considers brands other than Orijen.",
+    "trigger_concept": "Orijen",
+    "candidate_set": [
+      {
+        "concept": "Acana",
+        "reason": "Acana is another staple food brand preferred by Lin Xiao, often mentioned alongside Orijen."
+      },
+      {
+        "concept": "Staple food",
+        "reason": "These two brands are primarily used as Mochi's staple food, distinct from snacks."
+      },
+      {
+        "concept": "Income level",
+        "reason": "Choosing these high-end imported brands aligns with Lin Xiao's monthly income of 18k-22k RMB."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggered by a known brand, leading to associations with a parallel brand, the food category, and the underlying financial support."
+  },
+  {
+    "id": "q_020",
+    "trigger_type": "Time-related memory association",
+    "question": "Mochi, this British Shorthair cat, is always very cautious around strangers.",
+    "trigger_concept": "British Shorthair",
+    "candidate_set": [
+      {
+        "concept": "Vigilant",
+        "reason": "Although Mochi is a British Shorthair, he displays a vigilant attitude toward strangers."
+      },
+      {
+        "concept": "Clingy",
+        "reason": "In contrast to his vigilance toward strangers, he is extremely clingy with Lin Xiao."
+      },
+      {
+        "concept": "Aloof and tsundere",
+        "reason": "This describes Mochi's outward appearance, which forms a charming contrast with his clingy inner nature."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggered by the breed label, leading to associations with this specific individual's personality contrasts (vigilant outwardly, clingy inwardly, and aloof in appearance)."
+  },
+  {
+    "id": "q_021",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "I've been working late overtime recently, and Mochi is lying on my keyboard again.",
+    "trigger_concept": "Late-night Overtime",
+    "candidate_set": [
+      {
+        "concept": "2021 Adoption Experience",
+        "reason": "The loneliness of working late at night evokes memories of finding Mochi abandoned downstairs at the company on a cold winter night, creating an emotional loop."
+      },
+      {
+        "concept": "Anxiety Relief",
+        "reason": "The user has a habit of calming down by petting Mochi and listening to its purring when under stress; this is a specific emotional coping mechanism."
+      },
+      {
+        "concept": "Downstairs at the Company",
+        "reason": "Triggers memories of the location where they first met, the starting point of all their stories, creating a spatial and temporal resonance with the current 'company' setting."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "The user mentions working overtime and the cat being on the keyboard. The model needs to associate this with the cold winter night of their first meeting (contrasting with current companionship), specific stress-relief methods, and the exact location where they met."
+  },
+  {
+    "id": "q_022",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "I want to buy some new treats for Mochi; it seems less interested in dry food lately.",
+    "trigger_concept": "Leonardo Canned Food",
+    "candidate_set": [
+      {
+        "concept": "Homemade Chicken Jerky",
+        "reason": "Evokes memories of the loving snacks regularly mailed by Lin's mother after her attitude softened, serving as proof of improved family relations."
+      },
+      {
+        "concept": "Part Freeze-dried Food",
+        "reason": "Another specific brand of treats preferred by the user, belonging to memories of daily dietary preferences."
+      },
+      {
+        "concept": "2023 Ingestion Incident",
+        "reason": "Reminds the user to be wary of small packaging or foreign objects when choosing treats or feeding, a lesson learned from a past intestinal obstruction crisis."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "From the need to buy treats, the association jumps to specialty foods sent by family, other brands preferred by the user, and the feeding safety awareness required due to past medical history."
+  },
+  {
+    "id": "q_023",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "I plan to take Mochi to a pet-friendly park this weekend to get some fresh air.",
+    "trigger_concept": "Pet-friendly Park",
+    "candidate_set": [
+      {
+        "concept": "Chen Chen",
+        "reason": "Evokes memories of the best friend often invited to gather at the park; she is the only pet-owning friend in the social circle."
+      },
+      {
+        "concept": "Golden Retriever",
+        "reason": "Chen Chen's pet, a common companion during weekend gatherings, forming part of the social scene."
+      },
+      {
+        "concept": "2022 Move",
+        "reason": "Recalls the experience of specifically looking for a house with an enclosed balcony for a pet-friendly environment back then, reflecting the importance placed on outdoor/safe environments."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From the need to go out, the association links to specific social partners (Chen Chen and her Golden Retriever) and major past housing decisions made to improve the pet's quality of life."
+  },
+  {
+    "id": "q_024",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Mochi's nails seem to have grown again; I need to find time to trim them.",
+    "trigger_concept": "Nail Trimming",
+    "candidate_set": [
+      {
+        "concept": "Dr. Zhang",
+        "reason": "Evokes memories of a trusted veterinarian who not only handles medical care but also provides professional grooming advice, and may have interacted on related topics via social media."
+      },
+      {
+        "concept": "Pet Grooming Shop",
+        "reason": "The user has a habit of visiting the pet shop every quarter for professional degreasing and nail filing; it is the regular care location."
+      },
+      {
+        "concept": "Sofa",
+        "reason": "If the nails grow too long, they might scratch the sofa that the user often uses to hold the cat for stress relief, linking to potential risks in the living environment."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "From the action of trimming nails, the association links to the professional service provider (Dr. Zhang), the regular care location (pet shop), and the potential household consequences of not trimming (the sofa)."
+  },
+  {
+    "id": "q_025",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Looking at Mochi now, I can't believe it was ever so seriously ill.",
+    "trigger_concept": "History of Ringworm",
+    "candidate_set": [
+      {
+        "concept": "Winter 2021",
+        "reason": "Traces back to the time of illness, precisely that cold winter during the early adoption period when harsh conditions led to low immunity."
+      },
+      {
+        "concept": "Ear Mites",
+        "reason": "Another disease concurrent with ringworm, completing the puzzle of health crises during the early adoption period."
+      },
+      {
+        "concept": "Lin's Mother",
+        "reason": "Evokes memories of the mother's change in attitude, from initially opposing cat ownership due to hygiene concerns to softening after seeing videos of the cat's recovery and sending snacks."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "From the sentiment of recovery, the association jumps back to the specific season of onset, concurrent diseases, and how this process changed the attitude of a family member (the mother)."
+  },
+  {
+    "id": "q_026",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The floor is covered in fur again; looks like it's time for a major cleanup.",
+    "trigger_concept": "Deep Vacuuming",
+    "candidate_set": [
+      {
+        "concept": "Saturday mornings",
+        "reason": "Recalls the user's fixed cleaning schedule, an unshakeable daily routine."
+      },
+      {
+        "concept": "British Shorthair",
+        "reason": "Mochi's breed characteristics determine the amount of shedding, which is the root cause of the cat hair."
+      },
+      {
+        "concept": "Cat bed",
+        "reason": "One of the key targets for deep cleaning, typically requiring weekly washing synchronized with vacuuming."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "From the current situation of cleaning up cat hair, it associates with the fixed execution time, the physiological traits caused by the breed, and the specific cleaning objects."
+  },
+  {
+    "id": "q_027",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "I was just clearing the table and noticed a piece of plastic string was missing; it scared me to death.",
+    "trigger_concept": "Plastic string",
+    "candidate_set": [
+      {
+        "concept": "2023 Ingestion Incident",
+        "reason": "Directly triggers the thrilling memory of that incident which led to an intestinal obstruction, representing the user's biggest trauma."
+      },
+      {
+        "concept": "Emergency Room Memory",
+        "reason": "Recalls the anxious moments of induced vomiting and IV fluids at the hospital that night, a turning point where the user deeply realized the pet is family."
+      },
+      {
+        "concept": "Small items",
+        "reason": "Recalls the strict storage habits formed since then, where all small items in the house must be hidden away."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From discovering a dangerous item (plastic string), it jumps directly to a specific historical accident (2023 ingestion), the emergency medical scene at the time, and the long-term behavioral habits formed as a result."
+  },
+  {
+    "id": "q_028",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "My dad called recently and actually took the initiative to ask about Mochi's winter warmth.",
+    "trigger_concept": "Father Lin",
+    "candidate_set": [
+      {
+        "concept": "Buying a heater for the cat",
+        "reason": "Recalls the special transfer note from the father who secretly sent money, reflecting the details of his silent fatherly love."
+      },
+      {
+        "concept": "Video call",
+        "reason": "The father is not good with words and only dares to interact with the cat through the screen."
+      },
+      {
+        "concept": "2021 Adoption Experience",
+        "reason": "Contrasts the father's current concern for warmth with the family's initial strangeness when the cat was first adopted, reflecting changes over time."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "From the father asking about warmth, it associates with his past specific financial support behavior (buying a heater), his unique way of interacting (watching through the screen), and the long-term process of attitude change."
+  },
+  {
+    "id": "q_029",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Mochi has shown absolutely no interest in that new electric mouse toy recently.",
+    "trigger_concept": "Electric mouse",
+    "candidate_set": [
+      {
+        "concept": "Corrugated cardboard cat scratcher",
+        "reason": "Recalls the type of toy Mochi truly loves, forming a sharp contrast with the expensive electric toy."
+      },
+      {
+        "concept": "Feather fishing rod toy",
+        "reason": "Another interactive toy Mochi loves most, serving as the prop for the fixed playtime every night at 20:00."
+      },
+      {
+        "concept": "Off work at 20:00",
+        "reason": "Recalls the fixed playtime period every day after returning home, which is a key moment for building intimacy."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From the rejection of a certain toy, it associates with the real preferences observed by the user (cardboard scratcher, fishing rod toy) and the specific daily time scenarios where these preferences occur."
+  },
+  {
+    "id": "q_030",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "I need to run some errands over in Zhuantang this weekend and might as well visit Mochi's doctor friend.",
+    "trigger_concept": "An'an Pet Hospital",
+    "candidate_set": [
+      {
+        "concept": "Dr. Zhang",
+        "reason": "The specific name of the doctor; they are not just doctor and patient but also friends, with likes and interactions on social media."
+      },
+      {
+        "concept": "Vaccines",
+        "reason": "The specific medical project handled by Dr. Zhang, which is one of the main reasons for regular hospital visits."
+      },
+      {
+        "concept": "Skin examination",
+        "reason": "Given Mochi's history of ringworm, skin examination is a key focus during every check-up."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "From the act of going to the hospital, it associates with the specific doctor's name, routine medical projects (vaccines), and special examination items targeted at medical history."
+  },
+  {
+    "id": "q_031",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "My mom just sent a package of food, saying it was specially made for Mochi.",
+    "trigger_concept": "Homemade Chicken Jerky",
+    "candidate_set": [
+      {
+        "concept": "Lin's Mother",
+        "reason": "The identity of the sender, representing a thawing and acceptance in the family relationship."
+      },
+      {
+        "concept": "Photo Feedback",
+        "reason": "Recalls the turning point in the mother's softening attitude, which was triggered by seeing the videos or photos of Mochi that Lin Xiao sent."
+      },
+      {
+        "concept": "Allergies",
+        "reason": "Reviews the mother's initial core reason for opposing cat ownership (concerns about hygiene and allergies) and contrasts it with her current care."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From receiving a gift, this associates to the giver (mother), the trigger for the change in attitude (photos/videos), and the initial reason for opposition (allergies), forming a complete emotional narrative."
+  },
+  {
+    "id": "q_032",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Time to bathe Mochi again; hope he behaves better this time.",
+    "trigger_concept": "Imported Shampoo",
+    "candidate_set": [
+      {
+        "concept": "Every Two Weeks",
+        "reason": "The fixed frequency for home bathing, forming part of the daily life rhythm."
+      },
+      {
+        "concept": "Professional Degreasing",
+        "reason": "Recalls the deep cleaning treatment done at the pet groomer every quarter, which complements the home baths."
+      },
+      {
+        "concept": "Silver Shaded",
+        "reason": "Mochi's coat color and breed; Silver Shaded cats tend to show dirt easily and require special care to maintain a glossy coat."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "From the act of bathing, this associates to the frequency of home care, supplementary professional grooming services, and breed-specific care needs."
+  },
+  {
+    "id": "q_033",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Looking out the window at Future Sci-Tech City, I'm reminded of when I first brought Mochi home.",
+    "trigger_concept": "Future Sci-Tech City",
+    "candidate_set": [
+      {
+        "concept": "Winter 2021",
+        "reason": "A clear time anchor marking the season of adoption, creating a contrast with the current season or state of mind."
+      },
+      {
+        "concept": "Cardboard Box",
+        "reason": "The specific container Mochi was found in originally; a symbol of his tragic past and the beginning of the story."
+      },
+      {
+        "concept": "Pheromone Spray",
+        "reason": "Recalls the auxiliary tools used later during the move to reduce stress, reflecting continuous attention to the cat's psychological state."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Triggered by the location, memories jump to a specific time (Winter 2021), a key prop (the cardboard box), and subsequent efforts made to ensure the cat's sense of security (pheromones)."
+  },
+  {
+    "id": "q_034",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Chen Chen mentioned that her family's Golden Retriever is shedding heavily lately too.",
+    "trigger_concept": "Golden Retriever",
+    "candidate_set": [
+      {
+        "concept": "Chen Chen",
+        "reason": "The initiator of the conversation; she is both a colleague and a best friend, with shared pet topics serving as the bond of their friendship."
+      },
+      {
+        "concept": "Lunch Break",
+        "reason": "The fixed social time when the two exchange pet photos and discuss pet care experiences."
+      },
+      {
+        "concept": "Pet Supplies",
+        "reason": "The pattern of mutually recommending reliable items, which constitutes the specific content of their social interaction."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From the condition of a friend's pet, this associates to the friend herself, the fixed time slot for their exchanges, and the specific content of those conversations (recommending supplies)."
+  },
+  {
+    "id": "q_035",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Mochi suddenly woke up from his sleep just now, ears perked up and listening.",
+    "trigger_concept": "Sound of Opening a Can",
+    "candidate_set": [
+      {
+        "concept": "Orijen",
+        "reason": "The user's regularly stocked staple food brand; although this refers to canned food, it reflects an attention to high-quality diet."
+      },
+      {
+        "concept": "Leonardo Canned Food",
+        "reason": "Mochi's favorite treat brand and the most likely source of the sound triggering this conditioned reflex."
+      },
+      {
+        "concept": "Off Work at 20:00",
+        "reason": "The fixed daily time for feeding canned food; the cat's biological clock makes him particularly sensitive during this period."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "From the cat's auditory reaction, this associates to the specific food brand triggering the response (Leonardo), daily dietary habits (Orijen/canned food), and the fixed feeding schedule."
+  },
+  {
+    "id": "q_036",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "This move really requires considering more factors; we can't let Mochi get stressed again.",
+    "trigger_concept": "2022 Move",
+    "candidate_set": [
+      {
+        "concept": "Enclosed Balcony",
+        "reason": "The top safety priority during the last move, serving as the core criterion for selecting a new home."
+      },
+      {
+        "concept": "Taking Two Days Off",
+        "reason": "The time investment made last time to accompany the cat while adapting to the new environment, reflecting a sense of responsibility."
+      },
+      {
+        "concept": "Balcony Latches",
+        "reason": "Specific safety measures for an enclosed balcony, representing detailed memories of preventing the cat from falling."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From concerns about moving, this associates with specific home selection criteria from the last move (enclosed balcony), the sacrifices made (taking time off), and specific safety facilities (latches)."
+  },
+  {
+    "id": "q_037",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "As a designer, I sometimes feel Mochi understands composition better than I do; he always crowds in front of the monitor.",
+    "trigger_concept": "Monitor",
+    "candidate_set": [
+      {
+        "concept": "UI Design Drafts",
+        "reason": "The user's work content, the specific object of Mochi's 'supervision,' and also a source of stress."
+      },
+      {
+        "concept": "Keyboard Supervision",
+        "reason": "Mochi's specific behavioral pattern; lying on the keyboard hinders work but is actually an act of companionship."
+      },
+      {
+        "concept": "Loneliness",
+        "reason": "The emotional motivation behind this behavior; the cat provides silent companionship during late-night overtime, alleviating the user's loneliness."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "From the work scenario (monitor), this associates with specific work content (design drafts), the cat's unique behavior (keyboard supervision), and the deep emotional value behind that behavior (alleviating loneliness)."
+  },
+  {
+    "id": "q_038",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Mochi's insurance is expiring; I must remember to renew it.",
+    "trigger_concept": "Pet Medical Insurance",
+    "candidate_set": [
+      {
+        "concept": "2023 Ingestion Incident",
+        "reason": "The direct motivation for purchasing insurance; the expensive emergency fees from that incident made the user realize the importance of coverage."
+      },
+      {
+        "concept": "Sense of Responsibility",
+        "reason": "That crisis made the user deeply realize that pets are family, leading to a psychological shift and upgraded actions."
+      },
+      {
+        "concept": "Intestinal Obstruction",
+        "reason": "A specific medical condition, representing one of the major risk types covered by the insurance."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From the act of renewing insurance, this traces back to the cause for purchasing it (ingestion incident), the psychological motivation (sense of responsibility), and specific risk points (intestinal obstruction)."
+  },
+  {
+    "id": "q_039",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Woken up precisely at 7:30 AM by being stepped on; truly a sweet burden.",
+    "trigger_concept": "7:30",
+    "candidate_set": [
+      {
+        "concept": "Automatic Feeder",
+        "reason": "The first action after waking up is adding dry food; this is a key device in the morning routine."
+      },
+      {
+        "concept": "Litter Box",
+        "reason": "Another major task in the morning routine, a necessary step for maintaining hygiene."
+      },
+      {
+        "concept": "British Shorthair",
+        "reason": "This breed has a rounder body shape, making the 'stepping' action feel quite heavy, which explains the physical source of the 'burden'."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "From the wake-up time, this associates with the subsequent fixed routine (feeder, litter box) and the breed characteristics that cause the painful sensation of being 'stepped on'."
+  },
+  {
+    "id": "q_040",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Dr. Zhang commented on my Moments that Mochi has gained a bit of weight recently.",
+    "trigger_concept": "Dr. Zhang",
+    "candidate_set": [
+      {
+        "concept": "An'an Pet Hospital",
+        "reason": "The medical institution where Dr. Zhang works, serving as the offline setting for their interactions."
+      },
+      {
+        "concept": "Main Meal Canned Food",
+        "reason": "One of the dietary factors that could lead to weight gain; the user feeds this fixedly every night at 20:00."
+      },
+      {
+        "concept": "Cat Teaser Wand",
+        "reason": "A tool the user employs to help Mochi burn energy and control weight, used every night without fail."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "From the doctor's social interaction, this associates with the offline clinic location, the dietary cause (canned food) potentially leading to the 'weight gain' mentioned in the comment, and the corresponding measures taken by the user (cat teaser wand)."
+  },
+  {
+    "id": "q_041",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I'm so exhausted from overtime work today; I just want to go home and hug Mochi.",
+    "trigger_concept": "UI Designer Stress",
+    "candidate_set": [
+      {
+        "concept": "Purring sound",
+        "reason": "The user habitually calms their anxiety within 10 minutes by feeling the cat's purring and body warmth."
+      },
+      {
+        "concept": "Sofa",
+        "reason": "When under stress, the user's specific behavioral scenario is curling up on the sofa to hold the cat, rather than doing so elsewhere."
+      },
+      {
+        "concept": "Anxiety relief",
+        "reason": "This represents the specific psychological mechanism and expected outcome behind the user's act of holding the cat."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the user's expressed work fatigue with their specific stress-relief behavioral patterns (curling up on the sofa, listening to purring) and their effects."
+  },
+  {
+    "id": "q_042",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Just got home; planning to play with Mochi for a while before eating.",
+    "trigger_concept": "Off work at 20:00",
+    "candidate_set": [
+      {
+        "concept": "Teaser wand",
+        "reason": "The user's fixed routine every night after returning home at 20:00 is to play with the teaser wand for 20 minutes first."
+      },
+      {
+        "concept": "Main course canned food",
+        "reason": "The immediate action following playtime is feeding a meal of main course canned food; this is a fixed combination."
+      },
+      {
+        "concept": "Comb",
+        "reason": "Brushing to remove loose fur while feeding is part of the user's evening routine."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Based on the user's fixed routine of returning home 'every night at 20:00,' associates specific toys, food, and grooming tools."
+  },
+  {
+    "id": "q_043",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I'm rushing to finish a design draft, and Mochi has jumped onto the desk again.",
+    "trigger_concept": "Keyboard supervision",
+    "candidate_set": [
+      {
+        "concept": "Monitor",
+        "reason": "When the user works overtime, Mochi likes to lie next to the monitor or by the keyboard for 'silent companionship'."
+      },
+      {
+        "concept": "Back of hand",
+        "reason": "Mochi rubs its head against the back of the user's hand; this is its specific way of interacting."
+      },
+      {
+        "concept": "Loneliness",
+        "reason": "This behavior typically occurs when the user feels lonely while working late overtime, with Mochi proactively providing companionship."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates 'rushing a draft' and 'cat on desk' with Mochi's specific companionship actions during the user's overtime (rubbing the back of the hand, lying by the monitor) and the emotional context."
+  },
+  {
+    "id": "q_044",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Planning to do a thorough cleaning of the house this weekend; there's too much cat hair.",
+    "trigger_concept": "Deep vacuuming",
+    "candidate_set": [
+      {
+        "concept": "Cat bed",
+        "reason": "The user's deep cleaning every Saturday morning includes washing the cat bed and blankets."
+      },
+      {
+        "concept": "Nail trimming",
+        "reason": "The fixed routine on Saturday mornings also includes checking and trimming Mochi's nails."
+      },
+      {
+        "concept": "Vacuum cleaner",
+        "reason": "To address cat hair, the specific tool the user must use every Saturday is for deep vacuuming the entire house."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates 'thorough cleaning' and 'cat hair' with the user's specific Saturday cleaning routine (washing the cat bed, trimming nails) and dedicated tools."
+  },
+  {
+    "id": "q_045",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I see a string on the table; I need to put it away immediately.",
+    "trigger_concept": "Small items",
+    "candidate_set": [
+      {
+        "concept": "2023 ingestion incident",
+        "reason": "The direct reason the user strictly stores small items is that Mochi accidentally ingested a plastic string in 2023, leading to an intestinal obstruction."
+      },
+      {
+        "concept": "History of intestinal obstruction",
+        "reason": "This is the historical medical background that causes the user's highly vigilant behavior."
+      },
+      {
+        "concept": "High cabinet",
+        "reason": "To prevent accidental ingestion, the user stores such items in a high cabinet where Mochi cannot reach."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "From the defensive behavior of 'putting away the string,' deeply associates the traumatic historical event behind it (2023 ingestion) and specific storage habits."
+  },
+  {
+    "id": "q_046",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Mom sent another package, saying it's for Mochi.",
+    "trigger_concept": "Lin's mother",
+    "candidate_set": [
+      {
+        "concept": "Homemade chicken jerky",
+        "reason": "After Lin's mother softened her stance, she occasionally mails homemade chicken jerky as a treat."
+      },
+      {
+        "concept": "Mochi videos",
+        "reason": "The turning point in Lin's mother's attitude was watching the Mochi videos sent by Lin Xiao."
+      },
+      {
+        "concept": "Photo updates",
+        "reason": "Now, during every video call, Lin's mother always asks about the cat, and the user usually sends photo updates in response."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates 'Mom sending packages' with specific items (homemade chicken jerky) and key mediums that improved the mother-son relationship (videos/photos)."
+  },
+  {
+    "id": "q_047",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Dad doesn't say much, but he always secretly transfers money.",
+    "trigger_concept": "Lin's father",
+    "candidate_set": [
+      {
+        "concept": "Buying a heater for the cat",
+        "reason": "Lin's father once secretly transferred money with the note 'for buying a heater for the cat,' reflecting his silent way of showing support."
+      },
+      {
+        "concept": "Watching through the screen",
+        "reason": "Lin's father isn't good at interacting; during video calls, he only dares to watch the cat through the screen, which is his specific interaction style."
+      },
+      {
+        "concept": "Taciturn nature",
+        "reason": "This is a personality trait of Lin's father, explaining why he chooses to transfer money rather than express himself verbally."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates 'Dad transferring money' with specific note details (buying a heater) and his unique remote interaction style (watching through the screen)."
+  },
+  {
+    "id": "q_048",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Chen Chen asked if I want to bring our pets together this weekend.",
+    "trigger_concept": "Chen Chen",
+    "candidate_set": [
+      {
+        "concept": "Golden Retriever",
+        "reason": "Chen Chen owns a Golden Retriever, which forms the pet combination when the two meet up."
+      },
+      {
+        "concept": "Pet-friendly parks in Hangzhou",
+        "reason": "The specific type of location where the two agree to take their pets on weekends is pet-friendly parks in Hangzhou."
+      },
+      {
+        "concept": "Pet supplies",
+        "reason": "The two often recommend reliable pet supplies to each other, which is an important part of their social interaction."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates 'colleague's invitation' with the other person's pet breed, the types of places they frequently visit, and their habit of exchanging recommendations."
+  },
+  {
+    "id": "q_049",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Mochi's skin has been a bit oily lately; it's time for grooming.",
+    "trigger_concept": "Professional degreasing",
+    "candidate_set": [
+      {
+        "concept": "Pet grooming salon",
+        "reason": "The user takes Mochi to a pet grooming salon every quarter for professional degreasing and nail filing."
+      },
+      {
+        "concept": "Imported shampoo",
+        "reason": "When bathing the cat at home, the user typically uses imported shampoo, which contrasts with or complements professional care."
+      },
+      {
+        "concept": "Nail filing",
+        "reason": "During professional grooming sessions at the pet salon, besides degreasing, nail filing is usually included as well."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates 'oily skin' with the user's fixed quarterly professional grooming routine (visiting a pet salon, degreasing, and filing) and daily bathing products."
+  },
+  {
+    "id": "q_050",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Hearing the sound of a can opening, Mochi woke up instantly.",
+    "trigger_concept": "Leonardo canned food",
+    "candidate_set": [
+      {
+        "concept": "Startled awake from sleep",
+        "reason": "Mochi's conditioned reflex to the sound of a can opening is waking up instantly from sleep."
+      },
+      {
+        "concept": "Part freeze-dried treats",
+        "reason": "Besides Leonardo canned food, Part raw meat freeze-dried treats are also a favorite snack of the user, often mentioned alongside the canned food."
+      },
+      {
+        "concept": "Possessiveness",
+        "reason": "Mochi's quick reaction to food also reflects its strong possessive personality regarding its owner and resources."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates 'opening a can' with Mochi's physiological reaction (waking up startled), other snack brands preferred by the user, and the cat's personality traits."
+  },
+  {
+    "id": "q_051",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Moving last time was really tough; I was so worried Mochi wouldn't adapt.",
+    "trigger_concept": "2021 Adoption Experience",
+    "candidate_set": [
+      {
+        "concept": "Enclosed Balcony",
+        "reason": "When the user moved in 2022, their top priority was finding a place with an 'enclosed balcony' to ensure safety."
+      },
+      {
+        "concept": "Pheromone Spray",
+        "reason": "To prevent Mochi from getting stressed, the user used pheromone spray to help them adjust to the new environment at that time."
+      },
+      {
+        "concept": "Pet-Friendly",
+        "reason": "This was another core filtering criterion for the user when house hunting, stemming from their first moving experience."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the topic of 'moving' with the user's specific house-hunting criteria (enclosed balcony, pet-friendly) and the auxiliary tools used at the time (pheromones)."
+  },
+  {
+    "id": "q_052",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Thank goodness I bought insurance; otherwise, the emergency vet bill last time would have been sky-high.",
+    "trigger_concept": "Ingestion Crisis",
+    "candidate_set": [
+      {
+        "concept": "Pet Health Insurance",
+        "reason": "Following the ingestion incident in 2023, the user started purchasing pet health insurance to mitigate risks."
+      },
+      {
+        "concept": "Pet First Aid Knowledge",
+        "reason": "That experience prompted the user to proactively learn pet first aid."
+      },
+      {
+        "concept": "Sense of Responsibility",
+        "reason": "This crisis made the user deeply realize that their pet is family, significantly enhancing their sense of responsibility as a pet owner."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates 'emergency vet costs' with the three major measures the user took afterward: buying insurance, learning first aid, and a shift in mindset (sense of responsibility)."
+  },
+  {
+    "id": "q_053",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Dr. Zhang commented on my post about Mochi on WeChat Moments.",
+    "trigger_concept": "Dr. Zhang",
+    "candidate_set": [
+      {
+        "concept": "An'an Pet Hospital",
+        "reason": "The hospital where Dr. Zhang works is 'An'an Pet Hospital' near Zhuantang, Hangzhou, which the user trusts immensely."
+      },
+      {
+        "concept": "Vaccinations",
+        "reason": "Dr. Zhang is responsible for all of Mochi's check-ups and vaccinations, serving as the primary point of connection between the owner and the vet."
+      },
+      {
+        "concept": "Friend",
+        "reason": "The relationship between the user and Dr. Zhang has transcended that of doctor and patient; they are more like friends, as reflected in their interactions on social media."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates 'doctor interaction' with the specific hospital name, core medical services (vaccinations), and the nature of their relationship."
+  },
+  {
+    "id": "q_054",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Mochi has absolutely no interest in those expensive electric toys.",
+    "trigger_concept": "Electric Mouse",
+    "candidate_set": [
+      {
+        "concept": "Corrugated Cardboard Scratcher",
+        "reason": "Compared to expensive toys, Mochi's absolute favorite is the corrugated cardboard scratcher."
+      },
+      {
+        "concept": "Feather Fishing Rod Toy",
+        "reason": "Another type of toy Mochi genuinely enjoys is the electric fishing rod with feathers."
+      },
+      {
+        "concept": "Lack of Interest",
+        "reason": "This describes Mochi's specific attitude toward expensive electric mouse toys, contrasting sharply with their love for simple toys."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates 'disliking expensive toys' with the specific toy types Mochi actually prefers (cardboard scratcher, feather rod) and their attitude."
+  },
+  {
+    "id": "q_055",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I get stepped on to wake up every morning at exactly 7:30.",
+    "trigger_concept": "Automatic Feeder",
+    "candidate_set": [
+      {
+        "concept": "Cleaning the Litter Box",
+        "reason": "After being stepped on to wake up, the user's first fixed routine is cleaning the litter box."
+      },
+      {
+        "concept": "Fresh Drinking Water",
+        "reason": "The morning routine includes adding dry food and must also involve replacing the water with fresh drinking water."
+      },
+      {
+        "concept": "Dry Food",
+        "reason": "The user adds dry food via the automatic feeder in the morning as part of this routine."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the time of 'being stepped on to wake up' with the series of morning care routines the user performs afterward (cleaning litter, adding water, adding food)."
+  },
+  {
+    "id": "q_056",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "When I first found Mochi, it was covered in illnesses.",
+    "trigger_concept": "Winter 2021",
+    "candidate_set": [
+      {
+        "concept": "Ringworm treatment",
+        "reason": "In the early stages of adoption, Mochi suffered from severe ringworm and underwent two months of medication."
+      },
+      {
+        "concept": "Ear mites",
+        "reason": "Besides ringworm, Mochi also had ear mites at that time, which were cured during the same period."
+      },
+      {
+        "concept": "Downstairs from the office",
+        "reason": "This is the specific location where the user found and adopted Mochi, inside a cardboard box next to a trash can."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From 'just found' and 'sick,' associate with specific conditions (ringworm, ear mites), treatment duration, and the location of discovery."
+  },
+  {
+    "id": "q_057",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I want to change Mochi's environment, but I'm afraid it will get stressed.",
+    "trigger_concept": "Stress",
+    "candidate_set": [
+      {
+        "concept": "Taking two days off",
+        "reason": "During the last move, to prevent Mochi from getting stressed, the user specifically took two days off to stay with it the entire time."
+      },
+      {
+        "concept": "Companionship",
+        "reason": "Staying with Mochi throughout the process is the user's core strategy for handling its stress."
+      },
+      {
+        "concept": "Moving house in 2022",
+        "reason": "This is the specific background event of the user's most recent successful handling of Mochi's stress."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From 'afraid of stress,' associate with the user's past successful coping strategies (taking leave, full-time companionship) and the timing of the specific case."
+  },
+  {
+    "id": "q_058",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Mochi is very aloof with strangers but clingy only with me.",
+    "trigger_concept": "British Shorthair",
+    "candidate_set": [
+      {
+        "concept": "Alertness",
+        "reason": "Mochi's specific attitude toward strangers is alertness, which contrasts sharply with its clinginess toward its owner."
+      },
+      {
+        "concept": "Possessiveness",
+        "reason": "Mochi has a strong sense of possessiveness toward Lin Xiaoyun, which is the core manifestation of its 'dual' personality."
+      },
+      {
+        "concept": "Silver Shaded",
+        "reason": "This is Mochi's specific coat color variety, often associated with its trait of appearing aloof externally but being clingy internally."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "From the personality description 'aloof yet clingy,' associate with its specific attitude toward strangers, special emotional bond with the owner, and breed characteristics."
+  },
+  {
+    "id": "q_059",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "The body wash at home is running low; I need to buy another bottle.",
+    "trigger_concept": "Imported body wash",
+    "candidate_set": [
+      {
+        "concept": "Every two weeks",
+        "reason": "The frequency with which the user bathes Mochi at home is once every two weeks."
+      },
+      {
+        "concept": "Self-bathing",
+        "reason": "The user prefers bathing Mochi at home rather than relying entirely on pet grooming shops; this is part of its daily care routine."
+      },
+      {
+        "concept": "Quarterly professional care",
+        "reason": "Although the user usually bathes Mochi personally, they still take it to a pet shop every quarter for professional degreasing; the two methods complement each other."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From 'buying body wash,' associate with the user's bathing frequency, habit of self-care, and the complementary timing relationship with professional grooming."
+  },
+  {
+    "id": "q_060",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Watching Mochi sleep on the keyboard makes work feel less burdensome.",
+    "trigger_concept": "Monitor",
+    "candidate_set": [
+      {
+        "concept": "Silent companionship",
+        "reason": "The user interprets Mochi's behavior of lying on the keyboard or beside the monitor as a form of 'silent companionship'."
+      },
+      {
+        "concept": "Not fighting alone",
+        "reason": "This companionship makes the user, working late overtime, feel that they are 'not fighting alone,' which represents its emotional value."
+      },
+      {
+        "concept": "Late-night overtime",
+        "reason": "The time background when this heartwarming scene most often occurs is during the user's late-night overtime work."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "From 'sleeping on the keyboard' and 'work feels less bitter,' associate with the emotional definition of the behavior (silent companionship), the psychological implication for the user (not being lonely), and the setting in which it occurs."
+  },
+  {
+    "id": "q_061",
+    "trigger_type": "Entity-related memory association",
+    "question": "During a video call, Lin's mother asked about Mochi's well-being and mentioned that she had just mailed some homemade chicken jerky.",
+    "trigger_concept": "Homemade chicken jerky",
+    "candidate_set": [
+      {
+        "concept": "Lin's mother",
+        "reason": "As the person who mailed the homemade chicken jerky, Lin's mother is the core actor in this event, marking a shift in her attitude from opposition to active care."
+      },
+      {
+        "concept": "Photo feedback",
+        "reason": "The key turning point in Lin's mother's softening attitude was seeing the videos or photos of Mochi sent by Lin Xiao, which served as the prerequisite for establishing the current interaction."
+      },
+      {
+        "concept": "Family happiness",
+        "reason": "The mother's act of sending snacks symbolizes the native family's final acceptance of Lin Xiao's pet-owning lifestyle, enhancing overall family happiness."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_09"
+    ],
+    "reasoning": "Based on the explicit fact of the mother sending snacks in time_09, this directly links to the character (Lin's mother), the cause (photo/video feedback), and the deeper emotional significance (family happiness)."
+  },
+  {
+    "id": "q_062",
+    "trigger_type": "Entity-related memory association",
+    "question": "Upon receiving a bank transfer from her father with the note 'Buy a heater for the cat,' Lin Xiao felt the care of her typically taciturn father for Mochi.",
+    "trigger_concept": "Buy a heater for the cat",
+    "candidate_set": [
+      {
+        "concept": "Winter 2021",
+        "reason": "The father's act of transferring money for a heater echoes the cold winter when Mochi was adopted, suggesting that the father is aware of or subconsciously responding to that origin story."
+      },
+      {
+        "concept": "Lin's father",
+        "reason": "As the initiator of the transfer, his character trait of being 'taciturn yet silently supportive' is the core explanation for the motivation behind this action."
+      },
+      {
+        "concept": "2021 Adoption experience",
+        "reason": "Mochi was abandoned in the cold during the winter of 2021; the father's gesture of buying a heater serves as a gentle compensation for this historical trauma."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_10",
+      "time_11"
+    ],
+    "reasoning": "Combining the strong correlations in time_10 and time_11, this logically connects the specific action of 'buying a heater' with Mochi's 'adoption origin (Winter 2021)' and the father's personality traits across different time dimensions."
+  },
+  {
+    "id": "q_063",
+    "trigger_type": "Entity-related memory association",
+    "question": "Every day after getting off work at 20:00, Lin Xiao plays with Mochi using a wand toy before feeding him his main canned meal.",
+    "trigger_concept": "Getting off work at 20:00",
+    "candidate_set": [
+      {
+        "concept": "UI designer stress",
+        "reason": "Lin Xiao's work stress as a UI designer is the fundamental reason she needs to release emotions and switch modes through evening play sessions."
+      },
+      {
+        "concept": "Leonardo canned food",
+        "reason": "User preferences explicitly state that Lin Xiao favors 'Leonardo' brand canned food as the staple diet, making it the specific object involved in the 20:00 feeding routine."
+      },
+      {
+        "concept": "Anxiety relief",
+        "reason": "The ultimate emotional goal of the evening interaction is to help Lin Xiao detach from her work state and achieve anxiety relief through bonding with Mochi."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Starting from the timing of daily habits, this associates her professional background (stress source), specific item preferences (canned food brand), and the psychological needs behind the behavior (anxiety relief)."
+  },
+  {
+    "id": "q_064",
+    "trigger_type": "Entity-related memory association",
+    "question": "Mochi's experience with a mild intestinal obstruction in 2023, caused by accidentally ingesting a plastic string, still leaves Lin Xiao shaken.",
+    "trigger_concept": "2023 ingestion incident",
+    "candidate_set": [
+      {
+        "concept": "Small items",
+        "reason": "This incident directly led to a behavioral change where all small items in Lin Xiao's home are now strictly stored away, representing a key measure in the cause-and-effect relationship."
+      },
+      {
+        "concept": "Emergency room memory",
+        "reason": "The emergency room visit on the night of the ingestion incident was a milestone in Lin Xiao's perspective on pet ownership, constituting a profound traumatic memory."
+      },
+      {
+        "concept": "Pet health insurance",
+        "reason": "As a direct response following this crisis, Lin Xiao purchased pet health insurance to guard against future risks."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Centering on the 'ingestion incident' as the core crisis, this associates the resulting behavioral changes (storing small items), psychological imprint (emergency room memory), and institutional safeguards (purchasing insurance)."
+  },
+  {
+    "id": "q_065",
+    "trigger_type": "Entity-related memory association",
+    "question": "Dr. Zhang is not only Mochi's attending veterinarian but also a trusted friend of Lin Xiao, with whom she frequently interacts on social media.",
+    "trigger_concept": "Dr. Zhang",
+    "candidate_set": [
+      {
+        "concept": "An'an Pet Hospital",
+        "reason": "The medical institution where Dr. Zhang works; Lin Xiao chose this location due to its proximity and comprehensive equipment, serving as the physical载体 of their relationship."
+      },
+      {
+        "concept": "Skin examination",
+        "reason": "In the early stages of adoption, Mochi suffered from severe ringworm; Dr. Zhang's professional performance during the treatment was the starting point for building their trust."
+      },
+      {
+        "concept": "Vaccines",
+        "reason": "As a regular maintenance item, Dr. Zhang is responsible for all of Mochi's vaccinations, reflecting a long-term and stable doctor-patient relationship."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_07",
+      "behavior_11"
+    ],
+    "reasoning": "Starting from the character 'Dr. Zhang,' this associates his workplace (An'an Pet Hospital), the historical event that built trust (ringworm/skin examination), and routine service content (vaccines)."
+  },
+  {
+    "id": "q_066",
+    "trigger_type": "Entity-related memory association",
+    "question": "When Lin Xiao works late into the night, Mochi often lies on the keyboard to supervise her work or nuzzles her hand for companionship.",
+    "trigger_concept": "Keyboard supervision",
+    "candidate_set": [
+      {
+        "concept": "Overtime nights",
+        "reason": "This is the specific time and setting that triggers Mochi's companionship behavior, and also the moment when Lin Xiao feels most lonely and in need of comfort."
+      },
+      {
+        "concept": "Monitor",
+        "reason": "Besides lying on the keyboard, Mochi often rests beside the monitor; this is a typical positioning for its 'supervision' of work."
+      },
+      {
+        "concept": "Loneliness",
+        "reason": "Mochi's behavior directly addresses Lin Xiao's loneliness, providing emotional value and making her feel that she is 'not fighting alone'."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_02",
+      "emotion_08"
+    ],
+    "reasoning": "Based on the specific behavior of 'keyboard supervision,' reconstruct the scene in which it occurs (overtime nights), related environmental objects (the monitor), and the core emotional issue being addressed (loneliness)."
+  },
+  {
+    "id": "q_067",
+    "trigger_type": "Entity-related memory association",
+    "question": "When moving in 2022, Lin Xiao specifically chose a pet-friendly rental with an enclosed balcony.",
+    "trigger_concept": "Enclosed balcony",
+    "candidate_set": [
+      {
+        "concept": "2021 adoption experience",
+        "reason": "Mochi's past experience of being abandoned outdoors led Lin Xiao to prioritize 'safety' and 'enclosure' in subsequent housing choices to prevent another loss or accident."
+      },
+      {
+        "concept": "Balcony latch",
+        "reason": "A specific safety feature of the enclosed balcony, reflecting the meticulousness of Lin Xiao's protective measures for Mochi."
+      },
+      {
+        "concept": "Pheromone spray",
+        "reason": "During the specific event of moving, Lin Xiao used pheromone spray to help reduce Mochi's stress response and aid adaptation; this was a supportive measure for the event."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_07",
+      "time_11"
+    ],
+    "reasoning": "Trace the housing decision of an 'enclosed balcony' back to Mochi's 'history of abandonment' (the causal root), extend it to specific facilities (the latch) and auxiliary tools used at the same time (pheromone spray), thereby constructing a complete chain of events."
+  },
+  {
+    "id": "q_068",
+    "trigger_type": "Entity-related memory association",
+    "question": "As both a colleague and a close friend, Chen Chen often exchanges pet photos with Lin Xiao and they arrange meetups at pet-friendly parks.",
+    "trigger_concept": "Chen Chen",
+    "candidate_set": [
+      {
+        "concept": "Golden Retriever",
+        "reason": "The breed of pet owned by Chen Chen; this shared characteristic forms the basis for their resonance and exchanges of pet-care experiences."
+      },
+      {
+        "concept": "Hangzhou pet-friendly parks",
+        "reason": "The specific venues for their weekend gatherings; these are the physical spaces where their social activities take place."
+      },
+      {
+        "concept": "Pet supplies",
+        "reason": "One of the core topics of their conversations; mutually recommending reliable products is a concrete manifestation of their friendship within the realm of pet care."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Starting from the social contact 'Chen Chen,' associate her pet's characteristics (Golden Retriever), their shared activity locations (parks), and the content of their interactions (product recommendations)."
+  },
+  {
+    "id": "q_069",
+    "trigger_type": "Entity-related memory association",
+    "question": "In the early stages after adoption, Mochi suffered from severe ringworm and ear mites, but fully recovered after two months of treatment.",
+    "trigger_concept": "History of ringworm",
+    "candidate_set": [
+      {
+        "concept": "Winter 2021",
+        "reason": "The ringworm outbreak occurred in the winter of 2021, shortly after Mochi was adopted; harsh weather and its stray experience were the direct environmental factors causing the illness."
+      },
+      {
+        "concept": "Imported shampoo",
+        "reason": "Although Mochi is now healthy, Lin Xiao continues to use imported shampoo for regular care, partly to prevent recurrence of skin conditions and maintain skin health."
+      },
+      {
+        "concept": "Sense of responsibility",
+        "reason": "Lin Xiao's unwavering commitment to treating Mochi's ringworm over two months profoundly reflects her strong sense of responsibility, viewing the pet as family rather than a mere plaything."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "From the 'history of ringworm,' associate the temporal background of the outbreak (winter 2021), current preventive measures (shampoo), and the owner's traits revealed by this event (sense of responsibility)."
+  },
+  {
+    "id": "q_070",
+    "trigger_type": "Entity-related memory association",
+    "question": "Every Saturday morning, Lin Xiao performs a deep vacuuming of the entire house to clean up cat hair.",
+    "trigger_concept": "Deep vacuuming",
+    "candidate_set": [
+      {
+        "concept": "British Shorthair",
+        "reason": "Mochi's breed characteristics result in significant shedding, which is the fundamental biological cause of the 'cat hair' that necessitates deep vacuuming."
+      },
+      {
+        "concept": "Vacuum cleaner",
+        "reason": "The core tool relied upon to carry out the deep vacuuming behavior."
+      },
+      {
+        "concept": "Cat bed",
+        "reason": "One of the major accumulation zones for cat hair; it is a key target for washing and vacuuming during Saturday's cleaning routine."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Starting from the cleaning behavior 'deep vacuuming,' associate its cause (shedding due to breed), the tool used (vacuum cleaner), and specific cleaning targets (such as the cat bed)."
+  },
+  {
+    "id": "q_071",
+    "trigger_type": "Entity-related memory association",
+    "question": "Mochi shows little interest in expensive electric mouse toys but absolutely loves corrugated cardboard scratchers.",
+    "trigger_concept": "Electric mouse",
+    "candidate_set": [
+      {
+        "concept": "Corrugated cardboard scratcher",
+        "reason": "A preferred object that stands in stark contrast to the electric mouse; this is the type of toy Mochi truly enjoys."
+      },
+      {
+        "concept": "Electric fishing rod",
+        "reason": "Another type of toy Mochi loves; its dynamic feather features better align with his hunting instincts, highlighting the failure of the electric mouse."
+      },
+      {
+        "concept": "British Shorthair",
+        "reason": "Cats of this breed may have specific play preferences, tending toward interactive items or those with realistic textures rather than purely electronic moving objects."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Reverse-associate 'liked toys' (scratchers, fishing rods) from 'disliked toys,' and explain this preference difference by combining breed characteristics."
+  },
+  {
+    "id": "q_072",
+    "trigger_type": "Entity-related memory association",
+    "question": "Lin Xiao bathes Mochi at home every two weeks and takes him to the pet shop for professional degreasing every quarter.",
+    "trigger_concept": "Professional degreasing",
+    "candidate_set": [
+      {
+        "concept": "Silver Shaded",
+        "reason": "Mochi's coat color and breed; Silver Shaded cats are prone to oily tails, thus requiring regular professional degreasing care to maintain a shiny coat."
+      },
+      {
+        "concept": "Pet shop",
+        "reason": "The venue where the specific service of 'professional degreasing' is performed, distinct from daily home bathing."
+      },
+      {
+        "concept": "Imported shampoo",
+        "reason": "The product Lin Xiao uses for home bathing, which complements the professional care at the pet shop to jointly maintain Mochi's fur health."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Starting from the special care need of 'professional degreasing,' associate its breed-related cause (Silver Shaded cats are prone to oiliness), the execution location (pet shop), and daily complementary measures (imported shampoo)."
+  },
+  {
+    "id": "q_073",
+    "trigger_type": "Entity-related memory association",
+    "question": "After Mochi's health crisis in 2023, Lin Xiao purchased pet medical insurance.",
+    "trigger_concept": "Pet medical insurance",
+    "candidate_set": [
+      {
+        "concept": "Intestinal obstruction",
+        "reason": "The direct medical event that triggered the insurance purchase; the high treatment costs made Lin Xiao realize the importance of financial risk protection."
+      },
+      {
+        "concept": "Ingestion crisis",
+        "reason": "A qualitative description of the 2023 event, emphasizing the urgency and danger at the time, serving as the psychological turning point for the decision."
+      },
+      {
+        "concept": "Dr. Zhang",
+        "reason": "As the attending physician, Dr. Zhang may have suggested or inspired Lin Xiao's considerations regarding medical coverage during the treatment process."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Working backward from the result of 'insurance,' associate the specific cause of illness (intestinal obstruction), the nature of the event (ingestion crisis), and the potential advisor (doctor) to form a complete decision-making logic chain."
+  },
+  {
+    "id": "q_074",
+    "trigger_type": "Entity-related memory association",
+    "question": "After returning home, Lin Xiao picks up Mochi to feel his purring, and work stress subsides within 10 minutes.",
+    "trigger_concept": "Purring",
+    "candidate_set": [
+      {
+        "concept": "UI designer stress",
+        "reason": "The source of negative emotions needing relief; Lin Xiao's high-intensity work as a designer provides the background for this stress."
+      },
+      {
+        "concept": "Sofa",
+        "reason": "The typical physical setting where Lin Xiao interacts with Mochi after returning home, cuddling together to listen to the purring."
+      },
+      {
+        "concept": "Anxiety relief",
+        "reason": "The direct psychological effect brought by the purring, representing the core value Lin Xiao derives from this behavior."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_08"
+    ],
+    "reasoning": "Using 'purring' as a sensory trigger, associate the source of stress (profession), the occurrence scenario (sofa), and the final effect (anxiety relief)."
+  },
+  {
+    "id": "q_075",
+    "trigger_type": "Entity-related memory association",
+    "question": "Lin Xiao prefers 'Orijen' and 'Acana' as Mochi's staple food, and 'Pat' freeze-dried treats as snacks.",
+    "trigger_concept": "Pat freeze-dried treats",
+    "candidate_set": [
+      {
+        "concept": "Orijen",
+        "reason": "A staple food brand chosen by Lin Xiao; together with Pat freeze-dried treats, they constitute Mochi's high-quality diet structure."
+      },
+      {
+        "concept": "Raw meat and bone",
+        "reason": "The product type characteristic of Pat freeze-dried treats, aligning with Lin Xiao's philosophy of scientific feeding and restoring natural meat-based instincts."
+      },
+      {
+        "concept": "Sense of responsibility",
+        "reason": "The act of carefully selecting premium staple foods and scientific snacks reflects Lin Xiao's highly responsible attitude toward Mochi's health."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Starting from the specific snack brand 'Pat,' associate the paired staple food brands, product type characteristics (raw meat and bone), and the underlying feeding philosophy (sense of responsibility)."
+  },
+  {
+    "id": "q_076",
+    "trigger_type": "Entity-related memory association",
+    "question": "Mochi instantly wakes up from a deep sleep at the sound of a can being opened.",
+    "trigger_concept": "Sound of opening a can",
+    "candidate_set": [
+      {
+        "concept": "Xiao Li Zi canned food",
+        "reason": "A brand of canned food that Lin Xiao always keeps in stock; it is the specific food source triggering Mochi's conditioned reflex."
+      },
+      {
+        "concept": "British Shorthair",
+        "reason": "Cats of this breed are typically gluttonous and sensitive to food-related sounds, explaining why Mochi reacts so quickly."
+      },
+      {
+        "concept": "Automatic feeder",
+        "reason": "Although the automatic feeder handles dry food, canned food serves as a wet treat reward; its opening sound creates a distinct food signal compared to the mechanical noise of the feeder."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates 'sound stimulation' with specific food objects (Xiao Li Zi canned food), breed habits (British Shorthairs being gluttonous), and contrasts with other feeding devices (automatic feeder)."
+  },
+  {
+    "id": "q_077",
+    "trigger_type": "Entity-related memory association",
+    "question": "When renting an apartment near Future Sci-Tech City in Yuhang District, Lin Xiao prioritized pet-friendly conditions.",
+    "trigger_concept": "Future Sci-Tech City",
+    "candidate_set": [
+      {
+        "concept": "Company",
+        "reason": "Lin Xiao's workplace; choosing a rental near Future Sci-Tech City was primarily for commuting convenience, balancing work and pet care life."
+      },
+      {
+        "concept": "Enclosed balcony",
+        "reason": "Beyond being pet-friendly, this was a mandatory safety criterion further filtered by Lin Xiao to ensure Mochi's safety in a high-rise building."
+      },
+      {
+        "concept": "Rental apartment",
+        "reason": "Lin Xiao's current living arrangement, indicating her persistence in finding the best environment for Mochi despite the limited rental market."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Starting from the location 'Future Sci-Tech City,' it connects the motivation for the choice (proximity to the company), core filtering criteria (enclosed balcony), and the nature of the residence (rental apartment)."
+  },
+  {
+    "id": "q_078",
+    "trigger_type": "Entity-related memory association",
+    "question": "Every Saturday, Lin Xiao checks the length of Mochi's claws and trims them.",
+    "trigger_concept": "Claw trimming",
+    "candidate_set": [
+      {
+        "concept": "Sofa",
+        "reason": "If claws are not trimmed in time, Mochi might scratch and damage household furniture like the sofa; this is one of the preventive purposes of trimming."
+      },
+      {
+        "concept": "Pet shop",
+        "reason": "Although Lin Xiao trims the claws at home, she also visits a pet shop quarterly for professional filing; the two methods complement each other."
+      },
+      {
+        "concept": "Keyboard supervision",
+        "reason": "Mochi often lies on the keyboard; overly long claws could snag keycaps or scratch the device, so trimming also protects Lin Xiao's work tools."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "From the maintenance behavior of 'trimming claws,' it associates protected household items (sofa), alternative solutions (pet shop filing), and protected work equipment (keyboard), reflecting multi-faceted considerations."
+  },
+  {
+    "id": "q_079",
+    "trigger_type": "Entity-related memory association",
+    "question": "During video calls, Lin's father only dares to watch Mochi through the screen, yet secretly transfers money to provide support.",
+    "trigger_concept": "Lin's father",
+    "candidate_set": [
+      {
+        "concept": "Mobile phone",
+        "reason": "The medium for interaction between Lin's father and Mochi; observing through the phone screen while daring not to make direct contact reflects his reserved personality."
+      },
+      {
+        "concept": "Buying a heater for the cat",
+        "reason": "A concrete action by Lin's father to express care, forming a strong contrast of 'actions speaking louder than words' against his passive stance of 'only daring to watch through the screen'."
+      },
+      {
+        "concept": "Taciturn",
+        "reason": "A personality label for Lin's father, explaining why he chooses silent methods like transferring money rather than verbal expression or direct interaction."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_10"
+    ],
+    "reasoning": "Centering on the character 'Lin's father,' it connects his interaction tool (mobile phone), typical behavior (transferring money to buy a heater), and personality traits (taciturn) to portray a three-dimensional character image."
+  },
+  {
+    "id": "q_080",
+    "trigger_type": "Entity-related memory association",
+    "question": "In the winter of 2021, Mochi was abandoned in a cardboard box downstairs from the company building and was later adopted by Lin Xiao.",
+    "trigger_concept": "2021 adoption experience",
+    "candidate_set": [
+      {
+        "concept": "Downstairs from the company",
+        "reason": "The precise location where Mochi was found; it is the starting coordinate where the destinies of Lin Xiao and Mochi intertwined."
+      },
+      {
+        "concept": "Winter of 2021",
+        "reason": "The temporal background of the event; the cold weather exacerbated Mochi's plight and highlighted the timeliness of Lin Xiao's rescue."
+      },
+      {
+        "concept": "Sense of responsibility",
+        "reason": "The moment Lin Xiao毫不犹豫地 picked up the kitten by the roadside and decided to adopt it was a concentrated eruption of her strong sense of responsibility."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_11"
+    ],
+    "reasoning": "Tracing back to the origin event of the 'adoption experience,' it locks in the key space (downstairs from the company), time (winter of 2021), and the spiritual core behind the behavior (sense of responsibility)."
+  },
+  {
+    "id": "q_081",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Whenever Lin Xiao feels lonely while working late at night, Mochi jumping beside the keyboard and rubbing against her hand always reminds her of the life-changing decision she made in the winter of 2021.",
+    "trigger_concept": "emotion_02",
+    "candidate_set": [
+      {
+        "concept": "Winter of 2021",
+        "reason": "This is the specific time when Mochi was adopted, marking the origin of the emotional bond between Lin Xiao and Mochi, which causally resonates with the current companionship amidst loneliness."
+      },
+      {
+        "concept": "Downstairs from the office",
+        "reason": "This is the specific location where Lin Xiao found the abandoned Mochi in the winter of 2021, serving as the physical starting point of this story of redemption."
+      },
+      {
+        "concept": "Cardboard box",
+        "reason": "The container Mochi was abandoned in back then, symbolizing its initial vulnerability, which forms a stark contrast to its current state of comfortably seeking affection beside the keyboard."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_08",
+      "emotion_02",
+      "emotion_10"
+    ],
+    "reasoning": "The user mentions the heartwarming scene of being accompanied by a cat while working late at night. The model should associate this tender moment with its root cause—the story of rescuing the cat from a cardboard box downstairs from the office on a cold winter night three years ago—reflecting an emotional loop from 'being needed' to 'gratitude for the encounter'."
+  },
+  {
+    "id": "q_082",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Lin Xiao returns home without saying a word, directly picks up Mochi, and curls up on the sofa. The cat's purring dissipates her anxiety; this sense of reliance stems from her deep awareness that Mochi once experienced a severe health crisis.",
+    "trigger_concept": "emotion_01",
+    "candidate_set": [
+      {
+        "concept": "2023 accidental ingestion incident",
+        "reason": "This was the most severe health crisis Mochi faced (intestinal obstruction), making Lin Xiao profoundly realize that pets are family, thereby reinforcing her cherishing of the cat's presence in this moment."
+      },
+      {
+        "concept": "Emergency room memory",
+        "reason": "Corresponding to the thrilling events of that night in 2023, this was a key turning point in Lin Xiao's emotional transformation, explaining why the current peaceful moments are so healing."
+      },
+      {
+        "concept": "Plastic string",
+        "reason": "The culprit behind Mochi's intestinal obstruction, this item is the direct trigger for Lin Xiao's feeling of cherishing something 'lost and found'."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_01",
+      "emotion_07",
+      "life_milestones"
+    ],
+    "reasoning": "The user describes the behavior of relieving work stress by petting the cat. The model needs to associate this with the background of such deep emotional dependence—specifically, the harrowing experience in 2023 when Mochi accidentally ingested a foreign object and nearly passed away. This explains that for Lin Xiao, the current 'purring' is not just relaxation, but also a sense of relief at having recovered something lost."
+  },
+  {
+    "id": "q_083",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Hearing the sound of opening a can of Little Li cat food, the originally aloof and tsundere Mochi instantly wakes up and dashes over. This contrast reminds Lin Xiao of her mother's shift from strong opposition to actively mailing snacks.",
+    "trigger_concept": "emotion_03",
+    "candidate_set": [
+      {
+        "concept": "Lin's mother",
+        "reason": "The mother is the key figure in the family relationship whose attitude shifted. Her change from opposing cat ownership to caring for the cat, combined with Mochi's enthusiastic reaction to food, jointly embodies the theme of 'acceptance'."
+      },
+      {
+        "concept": "Homemade chicken jerky",
+        "reason": "Concrete proof of the mother's softened attitude. Like the 'Little Li cat food,' these are treats that excite Mochi, symbolizing the family's acceptance of the pet."
+      },
+      {
+        "concept": "Mochi videos",
+        "reason": "This was the medium that facilitated the mother's change in attitude. By sharing videos, Lin Xiao helped her family understand Mochi's cuteness, leading to the current warm interactions."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_03",
+      "emotion_05",
+      "family_relations"
+    ],
+    "reasoning": "The user mentions the cat's reaction to the sound of a can being opened. The model associates this not just with appetite, but as a microcosm of easing family relations. The cat's desire for food parallels the mother's shift from opposition to sending homemade snacks, demonstrating the cat's role as an emotional bond within the family."
+  },
+  {
+    "id": "q_084",
+    "trigger_type": "Emotion-related memory association",
+    "question": "When Mochi once again lies on the keyboard to 'supervise' Lin Xiao while she works on design drafts, the warm sense of possessiveness she feels inevitably recalls her father's silent transfer with the remark 'Buy a heater for the cat'.",
+    "trigger_concept": "emotion_04",
+    "candidate_set": [
+      {
+        "concept": "Lin's father",
+        "reason": "The father represents another form of silent yet profound love. His emotional expression shares a high degree of structural similarity with Mochi's silent companionship (lying on the keyboard)."
+      },
+      {
+        "concept": "Buy a heater for the cat",
+        "reason": "The remark on the father's transfer reflects his meticulous care despite being unspoken, serving as a mirror image to Mochi's behavior of accompanying Lin Xiao with its body warmth."
+      },
+      {
+        "concept": "Taciturn",
+        "reason": "A key term describing the father's personality, explaining why his love is expressed through transfers rather than words, and echoing Mochi's contrasting charm of appearing aloof on the outside but being clingy on the inside."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_04",
+      "emotion_06",
+      "family_relations"
+    ],
+    "reasoning": "The user describes the mix of helplessness and warmth felt when being 'supervised' by the cat while working. The model needs to deeply associate this with the father's similarly 'silent yet affectionate' way of showing care. Both Mochi's 'possessiveness' and the father's act of 'buying a heater' are unique ways for those who are not good with words to express love, creating a strong resonance in emotional logic."
+  },
+  {
+    "id": "q_085",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Lin Xiao's tense reaction of immediately storing away any small items she sees on the floor stems directly from the intestinal obstruction crisis Mochi experienced in 2023 due to accidentally ingesting a plastic string.",
+    "trigger_concept": "emotion_07",
+    "candidate_set": [
+      {
+        "concept": "History of intestinal obstruction",
+        "reason": "This is the direct medical background behind Lin Xiao's development of 'storage OCD,' explaining why she is so sensitive to small items."
+      },
+      {
+        "concept": "Plastic string",
+        "reason": "The specific cause of the crisis, this item represents the biggest shadow in Lin Xiao's memory and is the core trigger for the changes in her daily behavior."
+      },
+      {
+        "concept": "Sense of responsibility",
+        "reason": "This crisis transformed Lin Xiao's mindset from that of a 'pet playmate' to a 'guardian,' serving as the deep psychological drive behind her actions."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_07",
+      "life_milestones",
+      "pet_background"
+    ],
+    "reasoning": "The user describes behavior characterized by excessive vigilance towards small items. The model directly associates this with the traumatic event that caused it (the 2023 incident of ingesting a plastic string leading to intestinal obstruction). This represents a typical logical chain where 'post-traumatic stress' transforms into 'protective behavior'."
+  },
+  {
+    "id": "q_086",
+    "trigger_type": "Emotion-related memory association",
+    "question": "The resonance Lin Xiao felt while exchanging photos with Chen Chen at a pet-friendly park over the weekend reminded her of the care she took when prioritizing an apartment with an enclosed balcony to ensure Mochi's safety.",
+    "trigger_concept": "emotion_08",
+    "candidate_set": [
+      {
+        "concept": "Enclosed balcony",
+        "reason": "This was a key housing decision Lin Xiao made to ensure Mochi's safety, reflecting her foresight and responsibility as an owner, which echoes the pride she feels when sharing on social media."
+      },
+      {
+        "concept": "Future Sci-Tech City",
+        "reason": "The area where her new home is located; it is the specific geographic space where Lin Xiao implements her 'pet-friendly' living concept, marking a new beginning for life with her pet."
+      },
+      {
+        "concept": "Pet-friendly",
+        "reason": "The core criterion Lin Xiao used for selecting her home, and also the foundational condition that allowed her to meet up with her best friend Chen Chen, connecting private decisions with public socializing."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_08",
+      "emotion_11",
+      "life_milestones"
+    ],
+    "reasoning": "The user mentions a social scenario of sharing the joy of pet ownership with friends. The model associates this joy with the efforts Lin Xiao previously made for her pet's safety (such as choosing a house with an enclosed balcony). Tracing back from 'external social validation' to 'internal safety construction' showcases the owner's comprehensive dedication."
+  },
+  {
+    "id": "q_087",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Seeing Dr. Zhang treat Mochi with such patience at An'an Pet Hospital gave Lin Xiao a sense of reassurance, reminding her of the difficult treatment period when Mochi was first adopted and suffered from severe ringworm and ear mites.",
+    "trigger_concept": "emotion_09",
+    "candidate_set": [
+      {
+        "concept": "History of ringworm",
+        "reason": "The primary health issue Mochi faced shortly after adoption; it was the starting point for building trust between Lin Xiao and Dr. Zhang, making Mochi's current healthy state even more precious by comparison."
+      },
+      {
+        "concept": "Ringworm treatment",
+        "reason": "That long treatment process tested Lin Xiao's patience and verified Dr. Zhang's professionalism, serving as the cornerstone for establishing their friendship."
+      },
+      {
+        "concept": "2021 adoption experience",
+        "reason": "The beginning of everything; the kitten's sickly state back then contrasts sharply with its current safe and sound appearance in the doctor's arms, reinforcing the theme of 'healing'."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_09",
+      "pet_background",
+      "social_circle"
+    ],
+    "reasoning": "The user describes a sense of trust in the veterinarian. The model needs to associate this trust not as something built overnight, but as stemming from the shared battle against ringworm and ear mites during the early days of the 2021 adoption. Moving from 'initial illness' to 'current peace of mind' constructs a complete timeline of emotional development."
+  },
+  {
+    "id": "q_088",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Looking at Mochi, now a healthy and affectionate Silver Shaded British Shorthair, Lin Xiao often feels grateful for the decision she made on that overtime night in the winter of 2021. She is relieved she gave this little life a home, which also transformed her own lonely life.",
+    "trigger_concept": "emotion_10",
+    "candidate_set": [
+      {
+        "concept": "Overtime night",
+        "reason": "The specific moment when fate intersected; Lin Xiao encountered the abandoned Mochi while exhausted from work, serving as the turning point for her entire life trajectory."
+      },
+      {
+        "concept": "Silver Shaded",
+        "reason": "Mochi's breed characteristic, symbolizing its growth from a shivering kitten into the beautiful and healthy cat it is today, serving as a direct reflection of Lin Xiao's successful upbringing."
+      },
+      {
+        "concept": "Loneliness",
+        "reason": "Lin Xiao's predominant emotional state before adopting Mochi. Mochi's arrival not only saved the cat but also healed Lin Xiao, achieving a mutual redemption."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_10",
+      "emotional_mapping",
+      "adoption_story"
+    ],
+    "reasoning": "The user expresses gratitude for the decision to adopt. The model associates this with the specific spatiotemporal context (the overtime night), the psychological state at the time (loneliness), and Mochi's current breed characteristics (Silver Shaded), emphasizing the profound impact of this decision on both the human and the cat."
+  },
+  {
+    "id": "q_089",
+    "trigger_type": "Emotion-related memory association",
+    "question": "When moving into the new home in Future Sci-Tech City, seeing Mochi basking safely in the sun on the enclosed balcony, Lin Xiao felt gratified by her initial decision to prioritize 'pet-friendly' listings. This reminded her of the anxiety and thoroughness she experienced during her first move.",
+    "trigger_concept": "emotion_11",
+    "candidate_set": [
+      {
+        "concept": "First move",
+        "reason": "This was the first event where Lin Xiao specifically considered the living environment for Mochi, establishing the principle of 'pet priority' for moving, which laid the foundation for settling into this new home."
+      },
+      {
+        "concept": "Pheromone spray",
+        "reason": "An auxiliary tool used during the first move to prevent Mochi from experiencing stress, reflecting Lin Xiao's consistent attention to detail, which aligns with the current scene of safety."
+      },
+      {
+        "concept": "Stress response",
+        "reason": "The risk point Lin Xiao worried about most. Whether during the first move or this current house selection, the core objective was to avoid triggering a stress response in Mochi and ensure its mental well-being."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_11",
+      "life_milestones",
+      "preferences"
+    ],
+    "reasoning": "The user describes the gratification of seeing the cat in a relaxed state in the new home. The model associates this not as a coincidence, but as a result of coping strategies accumulated from Lin Xiao's past moving experiences (the first move), such as stress prevention measures, and her persistent housing selection criteria."
+  },
+  {
+    "id": "q_090",
+    "trigger_type": "Emotion-related memory association",
+    "question": "After deep vacuuming every Saturday, looking at the clean room and Mochi, who is now fluffy and smooth after grooming, Lin Xiao finds healing and a sense of order in the labor. This reminds her of the days when Mochi first arrived, covered in ringworm and requiring meticulous care.",
+    "trigger_concept": "emotion_12",
+    "candidate_set": [
+      {
+        "concept": "Cat hair",
+        "reason": "The primary target of deep vacuuming and also a sign of Mochi's health (shedding). This contrasts with the hair loss due to illness in the past, symbolizing vigorous vitality."
+      },
+      {
+        "concept": "Imported shampoo",
+        "reason": "A specialized item Lin Xiao uses for Mochi's daily care, reflecting her pursuit of quality of life for the cat. This meticulous care originated from the rigorous attitude she adopted during the ringworm treatment."
+      },
+      {
+        "concept": "Sense of order",
+        "reason": "The psychological state Lin Xiao achieves through cleaning; it is an important means of combating life anxieties (such as work stress and past crises) and reflects her control over her life."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_12",
+      "daily_habits",
+      "pet_background"
+    ],
+    "reasoning": "The user describes the healing sensation brought by cleaning. The model makes a deeper association that this obsession with 'cleanliness' and 'order' partly stems from memories of the strict hygienic environment required when Mochi was initially ill (with ringworm). The current 'fluffy and smooth' appearance is the result of that past 'meticulous treatment'."
+  },
+  {
+    "id": "q_091",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Whenever Lin Xiao feels anxious about a design project's progress, she instinctively buries her face in Mochi's soft belly and takes a deep breath. The cat's unique scent and body warmth quickly calm her down, reminding her of how Mochi used to shiver in a cardboard box as a kitten.",
+    "trigger_concept": "behavior_10",
+    "candidate_set": [
+      {
+        "concept": "Cardboard box",
+        "reason": "Mochi's first shelter, symbolizing vulnerability and coldness. This contrasts sharply with the strong cat who now provides a warm belly, highlighting the miracle of growth."
+      },
+      {
+        "concept": "Shivering",
+        "reason": "Mochi's condition when rescued, which contrasts with his current role as Lin Xiao's 'emotional stabilizer,' emphasizing their relationship of mutual redemption."
+      },
+      {
+        "concept": "UI designer stress",
+        "reason": "The source of Lin Xiao's anxiety. It is precisely this high-intensity professional pressure that makes Mochi's companionship feel especially precious and necessary."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_10",
+      "emotion_01",
+      "adoption_story"
+    ],
+    "reasoning": "The user describes relieving work anxiety by cuddling with her cat. The model associates this with Mochi's role transformation from 'needing warmth' to 'providing warmth.' The kitten that once shivered in a cardboard box has now become the designer's weapon against stress, creating intense emotional tension."
+  },
+  {
+    "id": "q_092",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Lin Xiao's mix of helplessness and doting affection when Mochi lies on her keyboard to 'supervise' her work reminds her of the emergency room incident in 2023 caused by him swallowing a foreign object, making her cherish his mischief even more in this moment.",
+    "trigger_concept": "emotion_04",
+    "candidate_set": [
+      {
+        "concept": "Foreign object ingestion crisis",
+        "reason": "A key event that made Lin Xiao realize 'as long as he's alive, that's what matters.' It turns any of Mochi's current 'mischief' (like lying on the keyboard) into a happy trouble."
+      },
+      {
+        "concept": "Design drafts",
+        "reason": "The specific work Mochi disrupts, representing Lin Xiao's professional responsibilities. Mochi's interference represents the warmth of life; the conflict between the two reveals true affection."
+      },
+      {
+        "concept": "Possessiveness",
+        "reason": "The psychological motivation behind Mochi lying on the keyboard. This strong attachment makes Lin Xiao feel the happiness of being needed even more deeply after experiencing a life-or-death crisis."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_04",
+      "emotion_07",
+      "life_milestones"
+    ],
+    "reasoning": "The user describes tolerating the cat's interference with work. The model associates this increased tolerance with the life-or-death crisis of 2023. Having experienced the pain of potential loss, current 'troubles' have instead become 'proof of existence,' reflecting a profound emotional logic."
+  },
+  {
+    "id": "q_093",
+    "trigger_type": "Emotion-related memory association",
+    "question": "The shift in warmth Lin Xiao feels upon receiving homemade chicken jerky mailed by her mother reminds her of the past when her mother strongly opposed getting a cat due to concerns about hygiene and allergies.",
+    "trigger_concept": "emotion_05",
+    "candidate_set": [
+      {
+        "concept": "Hygiene",
+        "reason": "One of the core reasons her mother initially opposed getting a cat. This contrasts sharply with her current action of voluntarily making snacks, highlighting a change in mindset."
+      },
+      {
+        "concept": "Allergies",
+        "reason": "Another major concern her mother had early on. With Mochi's healthy growth and Lin Xiao's careful care, this worry has vanished, transforming into acceptance."
+      },
+      {
+        "concept": "Video calls",
+        "reason": "The main channel of communication between mother and daughter, and an important medium through which the mother gradually softened her attitude and learned about Mochi's cuteness via 'cloud cat-petting'."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_05",
+      "family_relations",
+      "preferences"
+    ],
+    "reasoning": "The user describes being moved by receiving a gift from her mother. The model directly associates this with the stark contrast in her mother's attitude before and after. The transformation from an opponent worried about 'hygiene and allergies' to a supporter who 'mails snacks' is a crucial part of Lin Xiao's emotional experience."
+  },
+  {
+    "id": "q_094",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Seeing the note 'for buying a heater for the cat' attached to her father's bank transfer, Lin Xiao understood her taciturn father's clumsy yet deep love for Mochi. This reminded her of his reserved demeanor during video calls, where he only dared to look at the cat through the screen.",
+    "trigger_concept": "emotion_06",
+    "candidate_set": [
+      {
+        "concept": "Through the screen",
+        "reason": "The typical way the father interacts with the cat, reflecting the distance he keeps due to unfamiliarity or caution. This complements his concrete action of sending money."
+      },
+      {
+        "concept": "Taciturn",
+        "reason": "The father's personality trait, explaining why he chooses to express love via bank transfer rather than words, and also explaining his reserved behavior during video calls."
+      },
+      {
+        "concept": "Clumsy",
+        "reason": "A word describing the father's state when interacting with the cat. This lack of skill instead highlights the deep affection that drives him to try for the sake of his daughter and the cat."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_06",
+      "family_relations",
+      "social_circle"
+    ],
+    "reasoning": "The user describes being moved by details of paternal love. The model associates this with the father's behavior in other scenarios (video calls). The reserved nature of 'watching through the screen' combined with the decisiveness of 'transferring money for a heater' jointly sketch the image of a father who is not good with words but full of action."
+  },
+  {
+    "id": "q_095",
+    "trigger_type": "Emotion-related memory association",
+    "question": "The relaxation Lin Xiao feels while sharing pet parenting moments with her best friend Chen Chen at a pet-friendly park reminds her of the happy times they often spent exchanging pet photos during lunch breaks at the company.",
+    "trigger_concept": "emotion_08",
+    "candidate_set": [
+      {
+        "concept": "Company",
+        "reason": "The main place where Lin Xiao and Chen Chen interact daily. It is the starting point for their 'cloud cat-petting' and photo exchanges, laying the foundation for their deep friendship as fellow 'poop-scoopers'."
+      },
+      {
+        "concept": "Lunch break",
+        "reason": "The specific time of day when the two share their pets' daily lives. It is a rare moment of relaxation amidst a busy work schedule, consistent with the relaxing feeling of weekend gatherings at the park."
+      },
+      {
+        "concept": "Golden Retriever",
+        "reason": "The pet owned by Chen Chen, representing the other half of their shared topics. Photos of the interactions between 'Mochi' and the 'Golden Retriever' are a testament to their friendship."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_08",
+      "social_circle",
+      "daily_habits"
+    ],
+    "reasoning": "The user describes the joy of a weekend gathering. The model associates this with the continuity of that joy—from 'exchanging photos during lunch breaks' on weekdays to 'offline gatherings' on weekends. The company and lunch breaks are the daily carriers of this friendship, which, together with the park gathering, form a complete social landscape."
+  },
+  {
+    "id": "q_096",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Lin Xiao's trust in Dr. Zhang's professional advice stems not only from his patient diagnosis and treatment at An'an Pet Hospital, but also from the long-standing rapport built over years of him overseeing Mochi's post-recovery check-ups.",
+    "trigger_concept": "emotion_09",
+    "candidate_set": [
+      {
+        "concept": "Check-ups",
+        "reason": "The primary activity maintaining the long-term connection between Lin Xiao and Dr. Zhang; regular health examinations have solidified the trust between pet owner and veterinarian."
+      },
+      {
+        "concept": "Vaccines",
+        "reason": "A key safeguard for Mochi's healthy growth, administered by Dr. Zhang, reflecting Lin Xiao's continued entrustment of her pet's care to his professional expertise."
+      },
+      {
+        "concept": "WeChat Moments",
+        "reason": "A casual setting for interaction between Dr. Zhang and Lin Xiao; comments on daily cat-raising life indicate their relationship has transcended a simple doctor-patient dynamic to resemble friendship."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_09",
+      "social_circle",
+      "preferences"
+    ],
+    "reasoning": "The user describes a sense of trust in the veterinarian. The model associates this trust with accumulation through long-term specific actions (check-ups, vaccines) and life interactions (comments on WeChat Moments). The relationship progresses layer by layer from 'treating illness' to 'preventing disease' and finally to 'sharing life'."
+  },
+  {
+    "id": "q_097",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Watching Mochi play healthily, Lin Xiao often feels grateful for the decision made during that overtime night in the winter of 2021, while also recalling the pitiful sight of the little cat shivering from cold and hunger at that time.",
+    "trigger_concept": "emotion_10",
+    "candidate_set": [
+      {
+        "concept": "Cold",
+        "reason": "An environmental characteristic when Mochi was abandoned; it was the direct motive for Lin Xiao's compassion and helping hand, forming a stark contrast with the cat's current warm life."
+      },
+      {
+        "concept": "Hunger",
+        "reason": "Mochi's physiological state at the time, which sparked Lin Xiao's maternal instinct and served as a significant driving force behind her decision to adopt."
+      },
+      {
+        "concept": "Abandonment",
+        "reason": "The root of Mochi's tragic background; Lin Xiao's decision directly ended this fate of abandonment, imbuing the cat with new meaning in life."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_10",
+      "adoption_story",
+      "pet_background"
+    ],
+    "reasoning": "The user expresses relief regarding the adoption decision. The model directly reconstructs the kitten's miserable condition at the time (cold, hunger, abandonment). These painful memories form the cornerstone of Lin Xiao's sense of 'relief'; without the suffering of the past, there would be no happiness of the present."
+  },
+  {
+    "id": "q_098",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Lin Xiao feels gratified by her choice of an apartment with an enclosed balcony for Mochi, which reminds her of the care she took in 2022 during her first move, when she took two days off work to accompany Mochi throughout the process to prevent stress.",
+    "trigger_concept": "emotion_11",
+    "candidate_set": [
+      {
+        "concept": "Moving in 2022",
+        "reason": "The timeframe when Lin Xiao first put the 'pet-first' philosophy into practice, establishing her high priority on Mochi's safety regarding housing choices."
+      },
+      {
+        "concept": "Taking two days off",
+        "reason": "The specific time cost Lin Xiao incurred for Mochi, demonstrating her prioritization of her pet over work and serving as a quantifiable expression of her 'dedication'."
+      },
+      {
+        "concept": "Full accompaniment",
+        "reason": "Lin Xiao's behavioral pattern during the move, aimed at providing Mochi with a sense of security; this pattern has continued to influence her selection of new living environments."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_11",
+      "life_milestones",
+      "daily_habits"
+    ],
+    "reasoning": "The user describes satisfaction with the new living environment. The model associates this satisfaction with past experiences (the 2022 move). The 'time off for companionship' back then and the 'preferred housing choice' now are both continuous efforts by Lin Xiao to reduce Mochi's stress and ensure safety."
+  },
+  {
+    "id": "q_099",
+    "trigger_type": "Emotion-related memory association",
+    "question": "The sense of order brought by deep vacuuming every Saturday reminds Lin Xiao of the focus she feels when bathing Mochi with imported shampoo; these rituals are her important way of coping with the pressure of her UI design work.",
+    "trigger_concept": "emotion_12",
+    "candidate_set": [
+      {
+        "concept": "Imported shampoo",
+        "reason": "A premium product dedicated to Mochi's care by Lin Xiao, representing her refined attitude toward pet raising, which matches the meticulousness of her deep vacuuming."
+      },
+      {
+        "concept": "Bathing",
+        "reason": "A high-frequency interaction scenario between Lin Xiao and Mochi; it is not just about cleaning, but also a ritual for emotional exchange and stress relief."
+      },
+      {
+        "concept": "UI/UX Designer",
+        "reason": "Lin Xiao's professional identity; the high-pressure nature of this role is the fundamental reason she seeks a 'sense of order' and 'healing' through repetitive tasks like cleaning and grooming."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_12",
+      "daily_habits",
+      "preferences"
+    ],
+    "reasoning": "The user describes the healing sensation derived from cleaning. The model connects two ritualistic behaviors: 'Saturday vacuuming' and 'daily bathing,' pointing out the underlying psychological motivation: coping with the high pressure of a designer's career. Both involve gaining inner peace by 'controlling details'."
+  },
+  {
+    "id": "q_100",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Lin Xiao's habit of burying her face in Mochi's belly to calm down reminds her of that night in 2023 after Mochi recovered from illness, when she first profoundly realized that pets are family members, not mere playthings.",
+    "trigger_concept": "behavior_10",
+    "candidate_set": [
+      {
+        "concept": "Family member",
+        "reason": "A fundamental shift in Lin Xiao's perception of Mochi; this cognitive upgrade occurred after the 2023 crisis and serves as the theoretical basis for her current reliance on the cat for emotional support."
+      },
+      {
+        "concept": "Plaything",
+        "reason": "A potential mindset Lin Xiao may have held in the past, which was completely negated by the 2023 crisis; current intimate contact is built upon the equal relationship of 'family'."
+      },
+      {
+        "concept": "Pet health insurance",
+        "reason": "A concrete protective measure Lin Xiao took after the crisis; it is material proof of her viewing Mochi as 'family,' complementing her emotional dependence."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_10",
+      "life_milestones",
+      "emotional_mapping"
+    ],
+    "reasoning": "The user describes a behavior of seeking comfort through physical contact. The model makes a deep association with the cognitive cornerstone behind this behavior: the realization after the 2023 crisis that 'pets are family.' The conceptual leap from 'plaything' to 'family member' explains why current embraces possess such powerful healing properties."
+  }
+]

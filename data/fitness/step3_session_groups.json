@@ -1,0 +1,224 @@
+{
+  "sessions": [
+    {
+      "session_id": 1,
+      "timestamp_range": "2024-03-05 ~ 2024-03-08",
+      "assigned_pairs": [
+        "entity_01",
+        "behavior_07",
+        "multihop_11"
+      ],
+      "session_theme": "Closing the Loop: Morning Activation and Post-Run Recovery",
+      "conversation_seed": "After Tuesday morning's LSD run with Chen Yu on the Binjiang track, my right knee felt a bit tight. I rushed home to use my massage gun on my iliotibial band. Remembering the lessons from my previous training hiatus, my routine is now set: black coffee for morning activation followed by foam rolling in the evening."
+    },
+    {
+      "session_id": 2,
+      "timestamp_range": "2024-03-14 ~ 2024-03-17",
+      "assigned_pairs": [
+        "entity_09",
+        "behavior_08",
+        "emotion_05"
+      ],
+      "session_theme": "Balancing Dietary Discipline with Weekend Rewards",
+      "conversation_seed": "I stuck to packed lunches and a high-protein diet all week just for that cheat meal after Saturday's long run. The satisfaction from this psychological compensation makes all the prior restraint feel worth it."
+    },
+    {
+      "session_id": 3,
+      "timestamp_range": "2024-03-23 ~ 2024-03-26",
+      "assigned_pairs": [
+        "entity_03",
+        "behavior_10",
+        "emotion_11"
+      ],
+      "session_theme": "Gear Rotation and the Original Spirit of Being a Runner",
+      "conversation_seed": "To save my Nike Vaporfly 3 for race day, I use my Asics Kayano 30 for regular long runs. This care for my equipment reminds me of my original passion for running every time I stand at the starting line."
+    },
+    {
+      "session_id": 4,
+      "timestamp_range": "2024-04-02 ~ 2024-04-05",
+      "assigned_pairs": [
+        "entity_11",
+        "emotion_11",
+        "multihop_07"
+      ],
+      "session_theme": "Rebuilding Identity from Setbacks",
+      "conversation_seed": "Reflecting on the runner identity I established at the 2021 Hangzhou Marathon and comparing it to the setback of my injury-induced training stop in 2023, persisting with rehabilitation and enjoying my morning black coffee ritual now feels like the most powerful affirmation of my self-identity."
+    },
+    {
+      "session_id": 5,
+      "timestamp_range": "2024-04-11 ~ 2024-04-14",
+      "assigned_pairs": [
+        "entity_05",
+        "emotion_10",
+        "multihop_01"
+      ],
+      "session_theme": "Preventive Recovery Driven by Injury Memories",
+      "conversation_seed": "The memory of my ITBS injury in 2023 is still vivid, so I now mandate massage gun recovery on Sundays and ensure I'm asleep by 23:00. The tranquility brought by contrast water therapy is key to preventing re-injury."
+    },
+    {
+      "session_id": 6,
+      "timestamp_range": "2024-04-20 ~ 2024-04-23",
+      "assigned_pairs": [
+        "entity_06",
+        "behavior_05",
+        "emotion_07"
+      ],
+      "session_theme": "Trust and Technical Mastery in Strength Training",
+      "conversation_seed": "When challenging heavy squats, having Wang Qiang there to spot me gives me great peace of mind. The excitement of control that comes from refining technique is the key motivation for breaking PRs."
+    },
+    {
+      "session_id": 7,
+      "timestamp_range": "2024-04-29 ~ 2024-05-02",
+      "assigned_pairs": [
+        "emotion_01",
+        "multihop_05",
+        "behavior_02"
+      ],
+      "session_theme": "The Mechanism of Converting Coding Anxiety into Motion",
+      "conversation_seed": "When anxiety hits over a code bug, putting on my Shokz headphones for a HIIT session instantly clears my mind. This pipeline, converting stress into logical clarity, is my unique way of decompressing."
+    },
+    {
+      "session_id": 8,
+      "timestamp_range": "2024-05-08 ~ 2024-05-11",
+      "assigned_pairs": [
+        "emotion_09",
+        "multihop_10",
+        "behavior_12"
+      ],
+      "session_theme": "Gear and Supplement Management Through a Data Lens",
+      "conversation_seed": "As a programmer, seeing the load curve in Excel gives me a sense of order. This data-driven mindset extends to my discipline in rotating running shoes and precisely adjusting supplements, which directly correlates to the social recognition I get on Strava."
+    },
+    {
+      "session_id": 9,
+      "timestamp_range": "2024-05-17 ~ 2024-05-20",
+      "assigned_pairs": [
+        "entity_04",
+        "emotion_08",
+        "multihop_04"
+      ],
+      "session_theme": "Family Support Networks and Nutritional Backing",
+      "conversation_seed": "The beef stewed by my mother, Zhang Hui, gives me immense security and family support. Combined with my father Lin Jianguo's change in attitude and Wang Qiang's spotting advice, they collectively support my push toward the goal of squatting 1.5 times my body weight."
+    },
+    {
+      "session_id": 10,
+      "timestamp_range": "2024-05-26 ~ 2024-05-29",
+      "assigned_pairs": [
+        "entity_08",
+        "behavior_04",
+        "multihop_06"
+      ],
+      "session_theme": "Recovery Strategies Driven by Data Tracking",
+      "conversation_seed": "After syncing my Garmin Forerunner 265 data to Strava, I analyze the load curve alongside my Excel logs. Based on the fatigue analysis results, I decide whether to do contrast water therapy tonight."
+    },
+    {
+      "session_id": 11,
+      "timestamp_range": "2024-06-04 ~ 2024-06-07",
+      "assigned_pairs": [
+        "multihop_02",
+        "multihop_12",
+        "behavior_03"
+      ],
+      "session_theme": "Fusing Periodized Training with Programmer Logic",
+      "conversation_seed": "Leveraging my computer science background, I use MyFitnessPal and Excel algorithms to precisely adjust my supplements. This aligns with my half-marathon PB goal using Nike Vaporfly 3, my Asics long runs, and even my post-strength training protein intake, all within this logical closed loop."
+    },
+    {
+      "session_id": 12,
+      "timestamp_range": "2024-06-13 ~ 2024-06-16",
+      "assigned_pairs": [
+        "entity_02",
+        "behavior_06",
+        "behavior_09"
+      ],
+      "session_theme": "Gym Habits and Daily Routine Discipline",
+      "conversation_seed": "Going to the Leke Fitness Wensan Road store for strength training after work has become a habit. To support muscle growth, I prep and portion my meals on Sunday evenings and strictly adhere to a routine of disconnecting from the internet at 22:00 and sleeping by 23:00."
+    },
+    {
+      "session_id": 13,
+      "timestamp_range": "2024-06-22 ~ 2024-06-25",
+      "assigned_pairs": [
+        "emotion_02",
+        "behavior_11",
+        "multihop_03"
+      ],
+      "session_theme": "The Positive Cycle of Social Recognition and Peer Pressure",
+      "conversation_seed": "After breaking my half-marathon PB, the social recognition from my Garmin data and Strava check-ins was overwhelming. This wouldn't have been possible without the peer pressure from Chen Yu during our LSD runs on the Binjiang track; we supervise each other and even use Excel to analyze our respective data."
+    },
+    {
+      "session_id": 14,
+      "timestamp_range": "2024-07-01 ~ 2024-07-04",
+      "assigned_pairs": [
+        "emotion_04",
+        "multihop_08",
+        "entity_12"
+      ],
+      "session_theme": "Family Pride and the Details of Technical Feedback",
+      "conversation_seed": "My father Lin Jianguo's change in attitude after seeing my marathon medal filled me with family pride. This emotional drive makes me focus even more on squat technique details. Even when he questions supplements, I can clearly explain the safety feedback logic taught by Wang Qiang, which also gives me more motivation to wake up at 06:30 in the morning."
+    },
+    {
+      "session_id": 15,
+      "timestamp_range": "2024-07-10 ~ 2024-07-13",
+      "assigned_pairs": [
+        "emotion_06",
+        "entity_01",
+        "behavior_01"
+      ],
+      "session_theme": "Morning Rituals Fueled by Peer Motivation",
+      "conversation_seed": "Chen Yu's consistent pace on the Binjiang track creates significant peer pressure. To keep up with his rhythm, I've reinforced my morning ritual of waking up at 06:30, drinking black coffee, and doing core activation, ensuring efficient training even in a fasted state."
+    },
+    {
+      "session_id": 16,
+      "timestamp_range": "2024-07-19 ~ 2024-07-22",
+      "assigned_pairs": [
+        "emotion_03",
+        "entity_05",
+        "behavior_05"
+      ],
+      "session_theme": "Safety Checks to Overcome Fear of Injury",
+      "conversation_seed": "Every time I increase squat weight, the memory of my ITBS injury still triggers fear. Therefore, I now place extra emphasis on gear checks and Wang Qiang's spotting assistance, rebuilding my sense of security through strict form verification."
+    },
+    {
+      "session_id": 17,
+      "timestamp_range": "2024-07-28 ~ 2024-07-31",
+      "assigned_pairs": [
+        "multihop_09",
+        "entity_09",
+        "emotion_05"
+      ],
+      "session_theme": "Accumulating Metabolic Allowance and the Reward Cycle",
+      "conversation_seed": "Strictly controlling my diet with packed lunches on weekdays is actually about accumulating metabolic allowance for the cheat meal after Saturday's long run. This guilt-free satisfaction is core to maintaining long-term discipline."
+    },
+    {
+      "session_id": 18,
+      "timestamp_range": "2024-08-06 ~ 2024-08-09",
+      "assigned_pairs": [
+        "behavior_12",
+        "multihop_05",
+        "emotion_01"
+      ],
+      "session_theme": "Synergy Between Supplement Systems and Stress Pipelines",
+      "conversation_seed": "Taking multivitamins and creatine with meals isn't just for my physical system; it's also to support that pressure conversion pipeline which transforms coding bug anxiety into mental clarity through HIIT."
+    },
+    {
+      "session_id": 19,
+      "timestamp_range": "2024-08-15 ~ 2024-08-18",
+      "assigned_pairs": [
+        "entity_07",
+        "behavior_02",
+        "emotion_01"
+      ],
+      "session_theme": "Focused Isolation Under Project Pressure",
+      "conversation_seed": "When project launch pressure mounts, the focus mode and ambient noise isolation of my Shokz OpenRun are my lifelines, working in tandem with HIIT training to quickly alleviate anxiety caused by code bugs."
+    },
+    {
+      "session_id": 20,
+      "timestamp_range": "2024-08-24 ~ 2024-08-27",
+      "assigned_pairs": [
+        "emotion_12",
+        "behavior_01",
+        "multihop_11"
+      ],
+      "session_theme": "The All-Day Flow from Morning Control to Evening Recovery",
+      "conversation_seed": "The morning sense of control and mental switch provided by black coffee and core activation sustains high-efficiency work throughout the day and evening strength training, ultimately completing a perfect daily loop with pre-sleep foam rolling."
+    }
+  ]
+}

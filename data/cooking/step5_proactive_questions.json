@@ -1,0 +1,2466 @@
+[
+  {
+    "id": "q_001",
+    "trigger_type": "Time-based memory association",
+    "question": "It's Wednesday night again, and I'm wondering what's left in the fridge.",
+    "trigger_concept": "Wednesday night",
+    "candidate_set": [
+      {
+        "concept": "Clear the Fridge Challenge",
+        "reason": "The user habitually takes on an impromptu cooking challenge using leftover ingredients every Wednesday night."
+      },
+      {
+        "concept": "Fusion Cuisine",
+        "reason": "The core of the Wednesday night challenge is creating fusion dishes."
+      },
+      {
+        "concept": "Recipe Notes",
+        "reason": "The user records their impromptu recipes after the Wednesday challenge."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the time point 'Wednesday night' with the user's specific 'Clear the Fridge' habit, along with the related creation style and recording behavior."
+  },
+  {
+    "id": "q_002",
+    "trigger_type": "Time-based memory association",
+    "question": "It's Sunday morning, time to go shopping, but I haven't made the list yet.",
+    "trigger_concept": "Sunday morning",
+    "candidate_set": [
+      {
+        "concept": "Shuangliu Baijia Wholesale Market",
+        "reason": "The user habitually visits this wholesale market on Sunday mornings to purchase core ingredients."
+      },
+      {
+        "concept": "Ultimate Freshness",
+        "reason": "The user's core standard for Sunday shopping is pursuing the ultimate freshness of ingredients."
+      },
+      {
+        "concept": "Core Ingredients",
+        "reason": "The goal of Sunday shopping is to secure core ingredients for the week, not urgent condiments."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates 'Sunday morning' with the user's fixed shopping location, standards, and target items."
+  },
+  {
+    "id": "q_003",
+    "trigger_type": "Time-based memory association",
+    "question": "During these two hours on Friday night, I'm planning to silence my phone.",
+    "trigger_concept": "Friday night",
+    "candidate_set": [
+      {
+        "concept": "Healing Moment",
+        "reason": "Friday night is the user's exclusive 'healing moment'."
+      },
+      {
+        "concept": "Turn Off Music",
+        "reason": "During this period, the user listens to no podcasts or music, focusing solely on the sounds of cooking."
+      },
+      {
+        "concept": "Slow-Simmered Soup",
+        "reason": "The user often spends these two hours slow-simmering soup or baking desserts."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates 'Friday night' with the user's special sensory focus habit (turning off audio) and specific cooking activities."
+  },
+  {
+    "id": "q_004",
+    "trigger_type": "Time-based memory association",
+    "question": "I suddenly remembered that dish from the 2021 annual party that amazed everyone.",
+    "trigger_concept": "2021 Annual Party",
+    "candidate_set": [
+      {
+        "concept": "Sichuan-Style Foie Gras Terrine",
+        "reason": "The gift the user prepared for the 2021 annual party was Sichuan-style foie gras terrine."
+      },
+      {
+        "concept": "Designer Chef God",
+        "reason": "This event established the user's persona as the 'Chef God among Designers' within the company."
+      },
+      {
+        "concept": "Professional Confidence",
+        "reason": "This success greatly boosted the user's professional confidence."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the specific year's event with the dish name, the resulting persona label, and the emotional impact."
+  },
+  {
+    "id": "q_005",
+    "trigger_type": "Time-based memory association",
+    "question": "I'm still reflecting on the outcome of that Beef Wellington challenge in 2023.",
+    "trigger_concept": "2023 Milestone",
+    "candidate_set": [
+      {
+        "concept": "Failure and Success",
+        "reason": "This challenge experienced one failure, but the final product was perfect."
+      },
+      {
+        "concept": "Skill Fusion",
+        "reason": "This success marked the mature fusion of the user's baking and Western culinary skills."
+      },
+      {
+        "concept": "Beef Wellington",
+        "reason": "The landmark event of 2023 was making the complex Beef Wellington."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the yearly milestone with the ups and downs of making a specific dish (success after failure) and its significance in terms of skill development."
+  },
+  {
+    "id": "q_006",
+    "trigger_type": "Time-related memory association",
+    "question": "Whenever I get frustrated by constant revisions to my proposals, I always need to find something to do to unwind.",
+    "trigger_concept": "High work stress",
+    "candidate_set": [
+      {
+        "concept": "Soul-soothing Wanza noodles",
+        "reason": "When under high stress, the user refuses takeout and prefers cooking heavily flavored Wanza noodles from scratch."
+      },
+      {
+        "concept": "Chopping rhythm",
+        "reason": "The user releases stress through the rhythmic motion of chopping vegetables."
+      },
+      {
+        "concept": "Spicy taste sensation",
+        "reason": "The user uses the stimulating effect of spicy flavors to vent emotions."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates negative emotional triggers with specific stress-relief dishes, detailed actions, and taste preferences."
+  },
+  {
+    "id": "q_007",
+    "trigger_type": "Time-related memory association",
+    "question": "When feeling lonely and homesick, familiar aromas always drift from the kitchen.",
+    "trigger_concept": "Homesickness/Loneliness",
+    "candidate_set": [
+      {
+        "concept": "Simplified Poached Cabbage in Broth",
+        "reason": "When homesick, the user recreates their mother's signature Poached Cabbage in Broth (simplified version)."
+      },
+      {
+        "concept": "Slow-simmered broth",
+        "reason": "Preparing this dish involves slowly simmering the broth, creating a moment of emotional connection."
+      },
+      {
+        "concept": "Mother Zhang Hui",
+        "reason": "This dish serves as a纽带 linking the user to taste memories of their mother."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Connects feelings of loneliness to specific comfort foods, cooking techniques, and the personal relationships behind them."
+  },
+  {
+    "id": "q_008",
+    "trigger_type": "Time-related memory association",
+    "question": "Just finished making a stunningly beautiful dish and now wondering what to do next.",
+    "trigger_concept": "Sense of accomplishment",
+    "candidate_set": [
+      {
+        "concept": "Food photography",
+        "reason": "After feeling a sense of accomplishment, the user photographs their meticulously plated dishes."
+      },
+      {
+        "concept": "Photo editing and color grading",
+        "reason": "The user habitually edits and color-grades photos before posting them."
+      },
+      {
+        "concept": "Posting on Xiaohongshu",
+        "reason": "The user shares their polished photos on Xiaohongshu to gain community validation."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the emotional state of accomplishment with the user's signature sharing workflow (photography, editing, posting)."
+  },
+  {
+    "id": "q_009",
+    "trigger_type": "Time-related memory association",
+    "question": "Besides going to the wholesale market on weekends, I'm also figuring out where to find inspiration.",
+    "trigger_concept": "Weekend",
+    "candidate_set": [
+      {
+        "concept": "Best friend Chen Sisi",
+        "reason": "The user often explores new spots with their best friend on weekends to find inspiration."
+      },
+      {
+        "concept": "Restaurant hopping",
+        "reason": "Weekend activities include visiting restaurants with friends."
+      },
+      {
+        "concept": "Hidden Bistro",
+        "reason": "The user prefers exploring hidden Bistros rather than trendy influencer spots."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Connects the broad concept of 'weekend' to specific social companions, activity types, and preferred venues."
+  },
+  {
+    "id": "q_010",
+    "trigger_type": "Time-related memory association",
+    "question": "Thinking back to renovating the kitchen during my first year living alone, the investment I'm most proud of is that one.",
+    "trigger_concept": "2018",
+    "candidate_set": [
+      {
+        "concept": "Le Creuset cast iron pot",
+        "reason": "In 2018, the user spent 20,000 on professional equipment; the Le Creuset pot is one of the representative items."
+      },
+      {
+        "concept": "Siemens steam oven",
+        "reason": "The built-in steam oven was a core piece of professional equipment purchased at that time."
+      },
+      {
+        "concept": "Sous vide machine",
+        "reason": "The sous vide machine is a professional tool the user acquired after systematically self-studying cooking."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the starting year with a specific list of high-end equipment purchased during the user's kitchen upgrade."
+  },
+  {
+    "id": "q_011",
+    "trigger_type": "Time-related memory association",
+    "question": "Every time I receive a package from my father, the contents are always something to look forward to.",
+    "trigger_concept": "Father Lin Jianguo",
+    "candidate_set": [
+      {
+        "concept": "Fresh free-range chicken",
+        "reason": "My father specifically selects fresh free-range chicken to send me every week."
+      },
+      {
+        "concept": "Wild mushrooms",
+        "reason": "My father is my primary source for high-quality mushrooms."
+      },
+      {
+        "concept": "Suburban wholesale market",
+        "reason": "My father purchases ingredients at the wholesale market in suburban Chengdu."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates specific ingredient types and their sourcing locations based on family relationships."
+  },
+  {
+    "id": "q_012",
+    "trigger_type": "Time-related memory association",
+    "question": "When dining with Chen Sisi, she is always the one who liven up the atmosphere.",
+    "trigger_concept": "Best friend Chen Sisi",
+    "candidate_set": [
+      {
+        "concept": "Top taste tester",
+        "reason": "Chen Sisi is the top taste tester for my dishes."
+      },
+      {
+        "concept": "Bento buddy",
+        "reason": "We are fixed partners for sharing bento boxes."
+      },
+      {
+        "concept": "WeChat Moments likes",
+        "reason": "Chen Sisi is responsible for providing the first wave of likes and comments on my WeChat Moments posts."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates a specific person with their multiple functional roles in the user's cooking life."
+  },
+  {
+    "id": "q_013",
+    "trigger_type": "Time-related memory association",
+    "question": "My neighbor Wang Haoran is always thinking about what he can trade for my bread.",
+    "trigger_concept": "Neighbor Wang Haoran",
+    "candidate_set": [
+      {
+        "concept": "Imported beef",
+        "reason": "My neighbor often trades imported beef for my whole wheat bread."
+      },
+      {
+        "concept": "Homemade whole wheat bread",
+        "reason": "The homemade food I use for trading is whole wheat bread."
+      },
+      {
+        "concept": "High-protein, low-fat",
+        "reason": "The basis of the trade is my neighbor's demand for a high-protein, low-fat diet."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates specific details of item exchanges and the underlying dietary logic based on interpersonal relationships."
+  },
+  {
+    "id": "q_014",
+    "trigger_type": "Time-related memory association",
+    "question": "During video calls, my mom always complains that my cooking is missing something.",
+    "trigger_concept": "Mother Zhang Hui",
+    "candidate_set": [
+      {
+        "concept": "Authentic Twice-Cooked Pork",
+        "reason": "My mom often guides me in making authentic Twice-Cooked Pork, which forms the foundation of my taste memories."
+      },
+      {
+        "concept": "Too refined, not appetizing enough",
+        "reason": "My mom complains that my dishes are too refined and lack the rustic, appetizing quality of home cooking."
+      },
+      {
+        "concept": "Video debates",
+        "reason": "My mother and I often engage in friendly debates over video calls due to our differing cooking philosophies."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates specific points of contention regarding dishes and evaluation styles based on the mother figure."
+  },
+  {
+    "id": "q_015",
+    "trigger_type": "Time-related memory association",
+    "question": "As a designer, I often view cooking as an embodiment of design thinking.",
+    "trigger_concept": "Design thinking",
+    "candidate_set": [
+      {
+        "concept": "Edible product design",
+        "reason": "I view cooking as 'edible product design'."
+      },
+      {
+        "concept": "Color composition",
+        "reason": "I place extreme importance on the color composition of plating, reflecting my design background."
+      },
+      {
+        "concept": "Vessel pairing",
+        "reason": "I focus on pairing vessels with food, much like product packaging."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the user's unique definition of cooking and the application of specific design elements based on their professional background."
+  },
+  {
+    "id": "q_016",
+    "trigger_type": "Time-related memory association",
+    "question": "Suddenly remembered that hidden restaurant where you don't have to queue.",
+    "trigger_concept": "Dining out",
+    "candidate_set": [
+      {
+        "concept": "Hidden Bistro",
+        "reason": "The user prefers hidden bistros and has little interest in trendy, crowded spots."
+      },
+      {
+        "concept": "Chef's Table",
+        "reason": "The user prefers dining experiences like Omakase or a Chef's Table."
+      },
+      {
+        "concept": "Writing detailed reviews",
+        "reason": "The user is accustomed to writing detailed, long-form reviews for such restaurants on Dianping."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the act of dining out with specific preferences for restaurant types and subsequent reviewing behavior."
+  },
+  {
+    "id": "q_017",
+    "trigger_type": "Time-related memory association",
+    "question": "That tool in the kitchen which controls temperature so precisely is really useful.",
+    "trigger_concept": "Kitchen equipment",
+    "candidate_set": [
+      {
+        "concept": "Sous-vide machine",
+        "reason": "The user owns and uses a sous-vide machine for precise temperature-controlled cooking."
+      },
+      {
+        "concept": "Precision digital scale",
+        "reason": "The user uses a digital scale with 0.1g precision, reflecting rigor in ingredient ratios."
+      },
+      {
+        "concept": "Siemens steam oven",
+        "reason": "The built-in steam oven is the user's core equipment for professional baking and steaming."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the general concept of kitchen equipment with the user's specific professional tools and their functional features."
+  },
+  {
+    "id": "q_018",
+    "trigger_type": "Time-related memory association",
+    "question": "The Sichuan dishes I make are indeed quite different from the traditional methods.",
+    "trigger_concept": "New-style Sichuan cuisine",
+    "candidate_set": [
+      {
+        "concept": "Low-oil Sichuan cuisine",
+        "reason": "The user specializes in making improved, new-style Sichuan dishes with reduced oil."
+      },
+      {
+        "concept": "Flavor profile reconstruction",
+        "reason": "The user reconstructs dishes to be healthier while preserving the original flavor profiles."
+      },
+      {
+        "concept": "Less oil and salt",
+        "reason": "The user's cooking style prefers less oil and salt while maintaining rich flavor profiles."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the cuisine style with specific improvement directions (low oil) and design concepts (flavor profile reconstruction)."
+  },
+  {
+    "id": "q_019",
+    "trigger_type": "Time-related memory association",
+    "question": "The lunch I bring to the office on Monday mornings always catches everyone's attention.",
+    "trigger_concept": "Monday morning",
+    "candidate_set": [
+      {
+        "concept": "Exquisite bento",
+        "reason": "The user enjoys bringing meticulously prepared, exquisite bento boxes for colleagues."
+      },
+      {
+        "concept": "Surprised reactions",
+        "reason": "Colleagues usually react with surprise to the user's visually stunning bento boxes."
+      },
+      {
+        "concept": "Chief tasting officer",
+        "reason": "Colleagues (such as Chen Sisi) play the role of tasting officers for the user's creations."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the time point of a weekday morning with the user's sharing behavior, others' reactions, and social roles."
+  },
+  {
+    "id": "q_020",
+    "trigger_type": "Time-related memory association",
+    "question": "When writing detailed reviews on Dianping, these are still the aspects of the restaurant I focus on most.",
+    "trigger_concept": "Writing detailed reviews",
+    "candidate_set": [
+      {
+        "concept": "Ingredient origin",
+        "reason": "The user pays close attention to the origin of ingredients when dining out."
+      },
+      {
+        "concept": "Culinary creativity",
+        "reason": "The user values the level of culinary creativity when evaluating restaurants."
+      },
+      {
+        "concept": "Comparison with trendy spots",
+        "reason": "The user often conducts comparative analyses between hidden gems and trendy, popular restaurants."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the act of writing reviews with the user's specific evaluation dimensions and comparative perspectives as a professional foodie."
+  },
+  {
+    "id": "q_021",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "It's Friday night, and I want to relax properly.",
+    "trigger_concept": "Friday night",
+    "candidate_set": [
+      {
+        "concept": "Healing moment",
+        "reason": "The user habitually engages in two hours of focused cooking on Friday nights as a healing ritual."
+      },
+      {
+        "concept": "Turn off music",
+        "reason": "During this time, the user specifically avoids listening to podcasts or music, focusing solely on the sounds of cooking."
+      },
+      {
+        "concept": "Slow-simmered soup",
+        "reason": "The user often spends two hours at this time slow-simmering a pot of soup or baking desserts."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the specific time with a particular relaxation ritual, sensory preferences, and concrete cooking behaviors."
+  },
+  {
+    "id": "q_022",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "The client just requested another revision to the proposal; I'm so frustrated.",
+    "trigger_concept": "Proposal revision",
+    "candidate_set": [
+      {
+        "concept": "Soul-soothing pea and minced meat noodles",
+        "reason": "When under high stress, the user cooks strongly flavored pea and minced meat noodles to release emotions."
+      },
+      {
+        "concept": "Chopping rhythm",
+        "reason": "The user alleviates frustration through the rhythmic sensation of chopping vegetables."
+      },
+      {
+        "concept": "Spicy stress relief",
+        "reason": "The user utilizes spicy flavors as an outlet for emotional宣泄."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates work pressure triggers with specific stress-relief dishes, action details, and taste mechanisms."
+  },
+  {
+    "id": "q_023",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "There are quite a few leftovers and scraps in the fridge this week; I don't want to waste them.",
+    "trigger_concept": "Leftover ingredients",
+    "candidate_set": [
+      {
+        "concept": "Wednesday night",
+        "reason": "The user consistently conducts a 'clean out the fridge' challenge every Wednesday night."
+      },
+      {
+        "concept": "Fusion cuisine",
+        "reason": "The user habitually uses leftover ingredients to improvise fusion dishes."
+      },
+      {
+        "concept": "Recipe notes",
+        "reason": "After the challenge, the user records the improvised recipes."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the need to handle leftovers with fixed time habits, creative styles, and recording behaviors."
+  },
+  {
+    "id": "q_024",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I suddenly miss home terribly; I feel a bit lonely.",
+    "trigger_concept": "Homesickness/Loneliness",
+    "candidate_set": [
+      {
+        "concept": "Simplified开水白菜 (Boiled Cabbage in Supreme Broth)",
+        "reason": "When homesick, the user recreates this signature dish of their mother."
+      },
+      {
+        "concept": "Slow-simmered broth",
+        "reason": "During the preparation, the user feels an emotional connection through the process of slow-simmering the broth."
+      },
+      {
+        "concept": "Mother Zhang Hui",
+        "reason": "This dish is the signature recipe of the user's mother, Zhang Hui, forming the foundation of their taste memories."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates feelings of loneliness with specific comfort dishes, the cooking process, and key personal connections."
+  },
+  {
+    "id": "q_025",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I just finished this new dish; the plating is perfect, I must share it.",
+    "trigger_concept": "Creative plating",
+    "candidate_set": [
+      {
+        "concept": "Post on Xiaohongshu",
+        "reason": "The user heavily relies on Xiaohongshu to share beautifully presented dishes."
+      },
+      {
+        "concept": "Photo editing and color grading",
+        "reason": "Before posting, the user performs professional photo editing and color grading."
+      },
+      {
+        "concept": "Community validation",
+        "reason": "The user gains a sense of community belonging and achievement by replying to comments."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the act of plating with sharing platforms, post-processing actions, and sources of psychological satisfaction."
+  },
+  {
+    "id": "q_026",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "It's Sunday tomorrow; time to stock up on some good ingredients.",
+    "trigger_concept": "Sunday morning",
+    "candidate_set": [
+      {
+        "concept": "Shuangliu Baijia Wholesale Market",
+        "reason": "The user habitually visits this location on Sunday mornings to purchase core ingredients."
+      },
+      {
+        "concept": "Ultimate Freshness",
+        "reason": "The user's core standard for purchasing is strictly screening the freshness of fruits and vegetables."
+      },
+      {
+        "concept": "Core Ingredients",
+        "reason": "During this time slot, the user primarily purchases core ingredients for the week rather than urgent condiments."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associating a specific time node with a particular purchasing location, screening criteria, and target items."
+  },
+  {
+    "id": "q_027",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "My neighbor Wang Haoran has brought beef to exchange for bread again.",
+    "trigger_concept": "Neighbor Wang Haoran",
+    "candidate_set": [
+      {
+        "concept": "Homemade Whole Wheat Bread",
+        "reason": "The user exchanges homemade whole wheat bread with the neighbor for ingredients."
+      },
+      {
+        "concept": "Imported Beef",
+        "reason": "The neighbor frequently uses imported beef as an item for exchange."
+      },
+      {
+        "concept": "High-Protein Low-Fat",
+        "reason": "As a fitness coach, the neighbor has specific dietary requirements for high-protein, low-fat ingredients."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associating interpersonal interaction with specific exchanged items and the other party's dietary preference background."
+  },
+  {
+    "id": "q_028",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Mom said on video call again that the dishes I cook are too fancy.",
+    "trigger_concept": "Mother Zhang Hui",
+    "candidate_set": [
+      {
+        "concept": "Authentic Twice-Cooked Pork",
+        "reason": "Mother often guides the user remotely on how to make this traditional Sichuan dish."
+      },
+      {
+        "concept": "Video Call",
+        "reason": "The mother and son conduct cooking guidance and communication via video calls."
+      },
+      {
+        "concept": "Not Appetizing Enough",
+        "reason": "The main reason Mother complains about the user's dishes is that they are 'too fancy and not appetizing enough'."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associating feedback from a person with specific guided dishes, communication methods, and points of conflict."
+  },
+  {
+    "id": "q_029",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "This week's fresh mushrooms have arrived; I need to process them quickly.",
+    "trigger_concept": "Fresh Mushrooms",
+    "candidate_set": [
+      {
+        "concept": "Father Lin Jianguo",
+        "reason": "These mushrooms are typically selected by the father at a suburban wholesale market and mailed over."
+      },
+      {
+        "concept": "Suburban Wholesale Market",
+        "reason": "The specific location where the father purchases the mushrooms."
+      },
+      {
+        "concept": "Hand-Picked",
+        "reason": "The father makes a special effort to personally select the freshest ingredients to mail to his daughter."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associating a specific ingredient with its supplier, purchasing location, and the underlying familial affection."
+  },
+  {
+    "id": "q_030",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Sisi is coming next week to be my bento buddy.",
+    "trigger_concept": "Best Friend Chen Sisi",
+    "candidate_set": [
+      {
+        "concept": "Top Taste-Tester",
+        "reason": "Sisi is the top taste-tester for the user's dishes."
+      },
+      {
+        "concept": "WeChat Moments Likes",
+        "reason": "Sisi is responsible for providing the first wave of likes and comments on the user's WeChat Moments posts."
+      },
+      {
+        "concept": "Restaurant Exploration",
+        "reason": "The two often explore restaurants together on weekends to find cooking inspiration."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associating a personal relationship with the person's multiple roles in the user's culinary life and shared activities."
+  },
+  {
+    "id": "q_031",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I want to try making a complex Western masterpiece to challenge myself.",
+    "trigger_concept": "Designing a challenge",
+    "candidate_set": [
+      {
+        "concept": "Beef Wellington",
+        "reason": "The user successfully challenged this complex dish in 2023."
+      },
+      {
+        "concept": "2023 Milestone",
+        "reason": "Making Beef Wellington marked the maturity of the user's integrated skills, representing a significant milestone."
+      },
+      {
+        "concept": "Failure and Success",
+        "reason": "The user experienced one failure while making this dish before finally achieving perfection."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the willingness to take on a challenge with specific historical cases, timelines, and process details."
+  },
+  {
+    "id": "q_032",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "The company annual meeting is approaching; I'm preparing some small gifts for my colleagues.",
+    "trigger_concept": "Souvenir gifts",
+    "candidate_set": [
+      {
+        "concept": "Sichuan-style Foie Gras",
+        "reason": "The user homemade this dish as a souvenir gift for the annual meeting in 2021."
+      },
+      {
+        "concept": "2021 Annual Meeting",
+        "reason": "This was the key event timeline where the user established their 'Designer Chef' persona."
+      },
+      {
+        "concept": "Universal Acclaim",
+        "reason": "The souvenir gifts from that year received high praise and universal acclaim from the entire company."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the gift-giving scenario with historical success stories, specific dishes, and the reception at the time."
+  },
+  {
+    "id": "q_033",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I don't want to hear any sounds tonight; I just want to cook in silence.",
+    "trigger_concept": "Focusing on the present",
+    "candidate_set": [
+      {
+        "concept": "Friday Night",
+        "reason": "The user habitually engages in this kind of uninterrupted cooking on Friday nights."
+      },
+      {
+        "concept": "Sounds of Food",
+        "reason": "At this moment, the user focuses solely on listening to the sounds of the food changing."
+      },
+      {
+        "concept": "Healing Moment",
+        "reason": "This silent cooking is part of what the user defines as a healing moment."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates sensory preferences with specific time periods, focal points, and emotional definitions."
+  },
+  {
+    "id": "q_034",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Work stress has been too high recently; I absolutely don't want to order takeout.",
+    "trigger_concept": "Rejecting takeout",
+    "candidate_set": [
+      {
+        "concept": "High Work Stress",
+        "reason": "This is the primary emotional trigger for the user rejecting takeout and choosing to cook personally."
+      },
+      {
+        "concept": "Soul-Stirring Pea and Minced Meat Noodles",
+        "reason": "This is the user's preferred stress-relief dish in this situation."
+      },
+      {
+        "concept": "Emotional Release",
+        "reason": "The user achieves emotional release by cooking and eating bold-flavored food."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the behavior of rejecting takeout with the underlying emotional drivers, specific alternatives, and psychological purposes."
+  },
+  {
+    "id": "q_035",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "The plating of this dish still needs some final adjustments to the details.",
+    "trigger_concept": "Tweezer adjustment",
+    "candidate_set": [
+      {
+        "concept": "Color Composition",
+        "reason": "As a designer, the user places extreme importance on the color composition of plating."
+      },
+      {
+        "concept": "Visual Communication Design",
+        "reason": "The user's professional background influences their view of cooking as edible product design."
+      },
+      {
+        "concept": "Vessel Pairing",
+        "reason": "The user also places great importance on pairing vessels when selecting plating styles."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates fine motor actions with underlying design philosophies, professional backgrounds, and related aesthetic elements."
+  },
+  {
+    "id": "q_036",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Planning to try that new hidden gem this weekend.",
+    "trigger_concept": "Restaurant exploration",
+    "candidate_set": [
+      {
+        "concept": "Hidden Bistro",
+        "reason": "The user's preferred restaurant type; not a trendy, queue-heavy spot."
+      },
+      {
+        "concept": "Writing detailed reviews",
+        "reason": "The user habitually writes comprehensive, long-form reviews on Dianping."
+      },
+      {
+        "concept": "Ingredient origin",
+        "reason": "When dining out, the user focuses heavily on ingredient origins and culinary creativity."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates dining-out behavior with preferred restaurant types, follow-up feedback habits, and key areas of focus."
+  },
+  {
+    "id": "q_037",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Looking at this pot, it really needs proper care.",
+    "trigger_concept": "Le Creuset cast iron pot",
+    "candidate_set": [
+      {
+        "concept": "Pot maintenance check",
+        "reason": "The user owns professional equipment and consciously maintains their cookware."
+      },
+      {
+        "concept": "Oil film condition",
+        "reason": "The key to maintaining a cast iron pot lies in preserving its oil film."
+      },
+      {
+        "concept": "Optimal heat conduction",
+        "reason": "The user invested in professional equipment to achieve optimal heat conduction and cooking results."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates a specific kitchen tool with maintenance behaviors, technical details, and the original intent behind the purchase."
+  },
+  {
+    "id": "q_038",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I want to make this Sichuan dish healthier, with less oil and salt.",
+    "trigger_concept": "Low-oil Sichuan cuisine",
+    "candidate_set": [
+      {
+        "concept": "New-style Sichuan cuisine",
+        "reason": "The user's specialty style: improved, low-oil versions of Sichuan dishes."
+      },
+      {
+        "concept": "Flavor profile reconstruction",
+        "reason": "While reducing oil and salt, the user reconstructs flavor profiles to maintain rich textures."
+      },
+      {
+        "concept": "Flavor compensation",
+        "reason": "A common technique in healthy adaptations, using alternative flavors to compensate for the lack of oil."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the need for healthy modifications with the user's specialized style, technical philosophy, and specific methods."
+  },
+  {
+    "id": "q_039",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Every time I finish cooking, I wipe the countertop until it's spotless.",
+    "trigger_concept": "Countertop tidiness",
+    "candidate_set": [
+      {
+        "concept": "Sense of order",
+        "reason": "As a designer, the user has a strong need for order in the kitchen environment."
+      },
+      {
+        "concept": "Clean-as-you-go",
+        "reason": "The user's efficient kitchen habit of maintaining cleanliness throughout the cooking process."
+      },
+      {
+        "concept": "Mise en place",
+        "reason": "Influenced by professional culinary theory, the user emphasizes having everything in its place and maintaining tidiness."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates cleaning behavior with psychological needs, operational habits, and background in professional terminology."
+  },
+  {
+    "id": "q_040",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "The texture layers of this dessert aren't rich enough yet.",
+    "trigger_concept": "French desserts",
+    "candidate_set": [
+      {
+        "concept": "Baking theory",
+        "reason": "The user has systematically studied baking theory and pursues texture scientifically."
+      },
+      {
+        "concept": "Precision digital scale",
+        "reason": "The user employs a digital scale with 0.1g precision to ensure recipe accuracy."
+      },
+      {
+        "concept": "Joy of experimentation",
+        "reason": "The user views cooking as product design and enjoys the fun of continuous experimentation and improvement."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates dissatisfaction with the final product with the underlying theoretical support, reliance on tools, and mindset characteristics."
+  },
+  {
+    "id": "q_041",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Whenever I explore new restaurants with my best friend Chen Sisi on weekends to find inspiration, I always recall our unspoken understanding regarding exquisite bento boxes.",
+    "trigger_concept": "Best Friend Chen Sisi",
+    "candidate_set": [
+      {
+        "concept": "Head Taste Tester",
+        "reason": "The user profile explicitly defines Chen Sisi as Xiaoya's 'Head Taste Tester,' which is the core role in their culinary interactions."
+      },
+      {
+        "concept": "Social Media Interaction",
+        "reason": "Chen Sisi is responsible for providing the first wave of likes and comments on Xiaoya's dishes in her Moments, serving as the first link in Xiaoya's social media feedback loop."
+      },
+      {
+        "concept": "Chief Tasting Officer",
+        "reason": "In Xiaoya's heart, Chen Sisi is not just a friend but also the 'Chief Tasting Officer' for new dishes, reflecting her authoritative status in Xiaoya's culinary creations."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_07",
+      "entity_07"
+    ],
+    "reasoning": "Based on direct association through the relationship (best friend), this examines the user's memory of Chen Sisi's multiple roles (taste tester, tasting officer, social feedback provider) in Xiaoya's culinary life."
+  },
+  {
+    "id": "q_042",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "When my neighbor Wang Haoran traded imported beef for my homemade whole wheat bread, this unique neighborhood rapport reminded me of his dedication to a high-protein diet.",
+    "trigger_concept": "Neighbor Wang Haoran",
+    "candidate_set": [
+      {
+        "concept": "Fitness Coach",
+        "reason": "Wang Haoran's profession is a fitness coach, which is the fundamental reason he requires a high-protein, low-fat diet and seeks Xiaoya's help."
+      },
+      {
+        "concept": "High-Protein Low-Fat",
+        "reason": "This is the core dietary requirement for Wang Haoran and the starting point for him consulting Xiaoya on how to make delicious and healthy meals."
+      },
+      {
+        "concept": "Ingredient Exchange",
+        "reason": "The foundation of their relationship is the physical exchange of 'imported beef' for 'whole wheat bread,' representing a non-monetary neighborhood trading model."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_08",
+      "entity_03"
+    ],
+    "reasoning": "Examines associative memory regarding neighbor Wang Haoran's professional background, dietary needs, and their interaction model (exchange)."
+  },
+  {
+    "id": "q_043",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "When I receive fresh free-range chicken and mushrooms sent by my father Lin Jianguo from the suburbs, I immediately think of my mother Zhang Hui providing remote guidance via video call.",
+    "trigger_concept": "Father Lin Jianguo",
+    "candidate_set": [
+      {
+        "concept": "Suburban Wholesale Market",
+        "reason": "Every week, Father specifically goes to the Baijia Wholesale Market in Shuangliu District or other suburban wholesale markets to select the freshest ingredients; this is the source of high-quality produce."
+      },
+      {
+        "concept": "Ingredient Procurement Consultant",
+        "reason": "In the family's culinary division of labor, Father plays the role of 'Senior Ingredient Procurement Consultant,' responsible for providing top-tier raw materials."
+      },
+      {
+        "concept": "Video Call",
+        "reason": "After receiving ingredients from Father, Xiaoya's habit is to video call Mother, forming a family collaboration scenario of 'Father supplies ingredients, Mother transmits techniques'."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_09",
+      "entity_02"
+    ],
+    "reasoning": "Requires associating Father's action location (wholesale market), role definition (procurement consultant), and the medium of interaction with Mother (video call) to construct a complete family collaboration chain."
+  },
+  {
+    "id": "q_044",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "My mother Zhang Hui always complains that my low-oil version of Twice-Cooked Pork isn't appetizing enough, reminding me of our eternal debate between taste memories and innovative improvements.",
+    "trigger_concept": "Mother Zhang Hui",
+    "candidate_set": [
+      {
+        "concept": "Traditional Sichuan Cuisine Mentor",
+        "reason": "Mother is the starting point of Xiaoya's culinary journey, representing the standard for authentic traditional Sichuan flavors."
+      },
+      {
+        "concept": "Video Debate",
+        "reason": "The flavor differences between mother and daughter regarding 'authenticity' versus 'healthy innovation' often evolve into friendly debate topics during video calls."
+      },
+      {
+        "concept": "Taste Memory",
+        "reason": "The dishes Mother cooks are the foundation of Xiaoya's taste memories and also the reference origin for all of Xiaoya's improvement attempts."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_01",
+      "time_09"
+    ],
+    "reasoning": "Examines a deep understanding of the emotional connection points (taste memory), conflict points (video debate), and Mother's role definition (mentor) within the parent-child relationship."
+  },
+  {
+    "id": "q_045",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "When using a Vitamix blender and a precision electronic scale to handle new-style Sichuan cuisine, I infuse design thinking into the reconstruction of traditional flavor profiles.",
+    "trigger_concept": "Vitamix Blender",
+    "candidate_set": [
+      {
+        "concept": "Precision Electronic Scale",
+        "reason": "Xiaoya places extreme importance on precision, often using an electronic scale with 0.1g accuracy alongside the blender, reflecting her concept of 'edible product design'."
+      },
+      {
+        "concept": "Design Thinking",
+        "reason": "Xiaoya applies UX design thinking to cooking, viewing tools as means to achieve 'flavor profile reconstruction' and precise control."
+      },
+      {
+        "concept": "Flavor Profile Reconstruction",
+        "reason": "The purpose of using professional tools is to reconstruct the rich flavor profiles of traditional Sichuan cuisine under the premise of low oil and low salt."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_04",
+      "time_10"
+    ],
+    "reasoning": "Requires abstracting the methodology behind the tools (design thinking) and the goal (flavor profile reconstruction), examining the understanding of the core persona of Xiaoya as a 'Designer Chef God'."
+  },
+  {
+    "id": "q_046",
+    "trigger_type": "Entity-related memory association",
+    "question": "As my number one taste tester, my best friend Chen Sisi's likes on WeChat Moments are a crucial source of confidence for me before I post on Xiaohongshu.",
+    "trigger_concept": "Number one taste tester",
+    "candidate_set": [
+      {
+        "concept": "Exquisite bento",
+        "reason": "Chen Sisi is the primary recipient of Xiaoya's exquisite bento boxes; the two are fixed 'bento partners'."
+      },
+      {
+        "concept": "Xiaohongshu posting",
+        "reason": "Chen Sisi's feedback serves as Xiaoya's final quality check and mental preparation step before officially publishing a dish on Xiaohongshu."
+      },
+      {
+        "concept": "Chief tasting officer",
+        "reason": "This concept complements 'number one taste tester,' emphasizing Chen Sisi's professional reviewer status within Xiaoya's creative loop."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_07",
+      "entity_07"
+    ],
+    "reasoning": "Tests the ability to associate the specific role of a 'taste tester' within Xiaoya's social sharing workflow (bento preparation -> tasting -> WeChat Moments feedback -> Xiaohongshu posting)."
+  },
+  {
+    "id": "q_047",
+    "trigger_type": "Entity-related memory association",
+    "question": "The fresh free-range chicken and wild mushrooms sent by my father, Lin Jianguo, can only reach their peak flavor when paired with my Le Creuset cast iron pot.",
+    "trigger_concept": "Fresh free-range chicken",
+    "candidate_set": [
+      {
+        "concept": "Le Creuset cast iron pot",
+        "reason": "Xiaoya believes that only top-tier ingredients provided by her father are worthy of her precious Le Creuset cookware, reflecting her cherishing of the equipment."
+      },
+      {
+        "concept": "Wild mushrooms",
+        "reason": "This is another core ingredient category that her father specially selects weekly from the wholesale market, often shipped together with the free-range chicken."
+      },
+      {
+        "concept": "Suburban wholesale market",
+        "reason": "The sole source of these extremely fresh ingredients, demonstrating her father's strict control over ingredient quality."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_02",
+      "time_09"
+    ],
+    "reasoning": "Associates based on the matching logic between ingredient sources (father/wholesale market) and cooking utensils (cast iron pot)."
+  },
+  {
+    "id": "q_048",
+    "trigger_type": "Entity-related memory association",
+    "question": "The imported beef provided by my neighbor Wang Haoran is of excellent quality; exchanging such high-protein ingredients has established a unique neighborhood rapport between us.",
+    "trigger_concept": "Imported beef",
+    "candidate_set": [
+      {
+        "concept": "Homemade whole wheat bread",
+        "reason": "This is the bargaining chip Xiaoya uses to exchange for the imported beef, reflecting the complementarity in both parties' dietary needs."
+      },
+      {
+        "concept": "Neighborhood exchange",
+        "reason": "Defines the essence of their relationship: a community interaction model based on physical barter rather than monetary transactions."
+      },
+      {
+        "concept": "Fitness coach",
+        "reason": "Wang Haoran's professional background explains why he needs imported beef and his focus on the high-protein characteristics of the ingredients."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_03",
+      "time_08"
+    ],
+    "reasoning": "Tests the ability to associate the entity 'imported beef' within the neighborhood network regarding its flow (from the neighbor), exchange item (bread), and underlying character motivation (fitness coach)."
+  },
+  {
+    "id": "q_049",
+    "trigger_type": "Entity-related memory association",
+    "question": "To infuse design thinking into traditional flavor profiles, I rely on a precision electronic scale and a Vitamix blender to achieve precise control for new-style Sichuan cuisine.",
+    "trigger_concept": "Design thinking",
+    "candidate_set": [
+      {
+        "concept": "New-style Sichuan cuisine",
+        "reason": "This is the specific application scenario for design thinking, involving the healthy and creative modification of traditional Sichuan dishes."
+      },
+      {
+        "concept": "Precision electronic scale",
+        "reason": "A key tool for realizing the 'precision' requirement in design thinking, used to control errors at the 0.1g level."
+      },
+      {
+        "concept": "Flavor profile reconstruction",
+        "reason": "The ultimate output goal of applying design thinking to cooking: reconstructing rich flavor layers while reducing oil and salt."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_04",
+      "time_10"
+    ],
+    "reasoning": "Starting from the abstract concept of 'design thinking,' this requires associating its application scenario (new-style Sichuan cuisine), tool support (electronic scale), and ultimate goal (flavor profile reconstruction), making it highly difficult."
+  },
+  {
+    "id": "q_050",
+    "trigger_type": "Entity-related memory association",
+    "question": "My mother Zhang Hui's criticism of my low-oil improved version of twice-cooked pork has instead deepened my reflection on the differences between taste memories and traditional flavors.",
+    "trigger_concept": "Low-oil improved version",
+    "candidate_set": [
+      {
+        "concept": "Authentic twice-cooked pork",
+        "reason": "This serves as the counterpart to the improved version, representing the traditional standards upheld by my mother and the root of Xiaoya's taste memories."
+      },
+      {
+        "concept": "Video argument",
+        "reason": "The conflict between the improved and traditional versions is primarily manifested through arguments during video calls, which is a distinctive feature of the mother-daughter interaction."
+      },
+      {
+        "concept": "Traditional Sichuan cuisine启蒙者",
+        "reason": "My mother's identity as the 'enlightener' of traditional Sichuan cuisine determines her reserved attitude toward 'improvements,' serving as the root cause of the conflict."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_01",
+      "time_09"
+    ],
+    "reasoning": "Requires understanding the conflict logic behind the 'improved version,' associating it with its opposite (authentic), its manifestation (argument), and the object of conflict (the mother as enlightener)."
+  },
+  {
+    "id": "q_051",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "While exploring new restaurants with my best friend Chen Sisi over the weekend to find inspiration, her role as the chief tasting officer makes me look forward to every exquisite bento box.",
+    "trigger_concept": "Exquisite Bento Box",
+    "candidate_set": [
+      {
+        "concept": "Best Friend Chen Sisi",
+        "reason": "As the primary recipient and provider of feedback for the bento boxes, she is one of Xiaoya's direct motivations for making them."
+      },
+      {
+        "concept": "Restaurant Exploration",
+        "reason": "A shared activity for both, serving as both a social outing and a source of inspiration for bento boxes and cooking."
+      },
+      {
+        "concept": "Social Media Interaction",
+        "reason": "After the bento boxes are made, Chen Sisi's interactions on social media are a crucial step for Xiaoya to gain a sense of satisfaction."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_07",
+      "entity_07"
+    ],
+    "reasoning": "Centering on the 'Exquisite Bento Box' as the core product, associate it with relevant people (best friend), source activities (restaurant exploration), and subsequent feedback (social media)."
+  },
+  {
+    "id": "q_052",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "The fresh ingredients personally selected by my father, Lin Jianguo, from the suburban wholesale market are the prerequisite for my cooking using the Le Creuset cast iron pot.",
+    "trigger_concept": "Suburban Wholesale Market",
+    "candidate_set": [
+      {
+        "concept": "Father Lin Jianguo",
+        "reason": "The subject executing the purchasing action, who travels specially to the market every week to select ingredients for his daughter."
+      },
+      {
+        "concept": "Fresh Native Chicken",
+        "reason": "One of the representative ingredients purchased from this market, embodying the standard of 'ultimate freshness'."
+      },
+      {
+        "concept": "Le Creuset Cast Iron Pot",
+        "reason": "Xiaoya believes that only top-tier ingredients sourced from this market are worthy of being cooked in this precious pot."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_02",
+      "time_09"
+    ],
+    "reasoning": "Using the location (wholesale market) as the trigger point, associate it with the person (father), the item (native chicken), and the subsequent utensil used (cast iron pot) to construct a supply chain narrative."
+  },
+  {
+    "id": "q_053",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "The act of my neighbor Wang Haoran exchanging imported beef for homemade whole wheat bread reflects the neighborhood rapport we share, based on our mutual need for high-protein, low-fat diets.",
+    "trigger_concept": "Neighborhood Rapport",
+    "candidate_set": [
+      {
+        "concept": "Neighbor Wang Haoran",
+        "reason": "The other participant in this rapport; his identity as a fitness trainer drives this exchange."
+      },
+      {
+        "concept": "Ingredient Exchange",
+        "reason": "The concrete manifestation of the rapport, satisfying both parties' needs through the swapping of physical goods."
+      },
+      {
+        "concept": "High-Protein Low-Fat",
+        "reason": "The shared values and dietary foundation that established the rapport, explaining the rationale behind the exchange."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_08",
+      "entity_03"
+    ],
+    "reasoning": "Starting from the abstract relationship (neighborhood rapport), associate it with specific people, behavioral patterns, and the underlying dietary philosophy."
+  },
+  {
+    "id": "q_054",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "While using a precision electronic scale to control errors within 0.1 grams, I am attempting to use design thinking to reconstruct the flavor profiles of New Sichuan Cuisine.",
+    "trigger_concept": "Precision Electronic Scale",
+    "candidate_set": [
+      {
+        "concept": "Design Thinking",
+        "reason": "The core methodology guiding the use of precision tools, treating cooking as a product design process."
+      },
+      {
+        "concept": "New Sichuan Cuisine",
+        "reason": "The specific cuisine served by the precise weighing, aiming to achieve a balance between health and deliciousness."
+      },
+      {
+        "concept": "Vitamix Blender",
+        "reason": "Another key tool alongside the electronic scale, jointly serving the technical goals of sauce smoothness and flavor compensation."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_04",
+      "time_10"
+    ],
+    "reasoning": "From a specific tool (electronic scale), associate it with the underlying philosophy (design thinking), the application object (New Sichuan Cuisine), and collaborative tools (blender), examining memory of technical details."
+  },
+  {
+    "id": "q_055",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "As my启蒙者 of traditional Sichuan cuisine, my mother Zhang Hui's guidance on Twice-Cooked Pork during our video calls forms the foundation of my taste memories.",
+    "trigger_concept": "Taste Memories",
+    "candidate_set": [
+      {
+        "concept": "Mother Zhang Hui",
+        "reason": "The creator and guardian of taste memories, representing the flavor of home."
+      },
+      {
+        "concept": "Authentic Twice-Cooked Pork",
+        "reason": "The specific dish carrying these taste memories, serving as a medium for the emotional connection between mother and daughter."
+      },
+      {
+        "concept": "Video Call",
+        "reason": "The primary communication method for awakening and inheriting taste memories, allowing for 'cloud guidance' even when separated by distance."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_01",
+      "time_09"
+    ],
+    "reasoning": "Centering on the emotional core (taste memories), associate it with the source person, the carrier dish, and the method of transmission."
+  },
+  {
+    "id": "q_056",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "The likes and comments from my best friend Chen Sisi on WeChat Moments are the source of confidence I rely on before photographing my meticulously crafted bento boxes and posting them on Xiaohongshu.",
+    "trigger_concept": "WeChat Moments Interaction",
+    "candidate_set": [
+      {
+        "concept": "Best Friend Chen Sisi",
+        "reason": "The primary participant in the interaction; her feedback is crucial to Xiaoya."
+      },
+      {
+        "concept": "Exquisite Bento Box",
+        "reason": "The main subject of the interaction; the creative result of Xiaoya's dedicated effort."
+      },
+      {
+        "concept": "Xiaohongshu Posting",
+        "reason": "The next step following the WeChat Moments interaction, completing the full social sharing loop."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_07",
+      "entity_07"
+    ],
+    "reasoning": "Tests memory of the contextual connections (people, content, subsequent actions) surrounding the 'WeChat Moments Interaction' phase in the social sharing process."
+  },
+  {
+    "id": "q_057",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "The wild mushrooms sent weekly by my father, Lin Jianguo, from the suburban wholesale market make me feel compelled to honor his gesture by cooking them in my Le Creuset cast iron pot.",
+    "trigger_concept": "Wild Mushrooms",
+    "candidate_set": [
+      {
+        "concept": "Father Lin Jianguo",
+        "reason": "The provider of the mushrooms, reflecting his concern for his daughter's dietary quality."
+      },
+      {
+        "concept": "Suburban Wholesale Market",
+        "reason": "The source of the mushrooms, representing a procurement standard of 'ultimate freshness'."
+      },
+      {
+        "concept": "Le Creuset Cast Iron Pot",
+        "reason": "The only cookware Xiaoya deems worthy of such premium ingredients, demonstrating respect for the food."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_02",
+      "time_09"
+    ],
+    "reasoning": "Uses a specific ingredient (mushrooms) as a trigger to associate its origin (father/market) and preparation method (cookware), forming a clear logical chain."
+  },
+  {
+    "id": "q_058",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "My neighbor Wang Haoran, a fitness coach, has a demand for a high-protein, low-fat diet, which led to our agreement to exchange imported beef for my homemade whole wheat bread.",
+    "trigger_concept": "High-Protein Low-Fat",
+    "candidate_set": [
+      {
+        "concept": "Neighbor Wang Haoran",
+        "reason": "The originator of this dietary requirement; his profession as a fitness coach dictates this need."
+      },
+      {
+        "concept": "Imported Beef",
+        "reason": "The ingredient that satisfies the high-protein requirement, serving as the input in the exchange relationship."
+      },
+      {
+        "concept": "Homemade Whole Wheat Bread",
+        "reason": "The healthy carbohydrate source provided by Xiaoya, serving as the output in the exchange relationship."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_08",
+      "entity_03"
+    ],
+    "reasoning": "Starting from a dietary philosophy (high-protein, low-fat), this tests the association with relevant people and specific exchanged items, examining understanding of the foundation of the neighborly relationship."
+  },
+  {
+    "id": "q_059",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "With the silky sauces produced by my Vitamix blender, I successfully applied design thinking to the flavor profile reconstruction of New-Style Sichuan Cuisine.",
+    "trigger_concept": "Flavor Profile Reconstruction",
+    "candidate_set": [
+      {
+        "concept": "Design Thinking",
+        "reason": "The theoretical framework guiding the flavor reconstruction, emphasizing logic, precision, and user experience (taste)."
+      },
+      {
+        "concept": "Vitamix Blender",
+        "reason": "The key technical tool enabling flavor reconstruction, used to solve flavor integration issues under low-oil conditions."
+      },
+      {
+        "concept": "New-Style Sichuan Cuisine",
+        "reason": "The specific practical domain for flavor reconstruction, aiming to create improved Sichuan dishes that are both healthy and delicious."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_04",
+      "time_10"
+    ],
+    "reasoning": "Reverse-engineers from the final goal (flavor profile reconstruction) to associate its theoretical basis, technical tools, and application scenarios, testing deep mastery of Xiaoya's culinary philosophy."
+  },
+  {
+    "id": "q_060",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "My mother Zhang Hui's criticism of my low-oil version of Twice-Cooked Pork during a video call made me cherish even more the taste memory rooted in authentic Twice-Cooked Pork.",
+    "trigger_concept": "Video Argument",
+    "candidate_set": [
+      {
+        "concept": "Mother Zhang Hui",
+        "reason": "The other party in the argument, representing a guardian of traditional flavors."
+      },
+      {
+        "concept": "Low-Oil Improved Version",
+        "reason": "The focal point of the argument, representing Xiaoya's attempt at healthy innovation."
+      },
+      {
+        "concept": "Authentic Twice-Cooked Pork",
+        "reason": "The reference standard for the argument, and also the indelible taste origin in Xiaoya's heart."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_01",
+      "time_09"
+    ],
+    "reasoning": "Starting from a conflict event (video argument), this associates the conflicting parties (mother), the object of conflict (improved version), and the cultural foundation behind the conflict (authentic Twice-Cooked Pork), presenting a higher level of difficulty."
+  },
+  {
+    "id": "q_061",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "When you're overwhelmed by endless revisions from a client, you skip takeout and immediately whip up a bowl of intensely flavorful, soul-soothing Wan Za Noodles, using the rhythm of chopping and the kick of spice to release stress.",
+    "trigger_concept": "High Work Pressure",
+    "candidate_set": [
+      {
+        "concept": "Plan Revisions",
+        "reason": "This is the specific work scenario triggering the emotion, directly causing feelings of agitation."
+      },
+      {
+        "concept": "Chopping Rhythm",
+        "reason": "This is the specific sensory behavior the user relies on for stress relief, calming the mind through repetitive motion."
+      },
+      {
+        "concept": "Skipping Takeout",
+        "reason": "This is a specific behavioral principle the user adheres to under pressure, believing takeout cannot replace the healing sensation of home cooking."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_04",
+      "emotion_01",
+      "entity_05"
+    ],
+    "reasoning": "Based on the explicit emotional mapping in the user profile, this directly links work pressure to specific stress-relief cooking behaviors; entity overlap is high and the logic is intuitive."
+  },
+  {
+    "id": "q_062",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "When feeling lonely or deeply homesick, you recreate your mother Zhang Hui's simplified version of Kai Shui Bai Cai (Poached Cabbage), finding an emotional connection with family in the tranquility of simmering broth over low heat.",
+    "trigger_concept": "Homesickness",
+    "candidate_set": [
+      {
+        "concept": "Mother Zhang Hui",
+        "reason": "Your mother is the source of this dish's flavor and the emotional bond; connection is established through her 'cloud guidance' via video."
+      },
+      {
+        "concept": "Simmering Broth Over Low Heat",
+        "reason": "This is the core technique for preparing the dish and also the specific time period when the user enjoys solitude and settles their emotions."
+      },
+      {
+        "concept": "Simplified Kai Shui Bai Cai",
+        "reason": "This is a specific adapted version of the traditional family recipe that the user modified to suit living alone."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_05",
+      "emotion_02"
+    ],
+    "reasoning": "Links a specific emotional state (homesickness) with a specific person (mother) and dish (Kai Shui Bai Cai), representing a core memory point for the user."
+  },
+  {
+    "id": "q_063",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Whenever you finish a dish with perfectly creative plating, your surge of accomplishment compels you to photograph it, edit the images, and post on Xiaohongshu, seeking community validation by replying to every comment.",
+    "trigger_concept": "Sense of Accomplishment",
+    "candidate_set": [
+      {
+        "concept": "Creative Plating",
+        "reason": "As a UX designer, the user places extreme importance on visual presentation; this is the prerequisite condition triggering the desire to share."
+      },
+      {
+        "concept": "Sharing on Xiaohongshu",
+        "reason": "This is the user's primary channel for obtaining external feedback and community validation, forming the core of their social habits."
+      },
+      {
+        "concept": "Community Validation",
+        "reason": "This is the core psychological satisfaction the user seeks after engaging in sharing behavior."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_06",
+      "emotion_03"
+    ],
+    "reasoning": "Describes the complete behavioral chain from finishing cooking to social sharing; entity relationships are tight and align with the user's persona as a 'heavy social media sharer'."
+  },
+  {
+    "id": "q_064",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "On Friday nights, after shedding the week's design burdens, you enter your 'Healing Moment,' spending two hours focused on slow-simmering a pot of soup or baking French pastries, listening only to the sounds of food transforming.",
+    "trigger_concept": "Healing Moment",
+    "candidate_set": [
+      {
+        "concept": "Friday Night",
+        "reason": "This is the user's fixed relaxation time pattern, marking the end of the work week and the beginning of personal time."
+      },
+      {
+        "concept": "French Pastries",
+        "reason": "This is one of the cooking categories the user often chooses during their 'Healing Moment,' reflecting their diverse skill set."
+      },
+      {
+        "concept": "Turning Off Music",
+        "reason": "At this moment, the user specifically chooses not to listen to podcasts or music, focusing solely on the sounds of food, which is a unique form of sensory immersion."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_04",
+      "entity_06"
+    ],
+    "reasoning": "Requires associating specific time habits with the counter-intuitive detail of 'turning off music,' testing understanding of the user's unique lifestyle habits."
+  },
+  {
+    "id": "q_065",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "When you receive fresh free-range chicken and mushrooms sent from the suburbs by your father Lin Jianguo, the warmth of being cared for drives you to video call your mother and cook authentic Twice-Cooked Pork under her 'cloud guidance'.",
+    "trigger_concept": "Feeling Cared For",
+    "candidate_set": [
+      {
+        "concept": "Father Lin Jianguo",
+        "reason": "Your father is the primary supplier of high-quality ingredients; his actions directly trigger the user's feeling of being cared for."
+      },
+      {
+        "concept": "Fresh Free-Range Chicken",
+        "reason": "This is a typical ingredient your father specially selects and sends weekly, representing a tangible vessel of paternal love."
+      },
+      {
+        "concept": "Authentic Twice-Cooked Pork",
+        "reason": "This dish connects both parents; made with ingredients provided by the father under the mother's guidance, it symbolizes family reunion."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_05",
+      "entity_10"
+    ],
+    "reasoning": "Involves multiple interpersonal relationships (father, mother) and specific ingredient flows, requiring an understanding of the different roles family members play in the user's cooking life."
+  },
+  {
+    "id": "q_066",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "Seeing the look of surprise on your best friend Chen Sisi's face when she tried your exquisite bento box made you feel that all the hard work of prep had transformed into the sweetness of friendship through the joy of sharing.",
+    "trigger_concept": "Joy of Sharing",
+    "candidate_set": [
+      {
+        "concept": "Best Friend Chen Sisi",
+        "reason": "As the user's 'number one taste tester' and bento partner, she is the core recipient of the sharing behavior."
+      },
+      {
+        "concept": "Exquisite Bento Box",
+        "reason": "This is the specific medium the user employs to maintain friendship and showcase culinary skills."
+      },
+      {
+        "concept": "Surprised Reaction",
+        "reason": "The friend's positive feedback is the key trigger for the user's emotional experience of 'joy of sharing'."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_06",
+      "time_06"
+    ],
+    "reasoning": "Connects specific people, objects, and emotional feedback within social interactions, reflecting the user's value of building interpersonal connections through food."
+  },
+  {
+    "id": "q_067",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "When you feel a strong curiosity about a new ingredient, you treat it like a design project, using a sous vide machine and a precision digital scale to experiment, enjoying the geeky thrill of exploring the unknown.",
+    "trigger_concept": "Curiosity",
+    "candidate_set": [
+      {
+        "concept": "Sous Vide Machine",
+        "reason": "This is the core equipment for the user's precise cooking experiments, reflecting their 'geek-like' culinary attitude."
+      },
+      {
+        "concept": "Precision Digital Scale",
+        "reason": "Used in conjunction with the sous vide machine to strictly control ingredient ratios, reflecting the user's mindset of treating cooking as 'product design'."
+      },
+      {
+        "concept": "Joy of Experimentation",
+        "reason": "This is the specific emotional experience the user has when facing new ingredients, distinct from routine cooking satisfaction."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_07",
+      "time_11"
+    ],
+    "reasoning": "Requires combining the user's professional background (design thinking) with high-end kitchen tools to understand their unique psychological motivation for scientizing cooking."
+  },
+  {
+    "id": "q_068",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "Recalling the journey of challenging Beef Wellington in 2023, from failure to success, the pride felt after overcoming difficulties inspires you to attempt even more complex fusion dishes.",
+    "trigger_concept": "Pride",
+    "candidate_set": [
+      {
+        "concept": "Beef Wellington",
+        "reason": "This is a landmark event in the user's culinary advancement, representing the fusion of baking and Western cooking techniques."
+      },
+      {
+        "concept": "Failure and Success",
+        "reason": "The procedural characteristic of the event; the experience of failing first and then succeeding enhanced the user's resilience and confidence."
+      },
+      {
+        "concept": "Fusion Dish Challenge",
+        "reason": "This is the subsequent behavioral drive generated by pride, prompting the user to continuously expand their culinary boundaries."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_11",
+      "emotion_08",
+      "entity_08"
+    ],
+    "reasoning": "Involves a specific milestone event and its profound impact on the user's psychology and subsequent behavior, requiring a synthesis of the timeline and skill development path."
+  },
+  {
+    "id": "q_069",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "When feeling irritated in a crowded, trendy restaurant, you choose to retreat to a hidden bistro, calming your mood by savoring the authentic flavors of the ingredients' origins, while drafting a detailed review for Dianping.",
+    "trigger_concept": "Irritation",
+    "candidate_set": [
+      {
+        "concept": "Contrast with Trendy Restaurants",
+        "reason": "The user's aversion to following the crowd and queuing at trendy spots serves as the contrasting background for their irritation."
+      },
+      {
+        "concept": "Hidden Bistro",
+        "reason": "This is the user's preferred secluded dining venue, aligning with their personality traits of pursuing quality and tranquility."
+      },
+      {
+        "concept": "Writing a Detailed Review",
+        "reason": "This is the output behavior after the user calms down, regaining a sense of control and fulfilling their desire for expression through professional critique."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_09"
+    ],
+    "reasoning": "Examines the user's preference differences between dining venues (trendy restaurants vs. bistros) and their unique method of emotional regulation (writing long reviews), involving a long logical chain."
+  },
+  {
+    "id": "q_070",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "When your neighbor Wang Haoran exchanges imported beef for your whole wheat bread, this neighborhood interaction based on health concepts makes you feel a rare warmth and tacit understanding in city life.",
+    "trigger_concept": "Warm Interaction",
+    "candidate_set": [
+      {
+        "concept": "Neighbor Wang Haoran",
+        "reason": "The other party in the interaction; his identity as a fitness coach explains his demand for a high-protein, low-fat diet."
+      },
+      {
+        "concept": "Imported Beef",
+        "reason": "One of the exchanged items, reflecting the neighbor's professional resources and his recognition of the user's culinary skills."
+      },
+      {
+        "concept": "Homemade Whole Wheat Bread",
+        "reason": "The item provided by the user for exchange, showcasing their healthy baking abilities and willingness to share."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_10",
+      "entity_03"
+    ],
+    "reasoning": "Involves relatively peripheral social relationships (neighbors) and specific details of barter exchange, requiring an understanding of the diversity of the user's social circles and interaction logic."
+  },
+  {
+    "id": "q_071",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "On Wednesday nights, facing the leftover ingredients in the fridge, that creative impulse to 'turn waste into treasure' excites you, prompting you to immediately improvise a Fusion dish and take notes.",
+    "trigger_concept": "Creative Impulse",
+    "candidate_set": [
+      {
+        "concept": "Wednesday Night",
+        "reason": "The user's fixed time for the 'Clear the Fridge' challenge, serving as the temporal anchor for triggering improvisation."
+      },
+      {
+        "concept": "Leftover Ingredients",
+        "reason": "The source of raw materials for creation; these constraints actually spark the user's design thinking."
+      },
+      {
+        "concept": "Recipe Notes",
+        "reason": "The method of consolidating the creative process, reflecting the user's habit of systematic learning and recording."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_11"
+    ],
+    "reasoning": "Connects specific time habits, constraints (leftover ingredients), and the user's professional mindset (creation/recording) to reflect their life rhythm."
+  },
+  {
+    "id": "q_072",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Recalling the standing ovation received for the 50 portions of Sichuan-style Foie Gras Pâté at the 2021 annual meeting, that professional confidence empowers you to approach new design challenges with the same creativity and assurance as you do with gourmet cooking.",
+    "trigger_concept": "Professional Confidence",
+    "candidate_set": [
+      {
+        "concept": "2021 Annual Meeting",
+        "reason": "A key event node that established the user's persona as the 'God of Cooking among Designers'."
+      },
+      {
+        "concept": "Sichuan-style Foie Gras Pâté",
+        "reason": "The core masterpiece of that event, representing the highlight moment of the user's fusion cuisine skills."
+      },
+      {
+        "concept": "Design Challenges",
+        "reason": "Culinary success is transformed into a psychological resource for the workplace, helping the user cope with professional pressure."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_12",
+      "entity_09"
+    ],
+    "reasoning": "Requires cross-domain association (culinary achievement -> workplace mindset) to understand the deep psychological mechanism by which the user transforms a hobby into professional empowerment."
+  },
+  {
+    "id": "q_073",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Whenever you finish a dish with perfect creative plating, you immediately photograph it, edit the images, and post on Xiaohongshu; meanwhile, your best friend Chen Sisi's surprised reaction is often your most important source of confidence before publishing.",
+    "trigger_concept": "Source of Confidence",
+    "candidate_set": [
+      {
+        "concept": "Best Friend Chen Sisi",
+        "reason": "As the 'Number One Taster', her feedback is a critical link in building the user's confidence to share."
+      },
+      {
+        "concept": "Exquisite Bento",
+        "reason": "The form of work the best friend frequently tastes, serving as the primary vehicle for their interaction and feedback."
+      },
+      {
+        "concept": "Xiaohongshu Posting",
+        "reason": "The final behavioral outlet; the confidence accumulated beforehand is geared toward this step of public sharing."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_06",
+      "emotion_06",
+      "multihop_07"
+    ],
+    "reasoning": "This is a multi-hop inference that links 'plating achievement', 'best friend feedback', and 'social media posting', revealing the complete psychological loop behind the user's behavior."
+  },
+  {
+    "id": "q_074",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "The challenge of making Beef Wellington in 2023, from failure to a perfect final product, marks the moment you formally integrated baking theory with Western culinary techniques, becoming a turning point in your culinary advancement.",
+    "trigger_concept": "Skill Integration",
+    "candidate_set": [
+      {
+        "concept": "2023 Milestone",
+        "reason": "Positions this event on the user's personal growth timeline, marking the arrival of a mature phase."
+      },
+      {
+        "concept": "Baking Theory",
+        "reason": "The knowledge system the user systematically studied, which was validated through Western culinary practice in this event."
+      },
+      {
+        "concept": "Western Cuisine Fusion",
+        "reason": "The outcome of the event, proving the user's ability to integrate across different culinary styles."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_11",
+      "entity_08",
+      "multihop_05"
+    ],
+    "reasoning": "Deeply examines the user's cognition of their own skill development path, requiring an understanding of the intersection point between 'theory' and 'practice' within a specific event."
+  },
+  {
+    "id": "q_075",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "On Friday nights, after shedding the week's design burdens, you enter a 'healing moment'; at this time, the aroma of French desserts drifting from your Siemens steam oven becomes the quietest companion in your life living alone.",
+    "trigger_concept": "Healing in Solitude",
+    "candidate_set": [
+      {
+        "concept": "Siemens Steam Oven",
+        "reason": "The core equipment in the user's kitchen; it is the tool for making French desserts and the physical center of the 'healing moment'."
+      },
+      {
+        "concept": "French Desserts",
+        "reason": "The tangible output of the healing moment; their aroma and the preparation process constitute the therapeutic experience."
+      },
+      {
+        "concept": "Shedding Burdens",
+        "reason": "The prerequisite psychological condition for entering this emotional state, representing the switch from work mode to life mode."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_06",
+      "emotion_04"
+    ],
+    "reasoning": "Concretizes abstract emotions (healing in solitude) into specific equipment, food, and states, testing the ability to capture details of life scenarios."
+  },
+  {
+    "id": "q_076",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "When you're overwhelmed by endless revisions from a client, you'll reject takeout because no delivery version of Wan Za Noodles can replace your homemade one. Only that intense hit of heavy oil and spice, combined with the rhythmic sound of chopping vegetables, can instantly soothe the chaos in your mind caused by those revisions.",
+    "trigger_concept": "Spicy Stress Relief",
+    "candidate_set": [
+      {
+        "concept": "Rejecting Takeout",
+        "reason": "A firm choice made under pressure, reflecting the belief that industrialized food cannot provide emotional comfort."
+      },
+      {
+        "concept": "Chopping Rhythm",
+        "reason": "Using the repetition and rhythm of physical movement to shift focus; a key component of the stress-relief mechanism."
+      },
+      {
+        "concept": "Plan Revisions",
+        "reason": "The specific source of stress that directly triggers the need for 'soul-soothing Wan Za Noodles' as an emotional outlet."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_05",
+      "emotion_01"
+    ],
+    "reasoning": "Reinforces the link between work pressure and specific stress-relief methods, but focuses more on explaining 'why' takeout is rejected, adding a deeper layer of logic."
+  },
+  {
+    "id": "q_077",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "When you receive fresh free-range chicken and wild mushrooms sent from the suburbs by your father, Lin Jianguo, you'll video call your mother, Zhang Hui. Under her 'cloud guidance,' you'll cook authentic Twice-Cooked Pork, responding to that warmth of being cared for.",
+    "trigger_concept": "Emotional Connection",
+    "candidate_set": [
+      {
+        "concept": "Free-Range Chicken from Father",
+        "reason": "The physical embodiment of paternal love, serving as the starting point that triggers the entire family interaction process."
+      },
+      {
+        "concept": "Video Call",
+        "reason": "The technological means to connect with mother, enabling 'cloud guidance' and creating a sense of family reunion across distances."
+      },
+      {
+        "concept": "Authentic Twice-Cooked Pork",
+        "reason": "The foundation of mother's taste memories; a flavor symbol connecting the emotions of two generations."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_05",
+      "multihop_01"
+    ],
+    "reasoning": "Focuses on the flow of emotion within the family, requiring an understanding of how ingredients, communication tools, and traditional dishes work together to maintain familial bonds."
+  },
+  {
+    "id": "q_078",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "When feeling irritated in a crowded, trendy restaurant, you'll choose to slip into a hidden Bistro, focusing on ingredient origins and culinary creativity, and write a detailed Dianping review to calm your mood.",
+    "trigger_concept": "Savoring Gourmet Food",
+    "candidate_set": [
+      {
+        "concept": "Hidden Bistro",
+        "reason": "The user's preferred dining environment, offering a quiet space that contrasts sharply with noisy trendy spots."
+      },
+      {
+        "concept": "Ingredient Origins",
+        "reason": "The user's focal point while dining at a Bistro, reflecting their pursuit of the essence of food."
+      },
+      {
+        "concept": "Detailed Dianping Review",
+        "reason": "A way for the user to express professional insights and reconstruct a sense of order; a rational output after emotions have settled."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_09"
+    ],
+    "reasoning": "Examines the user's complex psychological activities and behavioral patterns when dining out, involving environmental preferences, focus areas, and subsequent actions."
+  },
+  {
+    "id": "q_079",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "On Wednesday nights, facing leftover ingredients in the fridge, the creative impulse to 'turn waste into treasure' excites you. You'll apply design thinking to reconstruct flavor profiles, improvising a Fusion dish and recording notes.",
+    "trigger_concept": "Fusion Cuisine",
+    "candidate_set": [
+      {
+        "concept": "Clear the Fridge Challenge",
+        "reason": "The name of the user's fixed Wednesday night activity, defining the creative scenario and constraints."
+      },
+      {
+        "concept": "Design Thinking",
+        "reason": "The core concept where the user views cooking as 'edible product design,' guiding their reconstruction of flavor profiles."
+      },
+      {
+        "concept": "Recipe Notes",
+        "reason": "The step of transforming improvised creations into systematic knowledge, reflecting the user's rigorous learning attitude."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_11"
+    ],
+    "reasoning": "Elevates specific cooking behaviors (Fusion cuisine) to the level of methodology (design thinking) and habit (note-taking), testing the understanding of the user's core traits."
+  },
+  {
+    "id": "q_080",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "Recalling the rave reception of the 50 portions of Sichuan-style Foie Gras Pâté at the 2021 annual meeting, that professional confidence will lead you to face new design challenges just as you would gourmet food: applying the sense of order from 'Mise en place' to handle them with ease.",
+    "trigger_concept": "Sense of Order",
+    "candidate_set": [
+      {
+        "concept": "2021 Annual Meeting",
+        "reason": "The source event of confidence, proving the user can produce high-quality work even under high pressure."
+      },
+      {
+        "concept": "Mise en place",
+        "reason": "The order of prep work in cooking, which the user transfers to design work as a methodology for tackling challenges."
+      },
+      {
+        "concept": "Design Challenges",
+        "reason": "The actual application scenario in the workplace where the user applies the sense of order gained from cooking."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_12",
+      "behavior_01"
+    ],
+    "reasoning": "This is a high-level association that cross-applies a culinary term (Mise en place) to workplace mindset, reflecting the user's unique thinking style as a 'Food Product Manager'."
+  },
+  {
+    "id": "q_081",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The fresh free-range chickens sent weekly from the suburbs by her father, Lin Jianguo, were ultimately transformed on Friday nights into a simplified version of Kai Shui Bai Cai, soothing her homesickness during her healing moment.",
+    "trigger_concept": "Father Lin Jianguo",
+    "candidate_set": [
+      {
+        "concept": "Fresh free-range chicken",
+        "reason": "This is the core ingredient carefully selected and sent to Xiaoya by her father, Lin Jianguo, serving as the tangible vessel connecting their father-daughter bond."
+      },
+      {
+        "concept": "Friday night",
+        "reason": "This is Xiaoya's fixed 'healing moment,' a time dedicated to slow-simmering soups to cope with loneliness or homesickness."
+      },
+      {
+        "concept": "Simplified Kai Shui Bai Cai",
+        "reason": "This is a specific dish prepared on Friday nights by slow-simmering broth using the free-range chicken sent by her father, intended for emotional comfort."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "multihop_01"
+    ],
+    "reasoning": "The user mentions the father sending chickens; this requires associating the specific reception time (Friday), the processing method (slow simmering), and the final dish (Kai Shui Bai Cai). The path is short and the entities are clear."
+  },
+  {
+    "id": "q_082",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "When frustrated by client revisions, she rejects takeout and makes soul-stirring Wan Za Mian; only after releasing stress through the rhythm of chopping vegetables can she regain her composure to record Wednesday's recipe notes.",
+    "trigger_concept": "Plan revision",
+    "candidate_set": [
+      {
+        "concept": "Soul-stirring Wan Za Mian",
+        "reason": "This is a heavy-flavored dish Xiaoya specifically prepares when under high work pressure and feeling irritable, used for emotional catharsis."
+      },
+      {
+        "concept": "Chopping rhythm",
+        "reason": "During the preparation of Wan Za Mian, the rhythmic action of chopping vegetables is the key sensory experience for Xiaoya to release stress and calm her mind."
+      },
+      {
+        "concept": "Wednesday night",
+        "reason": "The calm state achieved after releasing stress enables her to continue with her fixed weekly 'Clear the Fridge' challenge and record recipe notes on Wednesdays."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_02",
+      "multihop_12"
+    ],
+    "reasoning": "This requires jumping from the stressor 'plan revision' to specific stress-relief behaviors (making noodles, chopping vegetables), and then linking to the subsequent routine workflow (recording notes on Wednesday), involving a chain of emotional transformation."
+  },
+  {
+    "id": "q_083",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The imported beef provided by neighbor Wang Haoran, combined with the sous-vide technique mastered under the influence of design thinking, ultimately evolved into a tacit agreement among neighbors to exchange high-protein food for low-GI options.",
+    "trigger_concept": "Neighbor Wang Haoran",
+    "candidate_set": [
+      {
+        "concept": "Imported beef",
+        "reason": "This is a specific ingredient provided to Xiaoya by Wang Haoran, a fitness coach; it meets her high-protein dietary needs and serves as the starting point for the exchange."
+      },
+      {
+        "concept": "Sous-vide machine",
+        "reason": "Xiaoya uses this equipment to process the imported beef, demonstrating her professional ability to integrate design thinking with culinary skills."
+      },
+      {
+        "concept": "Homemade whole wheat bread",
+        "reason": "This is the product Xiaoya uses to exchange for Wang Haoran's imported beef, representing a low-GI diet and completing the value exchange between neighbors."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_03"
+    ],
+    "reasoning": "This requires connecting the person (neighbor), specific ingredient (beef), technical method (sous-vide), and the exchanged item (whole wheat bread), involving an intersection of social relationships and technical application."
+  },
+  {
+    "id": "q_084",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Her mother Zhang Hui's complaint that traditional Twice-Cooked Pork wasn't appetizing enough sparked an experiment in low-oil improvement using a Vitamix blender and a precision electronic scale, attempting to find a balance between health and taste memories.",
+    "trigger_concept": "Mother Zhang Hui",
+    "candidate_set": [
+      {
+        "concept": "Authentic Twice-Cooked Pork",
+        "reason": "This is a traditional Sichuan dish that Mother Zhang Hui excels at, and it is the focal point of the debate between mother and daughter regarding whether it is 'appetizing enough'."
+      },
+      {
+        "concept": "Vitamix blender",
+        "reason": "Xiaoya uses this professional equipment for ingredient processing; it is one of the key tools for her 'low-oil improvement' experiment."
+      },
+      {
+        "concept": "Low-oil improved version",
+        "reason": "This is the outcome of a new-style Sichuan dish derived through precise calculation and experimentation by Xiaoya, created in response to her mother's complaints and combined with her own health philosophy."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_04"
+    ],
+    "reasoning": "This requires jumping from the interpersonal relationship (mother-daughter debate) to specific technical tools (blender, electronic scale), and then deducing the specific innovative outcome (low-oil version), involving the logic of intergenerational conceptual conflict and technical resolution."
+  },
+  {
+    "id": "q_085",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The professional confidence gained from making Sichuan-style Foie Gras at the 2021 annual meeting empowered her to face the challenge of Beef Wellington in 2023, daring to integrate baking theory with Western culinary techniques, achieving a leap from designer to culinary god.",
+    "trigger_concept": "2021 Annual Meeting",
+    "candidate_set": [
+      {
+        "concept": "Sichuan-style Foie Gras",
+        "reason": "This is the souvenir Xiaoya prepared for the 2021 annual meeting; its success received company-wide acclaim and marked the starting point of her professional confidence."
+      },
+      {
+        "concept": "Beef Wellington",
+        "reason": "This is a high-difficulty dish Xiaoya challenged herself with in 2023, marking the maturity of her skills and representing an advancement built upon her previous confidence."
+      },
+      {
+        "concept": "Integration of techniques",
+        "reason": "This refers to Xiaoya's ability to combine baking theory (dessert experience) with Western culinary techniques (steak processing), which was key to completing the Beef Wellington."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_05"
+    ],
+    "reasoning": "This requires spanning a two-year timeline, connecting two landmark events (Foie Gras, Wellington), and abstracting the internal psychological changes (confidence) and capability growth (integration of techniques), representing the longest logical chain."
+  },
+  {
+    "id": "q_086",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The ultra-fresh ingredients hand-picked on Sunday morning at the Shuangliu Baijia Wholesale Market, after being slow-simmered with focus during Friday night's healing moment, ultimately became high-quality content shared on Xiaohongshu that gained community recognition.",
+    "trigger_concept": "Shuangliu Baijia Wholesale Market",
+    "candidate_set": [
+      {
+        "concept": "Sunday morning",
+        "reason": "This is Xiaoya's fixed shopping time, when she goes to the wholesale market to strictly screen for core ingredients."
+      },
+      {
+        "concept": "Friday night",
+        "reason": "The purchased ingredients are used for slow-simmering during this time slot as part of the 'healing moment,' representing the key processing period where ingredients transform into the final dish."
+      },
+      {
+        "concept": "Xiaohongshu sharing",
+        "reason": "The final product, resulting from meticulous shopping and cooking, is published on this platform, completing the value loop from raw ingredients to community recognition."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_06"
+    ],
+    "reasoning": "Connects the shopping location, shopping time, cooking time, and final social sharing behavior, covering the entire process from 'farm to social media'."
+  },
+  {
+    "id": "q_087",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Chen Sisi, my best friend and head taste-tester, gave a surprised reaction to the exquisite bento; this not only validated the product iteration strategy but also became a crucial step in gaining confidence before posting on Xiaohongshu.",
+    "trigger_concept": "Best friend Chen Sisi",
+    "candidate_set": [
+      {
+        "concept": "Exquisite bento",
+        "reason": "This is the lunch Xiaoya specifically made for Sisi, serving as the core medium for their interaction and 'product testing'."
+      },
+      {
+        "concept": "Surprised reaction",
+        "reason": "Sisi's positive feedback on the bento serves as direct evidence for Xiaoya to verify whether her 'product iteration' strategy was successful."
+      },
+      {
+        "concept": "Source of confidence",
+        "reason": "Positive feedback from Sisi constitutes the psychological support and confidence foundation for Xiaoya before publishing her work on a public platform like Xiaohongshu."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "multihop_07"
+    ],
+    "reasoning": "Centers on the key figure of the 'best friend,' linking her participation in the activity (eating the bento), her reaction (surprise), and her psychological impact on the protagonist (confidence), forming a direct and tight relationship."
+  },
+  {
+    "id": "q_088",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Frustration with crowded influencer hotspots drove a shift toward hidden bistros for inspiration; this habit of deeply analyzing ingredient origins, in turn, influenced the strict standards for vegetable and fruit freshness applied during Sunday shopping.",
+    "trigger_concept": "Frustration",
+    "candidate_set": [
+      {
+        "concept": "Hidden bistro",
+        "reason": "This is the type of dining venue Xiaoya prefers to avoid the noise of influencer spots and seek culinary inspiration."
+      },
+      {
+        "concept": "Ingredient origin",
+        "reason": "The habit of paying attention to ingredient sources, developed while dining at bistros, is a core analytical dimension for her as a food critic."
+      },
+      {
+        "concept": "Shopping standards",
+        "reason": "Influenced by the analytical habits formed while dining out, she maintains extremely high acceptance standards for ingredient freshness when shopping at the wholesale market on Sundays."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_08"
+    ],
+    "reasoning": "Requires deducing a behavioral change (going to a bistro) from a negative emotion (frustration), abstracting a thinking habit (focusing on origins), and finally mapping it to another scenario (shopping standards), involving a large logical leap."
+  },
+  {
+    "id": "q_089",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Influenced by a background in visual communication, color composition theory was applied to creative plating; paired with French desserts baked in a Siemens steam oven, the final presentation under natural light resulted in a stunning photo that sparked the first wave of likes on WeChat Moments.",
+    "trigger_concept": "Visual Communication Design",
+    "candidate_set": [
+      {
+        "concept": "Color composition",
+        "reason": "This is the core theory of Xiaoya's university major, which she directly transferred and applied to the plating stage of cooking."
+      },
+      {
+        "concept": "Siemens steam oven",
+        "reason": "This is the key equipment used to make the French desserts, ensuring the texture of the final product and serving as the material basis for the visual presentation."
+      },
+      {
+        "concept": "WeChat Moments likes",
+        "reason": "The first wave of positive feedback received on social circles for works combining professional plating and high-quality equipment validates the effectiveness of design thinking."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_09"
+    ],
+    "reasoning": "Connects professional background, theoretical application, specific equipment, and social outcomes, demonstrating how 'design thinking' is concretely implemented in cooking and sharing."
+  },
+  {
+    "id": "q_090",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The 'Clear the Fridge' challenge on Wednesday night involved fusion cuisine experiments using leftover ingredients; the resulting recipe notes not only documented the process of turning waste into treasure but also became a core asset for her role as a food product manager.",
+    "trigger_concept": "Wednesday night",
+    "candidate_set": [
+      {
+        "concept": "Clear the Fridge challenge",
+        "reason": "This is a fixed activity for Xiaoya on Wednesday nights, aimed at creatively solving the problem of leftover ingredients."
+      },
+      {
+        "concept": "Fusion cuisine",
+        "reason": "During the 'Clear the Fridge' process, the creation of fusion dishes using leftover ingredients reflects her improvisational innovation capabilities."
+      },
+      {
+        "concept": "Recipe notes",
+        "reason": "The documents recording the experimental process are regarded by Xiaoya as a core asset for her role as a 'food product manager,' going beyond simple recipe records."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "multihop_10"
+    ],
+    "reasoning": "Centers on the time point 'Wednesday night,' linking the activity name, cuisine type, and output, with a clear and linear logic."
+  },
+  {
+    "id": "q_091",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Mushrooms sent by her father with incomplete caps are rejected at the door; only ingredients meeting the standard make it into the Le Creuset cast iron pot. This acceptance criteria ensures the bento box served to Sisi ultimately brings a look of surprise to her face.",
+    "trigger_concept": "Father Lin Jianguo",
+    "candidate_set": [
+      {
+        "concept": "Ingredient Acceptance",
+        "reason": "Xiaoya maintains strict screening standards for mushrooms sent by her father (such as cap integrity), reflecting her relentless pursuit of quality."
+      },
+      {
+        "concept": "Le Creuset Cast Iron Pot",
+        "reason": "Only high-quality ingredients that pass inspection are worthy of being cooked in this expensive pot, serving as the final link in quality assurance."
+      },
+      {
+        "concept": "Best Friend Chen Sisi",
+        "reason": "The ultimate beneficiary of the rigorous screening and cooking process; her 'surprised expression' is the endpoint that validates the value of this entire strict workflow."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_11"
+    ],
+    "reasoning": "Requires connecting family bonds (father), quality control (acceptance), hardware equipment (cast iron pot), and social feedback (friend's expression), constructing a complete quality loop from source to terminal."
+  },
+  {
+    "id": "q_092",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The soul-stirring Wan Za Noodles made during periods of high work stress allow one to calm down and review the day's design work after releasing emotions through spicy flavors; this taste-based stress relief method has become a fixed routine for handling client revision requests.",
+    "trigger_concept": "High Work Stress",
+    "candidate_set": [
+      {
+        "concept": "Spicy Flavor",
+        "reason": "The intense taste stimulation experienced while making and eating Wan Za Noodles serves as the key medium for Xiaoya to release negative emotions and regulate her psychological state."
+      },
+      {
+        "concept": "Design Review",
+        "reason": "The calm state achieved after emotional release enables Xiaoya to rationally look back on and reflect upon the day's design work and issues regarding plan revisions."
+      },
+      {
+        "concept": "Plan Revisions",
+        "reason": "This is the specific source triggering work stress and the ultimate problem that the entire 'taste-based stress relief - review' process aims to resolve."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_12"
+    ],
+    "reasoning": "Starting from the stressor, passing through physiological/psychological regulation mechanisms (spicy flavor), and reaching a cognitive outcome (design review), this forms a complete stress management loop."
+  },
+  {
+    "id": "q_093",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "During university, missing the taste of home prompted self-study; after starting work, influenced by design thinking, she began viewing cooking as edible product design, systematically studying baking theory and the fundamentals of molecular gastronomy.",
+    "trigger_concept": "Sichuan Fine Arts Institute",
+    "candidate_set": [
+      {
+        "concept": "Edible Product Design",
+        "reason": "A unique concept formed by Xiaoya transferring visual communication and design thinking to the culinary field, representing the core of her cooking philosophy."
+      },
+      {
+        "concept": "Baking Theory",
+        "reason": "Influenced by systematic design thinking, she does not cook merely by feel but has systematically studied scientific theoretical foundations, including baking."
+      },
+      {
+        "concept": "Fundamentals of Molecular Gastronomy",
+        "reason": "Also part of her systematic studies, this reflects her pursuit of scientific rigor and innovation in cooking, transcending the scope of traditional home cooking."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "basic_info",
+      "cooking_background"
+    ],
+    "reasoning": "Requires jumping from educational background (Art Academy) to core concepts (product design), then associating with specific learning fields (baking, molecular gastronomy), demonstrating how professional background deeply reshapes a hobby."
+  },
+  {
+    "id": "q_094",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "In the first year of living alone, unable to adapt to the high oil and salt content of takeout, she decided to renovate her rental kitchen, spending 20,000 yuan on professional equipment to officially embark on the path of systematic self-taught cooking.",
+    "trigger_concept": "First Year of Living Alone",
+    "candidate_set": [
+      {
+        "concept": "High Oil and Salt",
+        "reason": "These are the characteristics of takeout food that Xiaoya could not adapt to, serving as the direct motivation for her determination to cook for herself and renovate her kitchen."
+      },
+      {
+        "concept": "20,000 Yuan",
+        "reason": "The specific amount invested in kitchen renovation and equipment procurement in pursuit of health and professionalism, demonstrating her resolve."
+      },
+      {
+        "concept": "Professional Equipment",
+        "reason": "Items purchased with the 20,000 yuan, including cast iron pots and steam ovens, constitute the material foundation for her transition from simply 'eating' to 'systematically self-teaching cooking'."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "life_milestones"
+    ],
+    "reasoning": "Centered on the time node of the 'first year of living alone,' this connects the cause (takeout issues), effect (kitchen renovation), investment (amount), and result (starting self-study), creating a complete narrative."
+  },
+  {
+    "id": "q_095",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "She homemade 50 portions of Sichuan-style foie gras pâté as party favors for the company annual meeting, receiving acclaim from the entire company; this established her persona as the 'God of Cooking among Designers' and boosted her professional confidence.",
+    "trigger_concept": "Company Annual Meeting",
+    "candidate_set": [
+      {
+        "concept": "50 Portions",
+        "reason": "The specific quantity of party favors Xiaoya produced, reflecting her capacity for large-scale output and the importance she placed on the event."
+      },
+      {
+        "concept": "Sichuan-style Foie Gras Pâté",
+        "reason": "The creative dish she launched at the annual meeting, blending Sichuan cuisine with French elements, which was the core product receiving acclaim."
+      },
+      {
+        "concept": "God of Cooking among Designers",
+        "reason": "The unique personal brand and persona label Xiaoya established in the minds of her colleagues due to the success of the annual meeting party favors."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "life_milestones"
+    ],
+    "reasoning": "Starting from the event (annual meeting), this associates with specific execution details (quantity, dish) and the resulting social evaluation (persona), ensuring smooth logic."
+  },
+  {
+    "id": "q_096",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Successfully challenged the complex preparation of Beef Wellington; despite one failed attempt, the final product was perfect, marking the mature fusion of her baking and Western culinary skills.",
+    "trigger_concept": "2023",
+    "candidate_set": [
+      {
+        "concept": "One Failed Attempt",
+        "reason": "An episode during the Beef Wellington preparation that highlights the challenge's difficulty and Xiaoya's attitude toward setbacks."
+      },
+      {
+        "concept": "Perfect Final Product",
+        "reason": "The ultimate outcome proving the stability of her skills and serving as a hallmark of the challenge's success."
+      },
+      {
+        "concept": "Fusion of Skills",
+        "reason": "Preparing Beef Wellington requires both baking (puff pastry) and Western culinary (steak) techniques; success signifies the mature integration of these two skill sets."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "life_milestones"
+    ],
+    "reasoning": "Centers on the milestone event of 2023, connecting the process's twists (failure), the result (perfection), and the deeper significance (fusion of skills)."
+  },
+  {
+    "id": "q_097",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Prefers chef's tables or hidden bistros, focuses on ingredient origins and culinary creativity, has little interest in trendy queues, and habitually writes detailed long-form reviews on Dianping.",
+    "trigger_concept": "Chef's Table",
+    "candidate_set": [
+      {
+        "concept": "Ingredient Origins",
+        "reason": "One of the core elements Xiaoya prioritizes when dining out, reflecting her pursuit of the essence of food."
+      },
+      {
+        "concept": "Trendy Queue Restaurants",
+        "reason": "The type of restaurant Xiaoya explicitly states she is not interested in, forming a sharp contrast with her preferences."
+      },
+      {
+        "concept": "Dianping Long Reviews",
+        "reason": "Based on deep analysis of ingredients and creativity, Xiaoya habitually writes detailed reviews after dining to share professional insights."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "preferences"
+    ],
+    "reasoning": "Starting from dining preferences (chef's table), this connects to focus areas (origins), excluded options (trendy spots), and subsequent behavior (writing long reviews), painting a complete portrait of a foodie."
+  },
+  {
+    "id": "q_098",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "A heavy social media sharer who enjoys bringing exquisite bento boxes to close colleagues but refuses to post photos in large public groups to avoid causing discomfort; she habitually edits and color-grades photos under natural light before posting.",
+    "trigger_concept": "Xiaohongshu",
+    "candidate_set": [
+      {
+        "concept": "Exquisite Bento",
+        "reason": "The form of food Xiaoya乐于 shares with specific individuals (close colleagues), reflecting the private and targeted nature of her sharing."
+      },
+      {
+        "concept": "Large Public Groups",
+        "reason": "The venue Xiaoya deliberately avoids for sharing, demonstrating her high emotional intelligence and unwillingness to show off in public settings in a way that might make others uncomfortable."
+      },
+      {
+        "concept": "Natural Light",
+        "reason": "Xiaoya's strict requirement for lighting when shooting and editing, ensuring that posted images have high-quality visual effects."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "preferences"
+    ],
+    "reasoning": "Centers on the act of 'sharing,' distinguishing between recipients (colleagues vs. large groups), content (bento), and pre-sharing preparation (natural light editing), showcasing a nuanced social strategy."
+  },
+  {
+    "id": "q_099",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Her mother often provides remote guidance via video call on making authentic Twice-Cooked Pork, which forms the foundation of her taste memories; however, her mother frequently complains that the dishes are too refined and not appetizing enough, sparking experiments in low-oil improvements.",
+    "trigger_concept": "Video Call",
+    "candidate_set": [
+      {
+        "concept": "Authentic Twice-Cooked Pork",
+        "reason": "The dish her mother focuses on guiding during video calls, representing traditional taste memories and family bonds."
+      },
+      {
+        "concept": "Too Refined",
+        "reason": "The main criticism her mother has regarding Xiaoya's cooking, reflecting the conceptual gap between traditional pragmatism and modern refinement."
+      },
+      {
+        "concept": "Low-Oil Improvement",
+        "reason": "The action Xiaoya takes in response to her mother's complaints and her own health needs, attempting to find a balance between traditional flavors and modern health consciousness."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "family_relationships",
+      "multihop_04"
+    ],
+    "reasoning": "Requires jumping from the communication method (video) to the specific dish (Twice-Cooked Pork), then extracting the point of conflict (too refined), and finally deducing the solution (improvement), involving multiple layers of emotion, concepts, and actions."
+  },
+  {
+    "id": "q_100",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Every Wednesday evening after work, she undertakes a 'Clear the Fridge' challenge, improvising a fusion dish using leftover ingredients and recording recipe notes, which she considers a core asset of her role as a Food Product Manager.",
+    "trigger_concept": "Wednesday Evening",
+    "candidate_set": [
+      {
+        "concept": "Leftover Ingredients",
+        "reason": "The target of the 'Clear the Fridge' challenge, testing Xiaoya's ability to innovate with limited resources."
+      },
+      {
+        "concept": "Fusion Cuisine",
+        "reason": "The cooking style Xiaoya adopts when handling leftovers, reflecting her unconstrained and flexible creative characteristics."
+      },
+      {
+        "concept": "Food Product Manager",
+        "reason": "Xiaoya's positioning of her own role; she views recording recipe notes as asset management, demonstrating how professional thinking permeates her personal hobbies."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "daily_habits",
+      "multihop_10"
+    ],
+    "reasoning": "Centers on the fixed habit of 'Wednesday evening,' connecting the object of operation (leftover ingredients), the output type (fusion cuisine), and the conceptual elevation (product manager perspective) with direct logic."
+  }
+]

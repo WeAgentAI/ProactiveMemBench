@@ -1,0 +1,224 @@
+{
+  "sessions": [
+    {
+      "session_id": 1,
+      "timestamp_range": "2024-03-05 ~ 2024-03-12",
+      "assigned_pairs": [
+        "time_01",
+        "behavior_12",
+        "multihop_01"
+      ],
+      "session_theme": "Automated Feeding and Hidden Health Risks",
+      "conversation_seed": "Lin Xiao checks the automatic feeder, recalls Mochi's history of intestinal obstruction, and verifies the safety of Orijen cat food."
+    },
+    {
+      "session_id": 2,
+      "timestamp_range": "2024-03-15 ~ 2024-03-22",
+      "assigned_pairs": [
+        "time_02",
+        "behavior_07",
+        "multihop_06"
+      ],
+      "session_theme": "Toy Rotation and Deep Cleaning",
+      "conversation_seed": "Xiao Li brings out the electric fishing rod toy; Lin Xiao takes the opportunity to replace the corrugated cardboard scratcher, discussing the vacuuming needs of British Shorthairs."
+    },
+    {
+      "session_id": 3,
+      "timestamp_range": "2024-03-25 ~ 2024-04-02",
+      "assigned_pairs": [
+        "time_03",
+        "emotion_02",
+        "behavior_06"
+      ],
+      "session_theme": "The Ritual of Coming Home to a Rental",
+      "conversation_seed": "Returning to the rental, Mochi waits by the cat bed to greet Lin Xiao, who feels a warm sense of companionship while working in front of the monitor."
+    },
+    {
+      "session_id": 4,
+      "timestamp_range": "2024-04-05 ~ 2024-04-12",
+      "assigned_pairs": [
+        "time_04",
+        "behavior_08",
+        "multihop_02"
+      ],
+      "session_theme": "Bathing Care and Skin Prevention",
+      "conversation_seed": "It's time for the bi-weekly bath with imported shampoo; Lin Xiao carefully inspects the skin, reviewing the history of ringworm and the importance of an enclosed balcony."
+    },
+    {
+      "session_id": 5,
+      "timestamp_range": "2024-04-15 ~ 2024-04-23",
+      "assigned_pairs": [
+        "time_05",
+        "time_07",
+        "emotion_09"
+      ],
+      "session_theme": "Quarterly Check-ups and Professional Trust",
+      "conversation_seed": "The quarterly trip to the pet store turns into a check-up at An'an Pet Hospital, where Dr. Zhang's professionalism makes Lin Xiao feel reassured."
+    },
+    {
+      "session_id": 6,
+      "timestamp_range": "2024-04-26 ~ 2024-05-04",
+      "assigned_pairs": [
+        "time_06",
+        "behavior_09",
+        "multihop_05"
+      ],
+      "session_theme": "Park Socializing and Safety Chains",
+      "conversation_seed": "At a pet-friendly park in Hangzhou, they run into Chen Chen and a Golden Retriever; while sharing videos, they discuss nail trimming and past accidents."
+    },
+    {
+      "session_id": 7,
+      "timestamp_range": "2024-05-07 ~ 2024-05-15",
+      "assigned_pairs": [
+        "time_08",
+        "emotion_01",
+        "multihop_03"
+      ],
+      "session_theme": "Soothing Anxiety by the Keyboard",
+      "conversation_seed": "During a late-night overtime shift, Mochi's purring beside the keyboard becomes Lin Xiao's best emotional support, easing the anxiety caused by design drafts."
+    },
+    {
+      "session_id": 8,
+      "timestamp_range": "2024-05-18 ~ 2024-05-26",
+      "assigned_pairs": [
+        "time_09",
+        "emotion_05",
+        "multihop_04"
+      ],
+      "session_theme": "Maternal Love and Homemade Treats",
+      "conversation_seed": "Lin's mother brings homemade chicken jerky; during a video call, they discuss how a past ingestion crisis transformed their sense of responsibility."
+    },
+    {
+      "session_id": 9,
+      "timestamp_range": "2024-05-29 ~ 2024-06-06",
+      "assigned_pairs": [
+        "time_10",
+        "emotion_06",
+        "multihop_09"
+      ],
+      "session_theme": "Silent Paternal Love and Warmth Care",
+      "conversation_seed": "Though Lin's father speaks little, he bought a new cat bed and a heater for the cat; photos shared in the group reveal his silent affection."
+    },
+    {
+      "session_id": 10,
+      "timestamp_range": "2024-06-09 ~ 2024-06-17",
+      "assigned_pairs": [
+        "time_11",
+        "behavior_03",
+        "multihop_11"
+      ],
+      "session_theme": "The Dinner Call After Work",
+      "conversation_seed": "On the annual anniversary downstairs from the office, Lin Xiao rushes home to answer Mochi's dinner call with a can of Xiao Li Zi, relieving the pressure of being a designer."
+    },
+    {
+      "session_id": 11,
+      "timestamp_range": "2024-06-20 ~ 2024-06-28",
+      "assigned_pairs": [
+        "time_12",
+        "emotion_07",
+        "behavior_01"
+      ],
+      "session_theme": "Small Objects and Departure Locks",
+      "conversation_seed": "Before leaving, Lin Xiao repeatedly checks the balcony locks and small items, transforming health anxiety about intestinal obstruction into strict preventive behavior."
+    },
+    {
+      "session_id": 12,
+      "timestamp_range": "2024-07-01 ~ 2024-07-09",
+      "assigned_pairs": [
+        "emotion_03",
+        "behavior_05",
+        "multihop_10"
+      ],
+      "session_theme": "Treat Storage and Brand Safety",
+      "conversation_seed": "During a joyful feeding moment, Lin Xiao locks the Partner freeze-dried treats in a high cabinet, recalling the emergency room visit triggered by plastic packaging."
+    },
+    {
+      "session_id": 13,
+      "timestamp_range": "2024-07-12 ~ 2024-07-20",
+      "assigned_pairs": [
+        "emotion_04",
+        "behavior_04",
+        "multihop_12"
+      ],
+      "session_theme": "Professional Humor and Gratitude for Adoption",
+      "conversation_seed": "Joking about Mochi's supervisory behavior while looking at UI design drafts, Lin Xiao reflects on how the adoption decision made during an overtime night in 2021 has brought happiness today."
+    },
+    {
+      "session_id": 14,
+      "timestamp_range": "2024-07-23 ~ 2024-07-31",
+      "assigned_pairs": [
+        "emotion_08",
+        "emotion_10",
+        "behavior_02"
+      ],
+      "session_theme": "Social Bonds and Sleep Records",
+      "conversation_seed": "Chen Chen visits, and everyone flips through sleep videos of Mochi on their phones, expressing gratitude for the companionship that began in the winter of 2021."
+    },
+    {
+      "session_id": 15,
+      "timestamp_range": "2024-08-03 ~ 2024-08-11",
+      "assigned_pairs": [
+        "emotion_11",
+        "behavior_10",
+        "multihop_07"
+      ],
+      "session_theme": "Living Safety and Seeking Comfort",
+      "conversation_seed": "Facing pressure from a new project, Lin Xiao finds a sense of security on the enclosed balcony, reviewing the reinforced locks installed after the 2023 ingestion incident."
+    },
+    {
+      "session_id": 16,
+      "timestamp_range": "2024-08-14 ~ 2024-08-22",
+      "assigned_pairs": [
+        "emotion_12",
+        "behavior_11",
+        "multihop_08"
+      ],
+      "session_theme": "Grooming Satisfaction and Vet Communication",
+      "conversation_seed": "Vacuuming up cat fur brings a sense of satisfaction; Lin Xiao notes details in a notebook regarding discussions with Dr. Zhang about degreasing and ringworm treatment."
+    },
+    {
+      "session_id": 17,
+      "timestamp_range": "2024-08-25 ~ 2024-08-28",
+      "assigned_pairs": [
+        "time_04",
+        "emotion_04",
+        "behavior_06"
+      ],
+      "session_theme": "Professional Stress Relief Through Daily Care",
+      "conversation_seed": "On the bi-weekly bath day, Lin Xiao bathes Mochi while venting about design drafts; the routine of being greeted upon returning home heals their workplace humor."
+    },
+    {
+      "session_id": 18,
+      "timestamp_range": "2024-08-29 ~ 2024-09-01",
+      "assigned_pairs": [
+        "time_03",
+        "emotion_10",
+        "behavior_12"
+      ],
+      "session_theme": "A Night of Gratitude by the Cat Bed",
+      "conversation_seed": "Beside the cat bed in the rental, Lin Xiao reflects on the choice made in 2021, noting how the automatic feeder ensures safety throughout the night."
+    },
+    {
+      "session_id": 19,
+      "timestamp_range": "2024-09-02 ~ 2024-09-05",
+      "assigned_pairs": [
+        "time_11",
+        "emotion_05",
+        "behavior_08"
+      ],
+      "session_theme": "Anniversary Celebration and Health Monitoring",
+      "conversation_seed": "On the anniversary downstairs from the office, Lin Xiao carries the warmth of homemade chicken jerky home to perform a detailed skin check on Mochi."
+    },
+    {
+      "session_id": 20,
+      "timestamp_range": "2024-09-06 ~ 2024-09-09",
+      "assigned_pairs": [
+        "time_09",
+        "emotion_08",
+        "multihop_04"
+      ],
+      "session_theme": "Family Interaction and Social Sharing",
+      "conversation_seed": "Lin's mother brings chicken jerky again; Lin Xiao transforms this family warmth into confidence while socializing with Chen Chen, sharing videos of Mochi's growth."
+    }
+  ]
+}

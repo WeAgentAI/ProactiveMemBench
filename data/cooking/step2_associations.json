@@ -1,0 +1,2897 @@
+[
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "entity_08",
+    "shared_entities": [
+      "Imported Beef",
+      "Beef Wellington"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both revolve around high-quality meat ingredients (Imported Beef and Beef Wellington) and culinary techniques. The former focuses on neighborhood exchanges, while the latter emphasizes personal culinary advancement, jointly constructing a semantic scenario of 'handling premium ingredients'."
+  },
+  {
+    "pair_a_id": "time_06",
+    "pair_b_id": "entity_08",
+    "shared_entities": [
+      "Perfect Final Product",
+      "Sense of Achievement"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.2,
+    "association_path": "There is a clear causal logic: the 'Perfect Final Product' mentioned in entity_08 is a prerequisite for 'taking photos and posting on Xiaohongshu' in time_06, reflecting a complete behavioral chain from successful creation to social sharing."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Imported Beef"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "A weak connection exists solely through the entity 'Imported Beef.' Semantically, the former focuses on stress relief through spicy food (Wan Za Mian), while the latter concerns healthy exchanges between neighbors (beef for bread). The scenarios and emotional tones differ significantly."
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "Integration of Techniques",
+      "Menu Adjustment"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "This reflects the relationship between skill acquisition and application: entity_08 describes the integration and advancement of culinary theory, while behavior_11 demonstrates the process of applying these advanced skills to daily bento preparation and gathering feedback."
+  },
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "behavior_02",
+    "shared_entities": [
+      "Father/Mother",
+      "Home Cooking"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Both focus on intergenerational dietary heritage and interaction within the family. The former involves a debate with the mother about flavor improvements, while the latter depicts the careful care of the father's ingredients and heirloom cookware, together forming the theme of 'maintaining family bonds'."
+  },
+  {
+    "pair_a_id": "time_03",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [
+      "Friday Night",
+      "Healing Moment",
+      "French Dessert",
+      "2023 Milestone",
+      "Beef Wellington",
+      "Integration of Techniques"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Highly overlapping. The 'Friday Healing Moment' described in time_03 explicitly includes 'baking a French dessert,' while multihop_05 elaborates on the journey of technique integration behind making that dessert and the source of professional confidence, representing different dimensions of the same event."
+  },
+  {
+    "pair_a_id": "time_02",
+    "pair_b_id": "entity_05",
+    "shared_entities": [
+      "Ingredients",
+      "Cooking"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "This represents a complementary relationship between time and behavior in the flow of culinary life. time_02 covers grocery shopping on Sunday morning, while entity_05 depicts cooking as stress relief under work pressure. Although there is no direct entity overlap, together they form a complete life cycle 'from shopping to preparation'."
+  },
+  {
+    "pair_a_id": "emotion_04",
+    "pair_b_id": "multihop_09",
+    "shared_entities": [
+      "Friday Night",
+      "Healing Moment",
+      "French Dessert"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Extremely strong semantic binding. emotion_04 defines the 'Healing Moment' activity on 'Friday Night' as making a 'French Dessert,' while multihop_09 specifically describes how design theory was used to plate that dessert and receive social feedback, creating a tight narrative correspondence."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "multihop_04",
+    "shared_entities": [
+      "Neighbor Wang Haoran",
+      "Mother Zhang Hui"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "Low relevance. The two describe a horizontal exchange relationship with a neighbor and a vertical intergenerational interaction with a mother, respectively. Although both belong to interpersonal relationships, the people involved, events, and emotional patterns are completely different, lacking a direct logical link."
+  },
+  {
+    "pair_a_id": "time_01",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Neighbor Wang Haoran",
+      "Imported Beef"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Connected through 'Imported Beef' and 'Neighbor Wang Haoran.' time_01 is a creative challenge to handle leftover ingredients, while multihop_03 is a fixed exchange pattern for a specific ingredient (beef). They share some intersection in 'ingredient utilization' and 'neighborly interaction,' but the scenarios differ."
+  },
+  {
+    "pair_a_id": "emotion_10",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Both involve healthy eating concepts (whole grains/low oil), but the former focuses on neighborhood social emotions while the latter emphasizes technical compensation in cooking. Lacking direct overlap in characters or events, the association is weak."
+  },
+  {
+    "pair_a_id": "time_07",
+    "pair_b_id": "entity_01",
+    "shared_entities": [
+      "Best friend Chen Sisi",
+      "Mother Zhang Hui"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Connected through a network of relationships: Pair A mentions best friend Sisi as a taste tester, while Pair B references Mother Zhang Hui's critique of improved dishes. Together, they construct a life scenario where the protagonist adjusts cooking strategies based on feedback from friends and family."
+  },
+  {
+    "pair_a_id": "time_11",
+    "pair_b_id": "emotion_02",
+    "shared_entities": [
+      "Mother Zhang Hui"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Connected solely through the entity 'Mother Zhang Hui'. Pair A discusses professional confidence and Western cuisine challenges, while Pair B explores homesickness and Chinese soups. Although both belong to the themes of family and cooking, they differ significantly in emotional tone (confidence vs. loneliness) and culinary direction."
+  },
+  {
+    "pair_a_id": "time_11",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [
+      "2023 Milestone",
+      "Beef Wellington",
+      "Professional Confidence",
+      "Baking Skills",
+      "Fusion of Western Cuisine"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Highly overlapping. Pair B elaborates on the context of the 'Beef Wellington challenge' mentioned in Pair A, detailing the antecedents (confidence built in 2021) and consequences (transition from designer to culinary master). It serves as a complete background supplement and logical extension of the event in Pair A."
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "entity_09",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 1,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.0,
+    "association_path": "Almost no connection. Pair A focuses on ingredients and kitchenware provided by the father, while Pair B centers on annual meeting dishes and professional persona. They lack common entities or logical chains."
+  },
+  {
+    "pair_a_id": "time_06",
+    "pair_b_id": "emotion_06",
+    "shared_entities": [
+      "Best friend Chen Sisi",
+      "Exquisite Bento",
+      "Xiaohongshu",
+      "Community Interaction",
+      "Sharing Joy"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "A tight behavior-emotion loop. Pair A describes the behavior of seeking validation on Xiaohongshu, while Pair B concretizes the source of this validation (the best friend's surprise at the bento), explaining the specific case of the 'sense of validation' mentioned in Pair A."
+  },
+  {
+    "pair_a_id": "entity_12",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [
+      "Design Obsession",
+      "Recipe Notes",
+      "Wednesday Night"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Connected through the 'designer identity'. Pair A reflects the mindset of productizing leftover ingredients (acting as a food product manager), while Pair B demonstrates a designer's obsession with tidiness. Together, they portray the protagonist's characteristic of integrating professional skills into kitchen management."
+  },
+  {
+    "pair_a_id": "time_09",
+    "pair_b_id": "entity_06",
+    "shared_entities": [
+      "Father Lin Jianguo",
+      "Fresh Local Chicken",
+      "Mother Zhang Hui",
+      "Authentic Twice-Cooked Pork"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 3,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.8,
+    "association_path": "Shares family ingredients and characters, but the scenes are disjointed. Pair A depicts a lively weekend family interaction, while Pair B portrays a healing moment of living alone on a Friday. The two form a contrast in timeline and emotional atmosphere rather than a coherent narrative."
+  },
+  {
+    "pair_a_id": "behavior_08",
+    "pair_b_id": "multihop_02",
+    "shared_entities": [
+      "Design Obsession",
+      "Quick Cleaning",
+      "Wednesday Night",
+      "Recipe Notes"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "A logical causal chain. Pair B mentions recording 'Wednesday recipe notes' after stress relief, while Pair A describes the Wednesday 'clean out the fridge' challenge and the assetization of these notes. Both imply the designer's pursuit of order (cleaning/notes), constituting a complete workflow."
+  },
+  {
+    "pair_a_id": "emotion_09",
+    "pair_b_id": "multihop_07",
+    "shared_entities": [
+      "Best friend Chen Sisi",
+      "Exquisite Bento",
+      "Surprised Reaction",
+      "Source of Confidence",
+      "Xiaohongshu Post"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Highly consistent action logic. Pair B explicitly states that the best friend's feedback was the 'source of confidence' before posting on Xiaohongshu. This directly explains why, in Pair A, the protagonist still had the motivation to compose a long review despite feeling irritable in a crowded trendy restaurant (based on a previous successful feedback loop)."
+  },
+  {
+    "pair_a_id": "time_06",
+    "pair_b_id": "emotion_12",
+    "shared_entities": [
+      "Professional Confidence",
+      "Creativity"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both transform specific culinary achievements (plated dishes / annual meeting foie gras terrine) into internal drivers of 'Professional Confidence' and 'Creativity.' Although the settings differ (social media vs. workplace design), the underlying psychological mechanisms are highly consistent."
+  },
+  {
+    "pair_a_id": "time_11",
+    "pair_b_id": "emotion_07",
+    "shared_entities": [
+      "Professional Confidence",
+      "Curiosity",
+      "Experimentation"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "The former represents new attempts driven by 'Confidence' gained from past successes, while the latter depicts experimental behavior driven by 'Curiosity.' Together, they form a psychological closed loop for the protagonist's continuous advancement in cooking (Confidence + Exploration)."
+  },
+  {
+    "pair_a_id": "entity_10",
+    "pair_b_id": "emotion_05",
+    "shared_entities": [
+      "Fresh Ingredients",
+      "Hand-picked"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Strong association. The former emphasizes the process of 'Hand-picking' ingredients for 'Ultimate Freshness,' while the latter describes the emotional response and cooking after receiving these 'Fresh Ingredients.' Together, they constitute a complete narrative chain from procurement to home cooking."
+  },
+  {
+    "pair_a_id": "emotion_10",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Community Recognition",
+      "Xiaohongshu"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Weak association. The former depicts the warmth of offline physical exchanges among neighbors, while the latter focuses on online content creation and recognition. They are connected only through the abstract concept of 'sharing/interaction,' lacking direct overlap in entities or settings."
+  },
+  {
+    "pair_a_id": "emotion_12",
+    "pair_b_id": "behavior_01",
+    "shared_entities": [
+      "Professional Confidence",
+      "Sense of Order",
+      "Design"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "The former mentions approaching food with 'Design' and possessing confidence, while the latter specifically describes the prep order ('Mise en place') as being 'like executing a design draft.' This represents a concrete mapping from mindset to behavior."
+  },
+  {
+    "pair_a_id": "multihop_02",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Recipe Notes",
+      "Xiaohongshu Sharing"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Weak association. Both involve recording and sharing (Recipe Notes vs. Xiaohongshu content), but the triggering contexts are entirely different (stress relief vs. healing moments), with no direct chronological connection."
+  },
+  {
+    "pair_a_id": "emotion_03",
+    "pair_b_id": "multihop_07",
+    "shared_entities": [
+      "Sense of Achievement",
+      "Xiaohongshu Sharing",
+      "Confidence"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Extremely strong association. The former describes the standard process of posting on Xiaohongshu to gain recognition, while the latter adds the critical step of gaining 'Confidence' through feedback from a best friend before posting. Together, they complete the full closed loop of 'Creation - Feedback - Publishing - Recognition.'"
+  },
+  {
+    "pair_a_id": "emotion_06",
+    "pair_b_id": "behavior_12",
+    "shared_entities": [
+      "Emotional Regulation"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Contrastive association. Both involve the relationship between emotions and food, but in opposite directions: the former is the positive act of 'Sharing Joy,' while the latter is the negative act of 'Venting Irritation.' They represent two poles of the emotional spectrum but lack a direct narrative connection."
+  },
+  {
+    "pair_a_id": "time_11",
+    "pair_b_id": "emotion_10",
+    "shared_entities": [
+      "Imported Beef",
+      "Whole Wheat Bread"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Very weak association. The former mentions 'Fusion Western Cuisine,' while the latter refers to an exchange of 'Imported Beef' and 'Whole Wheat Bread.' They share only a very broad intersection in 'food types,' lacking deep logical or entity overlap."
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "entity_11",
+    "shared_entities": [
+      "Ingredient Origin",
+      "Culinary Creativity"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Moderate association. The former marks a milestone in the protagonist's own fusion of techniques, while the latter shows the protagonist, as a diner, professionally analyzing others' 'Culinary Creativity' and 'Ingredients.' This reflects the unity of the protagonist's dual identity as both creator and connoisseur."
+  },
+  {
+    "pair_a_id": "time_03",
+    "pair_b_id": "time_05",
+    "shared_entities": [
+      "Slow simmering/stock preparation techniques",
+      "Emotional healing",
+      "Focused cooking"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Both describe gaining emotional comfort through time-consuming cooking processes (slow simmering/stock making) under specific emotional states (healing/nostalgia), demonstrating highly consistent core logic."
+  },
+  {
+    "pair_a_id": "behavior_01",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Cooking process milestones",
+      "Perfectionism"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "The former emphasizes rigorous pre-cooking preparation (sense of order), while the latter highlights post-cooking presentation and sharing (sense of ritual). Although both belong to the refined cooking workflow, their focus differs internally versus externally, resulting in moderate association."
+  },
+  {
+    "pair_a_id": "time_04",
+    "pair_b_id": "time_09",
+    "shared_entities": [
+      "Family connection",
+      "Ingredient preparation"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "The former uses strong-flavored food to combat work stress (solitary decompression), while the latter uses hometown ingredients to connect with family (interactive comfort). Although both involve food and emotions, their emotional orientations are opposite (rejection vs. embrace)."
+  },
+  {
+    "pair_a_id": "behavior_03",
+    "pair_b_id": "behavior_05",
+    "shared_entities": [
+      "Friday evening",
+      "Focus/Review"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.5,
+    "association_path": "The former emphasizes sensory 'stillness' (listening only to sounds), while the latter emphasizes mental 'activity' (recording and reviewing). Although both reflect a serious attitude toward cooking, their behavioral patterns are distinctly different."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "entity_07",
+    "shared_entities": [
+      "New dish development",
+      "Social feedback"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "The former focuses on hard-core techniques and design thinking during the production process, while the latter centers on the social dissemination and interpersonal interaction of the finished product. Belonging to different stages of the cooking lifecycle, their direct semantic association is weak."
+  },
+  {
+    "pair_a_id": "time_03",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Healing/Stress relief",
+      "Cooking as a regulatory mechanism"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Both elaborate on using cooking as a fixed mechanism to cope with negative emotions (need for healing/work stress). Although the specific dishes and emotion types differ, their functional logic is highly similar."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "behavior_09",
+    "shared_entities": [
+      "Rejecting takeout/Strict ingredient selection",
+      "Father/Family elements"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "The former vents stress by quickly preparing strong-flavored food, while the latter expresses appreciation by rigorously inspecting ingredients sent by father. Both reflect a commitment to 'non-industrialized/non-casual' food, though the scenarios differ significantly."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "emotion_06",
+    "shared_entities": [
+      "Best friend Chen Sisi",
+      "New dishes/Bento boxes"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "The former describes the technical approach to creating new-style Sichuan cuisine, while the latter represents the emotional feedback of sharing bento boxes with the same best friend, forming a potential causal chain of 'meticulous preparation leading to recognition'."
+  },
+  {
+    "pair_a_id": "time_10",
+    "pair_b_id": "entity_04",
+    "shared_entities": [
+      "Design thinking",
+      "Precision electronic scale",
+      "New-style Sichuan cuisine"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Both describe nearly identical concepts: applying design thinking and precision tools to handle new-style Sichuan cuisine. The entity overlap is extremely high, and the semantics are virtually equivalent."
+  },
+  {
+    "pair_a_id": "emotion_08",
+    "pair_b_id": "multihop_01",
+    "shared_entities": [
+      "Father Lin Jianguo",
+      "Fresh free-range chicken",
+      "Emotional transformation"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "The former represents self-motivation after overcoming cooking difficulties, while the latter is a specific case of achieving emotional transformation using ingredients from father. Together, they construct the theme that 'cooking is not just a skill but also a vessel for emotion'."
+  },
+  {
+    "pair_a_id": "emotion_10",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "Both involve details of daily life (neighborly exchange vs. kitchen cleaning), but the themes are entirely different (social warmth vs. personal fastidiousness/obsession with design). There is no entity overlap, and the semantic connection is weak."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "behavior_02",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Both revolve around cooking scenarios, but the emotional tones are opposite (stress relief vs. the ritualistic care of a family heirloom). With no specific entity overlap, there is only a weak contextual association."
+  },
+  {
+    "pair_a_id": "time_11",
+    "pair_b_id": "entity_02",
+    "shared_entities": [
+      "Le Creuset Cast Iron Pot"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Connected via the entity 'Le Creuset Cast Iron Pot,' but the focuses differ: the former discusses the growth of cooking skills (Beef Wellington), while the latter covers ingredient sourcing and pot maintenance, resulting in a significant logical leap."
+  },
+  {
+    "pair_a_id": "entity_07",
+    "pair_b_id": "emotion_04",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Both involve social or emotional aspects after cooking (interaction with best friends vs. solitary healing). Although there is no entity overlap, they share a resonance on the theme of 'food as a vessel for emotion.'"
+  },
+  {
+    "pair_a_id": "time_06",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Food Photography",
+      "Xiaohongshu",
+      "Best Friend Chen Sisi",
+      "Photo Editing and Color Grading",
+      "Posting on Xiaohongshu"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Highly overlapping. Pair_b describes in detail the workflow summarized in Pair_a (taking photos, editing, sending to best friend Sisi for review, and posting on Xiaohongshu). The entities and logic are completely consistent, representing different levels of detail for the same event."
+  },
+  {
+    "pair_a_id": "emotion_06",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "The two describe the joy of friendly interaction and the confidence of professional growth, respectively. Although both involve 'positive feedback from food,' the specific contexts (bento boxes vs. annual gala dishes) and subjects (best friend vs. professional self) differ significantly, resulting in low relevance."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "entity_04",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Both reflect the protagonist's 'professional/design-oriented' attitude toward cooking (philosophy of neighborly exchange vs. precise tool control). However, with no entity overlap, they represent different facets of the same character profile."
+  },
+  {
+    "pair_a_id": "time_02",
+    "pair_b_id": "time_05",
+    "shared_entities": [
+      "Mushrooms"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Connected through 'mushrooms' (purchase target vs. potential ingredient) and implicit clues regarding 'mother/family.' However, one is a routine purchasing behavior, while the other is the preparation of a specific dish driven by emotion, creating a disjointed scenario."
+  },
+  {
+    "pair_a_id": "multihop_06",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [
+      "Shuangliu Baijia Wholesale Market",
+      "Friday Night",
+      "Healing Moment",
+      "Slow-Simmered Soup",
+      "Xiaohongshu Sharing"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Pair_a presents a complete storyline (shopping - cooking - sharing), while Pair_b mentions that purchasing standards are influenced by other factors. Both share the concept of 'Shuangliu Baijia Wholesale Market' and 'purchasing standards/freshness.' Logically, Pair_b explains the deeper motivation behind the ingredient selection in Pair_a, indicating a strong connection."
+  },
+  {
+    "pair_a_id": "emotion_12",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [
+      "2021 Annual Gala",
+      "Sichuan-Style Foie Gras",
+      "Professional Confidence",
+      "Vitamix Blender"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Pair_a mentions the confidence gained from 'Sichuan-Style Foie Gras,' while Pair_b describes using a 'Vitamix Blender' to make low-oil Sichuan dishes (potentially incorporating foie gras techniques). Both share the core event (2021 Annual Gala/Foie Gras) and the tool (Vitamix), reflecting an extension from a successful experience to specific technical application."
+  },
+  {
+    "pair_a_id": "emotion_04",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "Cooking methods",
+      "Kitchen setting"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Both involve cooking activities, but A emphasizes emotional healing and a slow pace, while B focuses on efficiency and multitasking. Their underlying philosophies conflict somewhat, resulting in a weak association."
+  },
+  {
+    "pair_a_id": "time_03",
+    "pair_b_id": "behavior_03",
+    "shared_entities": [
+      "Friday night",
+      "Healing moment",
+      "Focused listening",
+      "Sounds of food"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "B is a concrete behavioral extension of A. Both align perfectly in terms of timing, context, core action (listening to the sounds of food), and psychological state, forming an ideal causal or complementary relationship."
+  },
+  {
+    "pair_a_id": "time_01",
+    "pair_b_id": "time_12",
+    "shared_entities": [
+      "Focus on ingredients"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "A features homemade creative dishes, while B is a review of dining out. Although both involve ingredients, the settings (home vs. restaurant) and behavioral patterns (cooking vs. consuming and reviewing) are completely different, resulting in a loose connection."
+  },
+  {
+    "pair_a_id": "emotion_11",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Leftover ingredients",
+      "Creation"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.9,
+    "association_path": "A focuses on the impulse for improvisational creation using leftover ingredients, while B describes a specific exchange of ingredients and application of techniques among neighbors. Apart from 'ingredients,' there is no direct logical intersection."
+  },
+  {
+    "pair_a_id": "behavior_07",
+    "pair_b_id": "behavior_09",
+    "shared_entities": [
+      "Ingredient handling",
+      "High standards"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Both reflect high standards regarding cooking-related aspects (A for photographic presentation, B for ingredient acceptance). However, they occur at different stages of the cooking process (post-production vs. preparation), resulting in moderate logical coherence."
+  },
+  {
+    "pair_a_id": "entity_10",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Ingredients",
+      "Weekend activity"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.2,
+    "association_path": "A involves acquiring ingredients (shopping), while B involves showcasing the finished product (photo sharing). Together, they form a complete behavioral chain from 'market to social media,' featuring a logical chronological sequence."
+  },
+  {
+    "pair_a_id": "emotion_02",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Cooking",
+      "Emotional expression"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.9,
+    "association_path": "A is a private emotional healing process (recreating mother's dishes), whereas B is a public social display (posting on Xiaohongshu). Their motivations (introverted vs. extroverted) are diametrically opposed, making a natural conversation difficult."
+  },
+  {
+    "pair_a_id": "behavior_07",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [
+      "Professional confidence",
+      "Culinary achievement"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "A represents a routine social sharing activity, while B marks a long-term milestone in professional growth. Although both stem from confidence gained through cooking, they lack a direct event-triggered connection."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "emotion_03",
+    "shared_entities": [
+      "Professional confidence",
+      "Xiaohongshu sharing",
+      "Sense of achievement"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "A establishes the persona of a 'Designer Chef' and the source of confidence, while B describes the specific sharing behaviors driven by this confidence and the psychological loop of gaining recognition, forming a tight logical connection."
+  },
+  {
+    "pair_a_id": "time_08",
+    "pair_b_id": "emotion_10",
+    "shared_entities": [
+      "Neighbor Wang Haoran",
+      "Imported beef",
+      "Whole wheat bread",
+      "Neighborhood rapport"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "A describes an objective exchange event, while B describes the subjective emotional experience triggered by that event. Both depict different facets of the same core incident, resulting in an extremely high degree of association."
+  },
+  {
+    "pair_a_id": "time_12",
+    "pair_b_id": "entity_03",
+    "shared_entities": [
+      "Ingredients",
+      "Dining Expenditure"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Both involve a focus on high-quality ingredients; however, the former emphasizes the restaurant experience and reviews, while the latter focuses on ingredient exchange among neighbors. Although the settings differ, they share a common core object: premium food."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "emotion_04",
+    "shared_entities": [
+      "Cooking Behavior",
+      "Designer Identity",
+      "Healing/Confidence"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Both highlight the protagonist's unique trait of combining their 'designer' identity with 'cooking.' The former builds professional confidence through dishes, while the latter achieves emotional healing through the cooking process, together constructing a comprehensive character portrait."
+  },
+  {
+    "pair_a_id": "time_10",
+    "pair_b_id": "entity_03",
+    "shared_entities": [
+      "Cooking Techniques",
+      "Ingredients"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.9,
+    "association_path": "The former mentions applying design thinking and sous-vide techniques to Sichuan cuisine, while the latter provides imported beef. Logically, high-quality imported beef is ideally suited for sous-vide preparation, indicating strong complementarity and operational relevance."
+  },
+  {
+    "pair_a_id": "time_05",
+    "pair_b_id": "entity_10",
+    "shared_entities": [
+      "Ingredient Sourcing",
+      "Cooking Process"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.2,
+    "association_path": "The former represents emotion-driven cooking (recreating mother's taste), while the latter reflects quality-driven ingredient procurement. The logical chain is: to perfect the 'Open-Stewed Cabbage' (time_05), one must visit the wholesale market to select exceptionally fresh vegetables (entity_10)."
+  },
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "entity_08",
+    "shared_entities": [
+      "Culinary Advancement",
+      "Family/Personal Milestones"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.9,
+    "association_path": "These two represent different facets of the protagonist's culinary journey: one involves refining family traditions (Twice-Cooked Pork), while the other showcases innovation through professional skill breakthroughs (Beef Wellington). Together, they illustrate various stages of culinary growth."
+  },
+  {
+    "pair_a_id": "behavior_06",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Sous-vide Machine",
+      "New-Style Sichuan Cuisine/Beef",
+      "Design Thinking",
+      "Neighbor Wang Haoran"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Highly overlapping. multihop_03 directly synthesizes the technical methods from behavior_06 (sous-vide, design thinking) and the characters and ingredients from entity_03 (Wang Haoran, beef), describing a complete causal chain."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Stress Relief",
+      "Creative Cuisine",
+      "Product Manager Mindset"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.9,
+    "association_path": "Both demonstrate how the protagonist uses cooking as a solution under pressure or specific circumstances (stress relief or clearing out the fridge), elevating it to the level of 'product/asset management' (e.g., soul-soothing noodles for stress relief vs. recipe notes as assets)."
+  },
+  {
+    "pair_a_id": "behavior_10",
+    "pair_b_id": "multihop_01",
+    "shared_entities": [
+      "Cooking Techniques",
+      "Emotional Connection"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "The former focuses on specific low-oil cooking techniques (using a food processor for sauces), while the latter emphasizes an emotion-driven soup-making process. The connection is relatively weak, lying only in the shared demonstration of the protagonist's extreme attention to culinary details and emotional investment."
+  },
+  {
+    "pair_a_id": "behavior_11",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [
+      "User Feedback",
+      "Professional Confidence",
+      "Iterative Optimization"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Both reflect the application of a 'Product Manager' mindset in cooking: behavior_11 involves gathering real-time user feedback through bento boxes to iterate the menu, while multihop_05 leverages past successes (foie gras) to build confidence for larger projects (Beef Wellington). The logic is consistent."
+  },
+  {
+    "pair_a_id": "behavior_08",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Design Thinking",
+      "Time Management",
+      "Content Creation"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.7,
+    "association_path": "behavior_08 emphasizes the designer's obsession with tidiness, while multihop_06 describes the entire process from shopping to cooking and sharing. A tidy kitchen environment (behavior_08) serves as an essential prerequisite and backdrop for producing high-quality Xiaohongshu content (multihop_06)."
+  },
+  {
+    "pair_a_id": "time_06",
+    "pair_b_id": "time_11",
+    "shared_entities": [
+      "Food Photography",
+      "Beef Wellington",
+      "Sense of Achievement",
+      "Professional Confidence"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both revolve around culinary achievements: Pair A describes gaining immediate validation through social media sharing, while Pair B describes acquiring deep professional confidence by overcoming technical challenges (Beef Wellington). Together, they form a complete psychological loop from external feedback to internal growth."
+  },
+  {
+    "pair_a_id": "time_06",
+    "pair_b_id": "emotion_05",
+    "shared_entities": [
+      "Sense of Achievement",
+      "Feeling of Being Cared For",
+      "Community Interaction",
+      "Family Connection"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Both involve the fulfillment of emotional needs but in different directions: Pair A points to recognition from strangers in the public sphere (Xiaohongshu), while Pair B points to familial bonds in the private sphere (parents). The connection lies in showcasing the dual sources of the protagonist's emotional support system."
+  },
+  {
+    "pair_a_id": "time_08",
+    "pair_b_id": "emotion_08",
+    "shared_entities": [
+      "Beef Wellington",
+      "Fusion Cuisine",
+      "Sense of Pride",
+      "Overcoming Difficulties"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Highly relevant. The neighbor's question in Pair A about 'how to make high-protein ingredients taste delicious' can be directly answered using the 'Beef Wellington challenge experience' from Pair B. The former represents a need for knowledge sharing in a social setting, while the latter provides the core experience and source of confidence behind that knowledge."
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "behavior_05",
+    "shared_entities": [
+      "Beef Wellington",
+      "Recipe Notes",
+      "Product Iteration",
+      "Skill Fusion"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "A connection of causality and methodology. Pair A defines 'Beef Wellington' as a turning point (milestone) in culinary advancement, while Pair B demonstrates the protagonist's daily habit of methodologizing this advancement process (treating it as 'product iteration' and keeping notes). This explains why the protagonist was able to successfully complete the challenge in Pair A."
+  },
+  {
+    "pair_a_id": "time_07",
+    "pair_b_id": "emotion_02",
+    "shared_entities": [
+      "Best Friend Chen Sisi",
+      "Mother Zhang Hui",
+      "Exquisite Bento",
+      "Simplified Version of Kai Shui Bai Cai"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Contrastive association. The two pairs showcase the protagonist's two modes of handling interpersonal relationships: Pair A involves active sharing and joyful interaction with a friend (Sisi), while Pair B involves seeking solace through a spiritual connection with her mother (Zhang Hui) by recreating dishes during moments of loneliness. Together, they construct the protagonist's emotional social map."
+  },
+  {
+    "pair_a_id": "entity_10",
+    "pair_b_id": "emotion_06",
+    "shared_entities": [
+      "Best Friend Chen Sisi",
+      "Exquisite Bento",
+      "Ultimate Freshness",
+      "Sharing Joy"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "A direct causal chain. Pair A describes the protagonist's demand for 'ultimate freshness' in ingredients (visiting the wholesale market early morning), which is a necessary prerequisite for making the 'exquisite bento' in Pair B that elicits a 'surprised expression' from her best friend. Without the hard work of ingredient preparation in Pair A, there would be no warming of friendship in Pair B."
+  },
+  {
+    "pair_a_id": "time_03",
+    "pair_b_id": "time_04",
+    "shared_entities": [
+      "Friday Night",
+      "Healing Moment",
+      "Soul-Stirring Wan Za Noodles",
+      "High Work Stress"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Complementary scenarios and contrasting emotions. Both are ways the protagonist copes with stress, but with distinctly different styles: Pair A represents the 'stillness' of Friday night (slow simmering, listening to sounds, French desserts), while Pair B represents the 'movement' during a stress outbreak (bold flavors, chopping rhythm, Wan Za noodles). Together, they showcase the protagonist's dual mechanisms for emotional regulation."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "emotion_11",
+    "shared_entities": [
+      "Friday Night",
+      "Wednesday Night",
+      "French Desserts",
+      "Fusion Cuisine",
+      "Recipe Notes"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Parallel timelines and behavioral patterns. Pair A is a fixed healing ritual on Fridays (following a set routine), while Pair B is an impulse for improvisation on Wednesdays (turning waste into treasure). Together, they reflect the protagonist's balance between a regulated life and creative exploration; although there is no direct event link, the character portrait remains consistent."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "behavior_12",
+    "shared_entities": [
+      "Work Stress",
+      "Soul-Stirring Wan Za Noodles",
+      "Chopping Rhythm",
+      "Emotional Catharsis"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "An extremely tight relationship of detailed supplementation. Pair A macroscopically describes the concept of relieving stress through 'chopping rhythm' and 'spiciness,' while Pair B microscopically concretizes this process (deliberately increasing the force of chopping chilies, the sound of the blade hitting the cutting board). Pair B is the specific execution visual of the psychological mechanism described in Pair A."
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "emotion_12",
+    "shared_entities": [
+      "2023 Milestone",
+      "2021 Annual Meeting",
+      "Beef Wellington",
+      "Sichuan-Style Foie Gras",
+      "Professional Confidence"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "A dual-peak mapping of the career. Pair A represents a turning point at the technical level (fusion of baking and Western cuisine), while Pair B represents a highlight moment at the level of social/professional recognition (acclaim at the annual meeting). Together, they form the two pillars of the protagonist's 'professional confidence,' explaining the source of their assurance when facing new challenges."
+  },
+  {
+    "pair_a_id": "time_07",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Best friend Chen Sisi",
+      "Exquisite bento",
+      "Posted on Xiaohongshu"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Tight chronological succession: Pair A describes visiting a restaurant or making bento with a best friend over the weekend, while Pair B immediately follows with the process of photographing, retouching, and sending the finished dessert or bento to the friend for review. The characters, events, and logic are highly coherent."
+  },
+  {
+    "pair_a_id": "time_09",
+    "pair_b_id": "emotion_08",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "Weak association: Pair A depicts a heartwarming family scene of receiving ingredients from father and video-calling mother while cooking; Pair B describes the professional pride of successfully mastering Beef Wellington. Although both involve cooking, there is no direct intersection in characters, emotional tone, or specific events."
+  },
+  {
+    "pair_a_id": "behavior_09",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Thematically related but scenically independent: Both involve an extreme pursuit of culinary details (Pair A focuses on ingredient inspection, Pair B on flavor compensation for low-oil Sichuan cuisine), reflecting the protagonist's rigorous cooking attitude, but the specific events and subjects have no direct connection."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "entity_06",
+    "shared_entities": [
+      "Friday night"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Faint temporal overlap: The only intersection is the time point 'Friday night.' However, Pair A focuses on neighborhood social exchange, while Pair B emphasizes a healing moment of solitude; the contexts and characters are completely disconnected."
+  },
+  {
+    "pair_a_id": "emotion_07",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Resonance in spiritual core: Pair A describes a geeky experimental spirit towards new ingredients, while Pair B depicts the leap from failure to success and the fusion of techniques. Both reflect the protagonist's exploratory spirit and professional growth in cooking, though there is no overlap in specific events."
+  },
+  {
+    "pair_a_id": "emotion_04",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [
+      "Friday night"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Loose association in time and theme: Pair A is about relaxation and healing on a Friday night, while Pair B is a retrospective on past professional milestones. Apart from possibly both occurring on a Friday (speculative) or both involving cooking, there is a lack of a direct logical chain."
+  },
+  {
+    "pair_a_id": "behavior_09",
+    "pair_b_id": "behavior_12",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Contrast in behavioral patterns: Pair A shows calm, rational ingredient inspection (like reviewing design assets), while Pair B shows emotional venting through chopping. These two scenes display the protagonist's distinctly different states in the kitchen (rational vs. emotional), forming complementary aspects of their personality."
+  },
+  {
+    "pair_a_id": "entity_11",
+    "pair_b_id": "behavior_01",
+    "shared_entities": [
+      "Precision electronic scale"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Consistency in design philosophy: Pair A mentions analyzing restaurants like writing a user experience report, while Pair B mentions weighing ingredients with the precision of executing a design draft. Both strongly embody the protagonist's core characteristic of applying 'design thinking' to the culinary field."
+  },
+  {
+    "pair_a_id": "behavior_06",
+    "pair_b_id": "behavior_12",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Contrast in kitchen states: Pair A showcases an efficient, multi-tasking rational kitchen flow, while Pair B reveals an emotional moment of venting through the rhythm of chopping. Together, they enrich the protagonist's kitchen persona, though the events themselves have no direct causal link."
+  },
+  {
+    "pair_a_id": "entity_07",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Best friend Chen Sisi",
+      "Neighbor Wang Haoran",
+      "Imported beef"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Interweaving of social networks and ingredient sources: Pair A focuses on the best friend's role as a taste tester, while Pair B focuses on the neighbor providing beef and their tacit understanding in transactions. Together, they construct the protagonist's social ecosystem centered around food (best friend + neighbor); although the events differ, the character and ingredient networks are interconnected."
+  },
+  {
+    "pair_a_id": "time_01",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "Fusion creative cuisine",
+      "Creative plating"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Naturally transitions from making fusion dishes while 'clearing out the fridge' (cooking process) to the plating and composition after the dish is served (presentation process), forming a complete culinary workflow."
+  },
+  {
+    "pair_a_id": "emotion_02",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "The former focuses on emotional comfort and a specific dish (Boiled Chinese Cabbage), while the latter concerns cleaning habits and an obsession with design; the two lack a direct connection in theme or entities."
+  },
+  {
+    "pair_a_id": "time_06",
+    "pair_b_id": "multihop_01",
+    "shared_entities": [
+      "Creative plating",
+      "Simplified Boiled Chinese Cabbage",
+      "Nostalgia"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.5,
+    "association_path": "Although they share the concepts of 'plating' and 'Boiled Chinese Cabbage/nostalgia,' the former emphasizes social media sharing behavior, while the latter focuses on the narrative of ingredient sourcing and emotional transformation, resulting in a significant scenario gap."
+  },
+  {
+    "pair_a_id": "time_02",
+    "pair_b_id": "behavior_01",
+    "shared_entities": [
+      "Ingredients"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Naturally extends from 'purchasing ingredients' (time/location) to 'weighing and portioning ingredients' (Mise en place) before cooking, aligning with the temporal logic of culinary preparation."
+  },
+  {
+    "pair_a_id": "time_04",
+    "pair_b_id": "emotion_03",
+    "shared_entities": [
+      "High work stress",
+      "Sense of accomplishment"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "These describe stress-relief behavior under pressure (making noodles) and sharing behavior after success (posting on Xiaohongshu), respectively. Although both belong to culinary psychology, their emotional tones (negative stress relief vs. positive boasting) are opposite, with no direct causality."
+  },
+  {
+    "pair_a_id": "time_10",
+    "pair_b_id": "emotion_05",
+    "shared_entities": [
+      "Father Lin Jianguo",
+      "Fresh ingredients"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "The former emphasizes 'design thinking' and tools (sous-vide), while the latter highlights 'family interaction' and traditional dishes (Twice-Cooked Pork). Although they share the entities of father and ingredients, their core philosophies (rational design vs. emotional heritage) conflict."
+  },
+  {
+    "pair_a_id": "entity_11",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "High work stress",
+      "Soul-stirring Pea and Minced Meat Noodles"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "The former represents a habit of professionally reviewing dining out, while the latter is a specific case of making Pea and Minced Meat Noodles at home for stress relief. Although they share the background of 'stress,' the behavioral scenarios (restaurant hopping vs. home cooking) are completely different."
+  },
+  {
+    "pair_a_id": "emotion_03",
+    "pair_b_id": "emotion_11",
+    "shared_entities": [
+      "Creative plating",
+      "Xiaohongshu sharing",
+      "Creative impulse"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Both describe the psychological satisfaction brought by cooking; the former is the 'sense of accomplishment' and sharing after completion, while the latter is the 'creative impulse' before starting, together forming a psychological loop of cooking."
+  },
+  {
+    "pair_a_id": "time_04",
+    "pair_b_id": "entity_11",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 1,
+      "association_reasonability": 1,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.0,
+    "association_path": "The former is a home fast-food behavior to cope with work stress, while the latter is a restaurant-hopping and review behavior during leisure time; the two are unrelated in terms of time, purpose, or subject."
+  },
+  {
+    "pair_a_id": "time_05",
+    "pair_b_id": "entity_06",
+    "shared_entities": [
+      "Friday night",
+      "Slow-simmered broth",
+      "Living alone"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Both depict 'healing moments' in life while living alone; the former connects emotions by recreating mother's dishes, while the latter gains companionship through the aroma of food, showing a highly consistent theme (loneliness and the comfort of food)."
+  },
+  {
+    "pair_a_id": "emotion_08",
+    "pair_b_id": "behavior_09",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Both involve cooking scenarios, but A focuses on psychological motivation (pride driving innovation), while B focuses on specific operations (ingredient acceptance standards). There is no direct causal chain of events or emotions, resulting in a weak association."
+  },
+  {
+    "pair_a_id": "emotion_08",
+    "pair_b_id": "emotion_12",
+    "shared_entities": [
+      "Failure and Success",
+      "Pride/Professional Confidence",
+      "Fusion Cuisine/Creativity"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Highly similar emotional logic: A describes pride from a steak challenge motivating fusion cuisine, while B describes confidence from a foie gras success motivating a design challenge. Both follow a parallel structure of 'past success -> current confidence/motivation,' showing high thematic consistency."
+  },
+  {
+    "pair_a_id": "entity_12",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [
+      "Recipe Notes",
+      "Purchasing Standards/Habits"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.8,
+    "association_path": "A mentions Wednesday as the time for recording recipe notes, while B mentions purchasing habits influenced by analytical habits. Although both involve 'recording' and 'standards,' A relates to creative experimentation, whereas B relates to escapism and purchasing. The timelines (Wednesday vs. Sunday) and behavioral motivations differ, connected only weakly through the rigorous attitude of a 'Food Product Manager.'"
+  },
+  {
+    "pair_a_id": "time_04",
+    "pair_b_id": "entity_01",
+    "shared_entities": [
+      "Soul-Stirring Pea and Minced Meat Noodles/Twice-Cooked Pork",
+      "Taste",
+      "Mother/Family"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.5,
+    "association_path": "Both involve noodle/meat dishes and family taste memories. However, A depicts a personal stress-relief behavior (heavy flavors), while B portrays an intergenerational taste conflict with a mother (low oil vs. appetite-whetting). One scenario is an immediate reaction to work pressure, the other a long-term family interaction, resulting in a moderate association."
+  },
+  {
+    "pair_a_id": "emotion_03",
+    "pair_b_id": "emotion_09",
+    "shared_entities": [
+      "Xiaohongshu/Dianping",
+      "Emotional Regulation"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.2,
+    "association_path": "A describes sharing behavior driven by positive emotions (sense of achievement), while B describes escapist behavior driven by negative emotions (irritation). Although both involve social media (Xiaohongshu vs. Dianping), the emotional polarity and behavioral purposes are diametrically opposite, lacking coherence."
+  },
+  {
+    "pair_a_id": "emotion_03",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Dish Photography",
+      "Photo Editing",
+      "Xiaohongshu",
+      "Best Friend Chen Sisi"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.9,
+    "association_path": "Extremely strong behavioral continuity. A describes the desire to post on Xiaohongshu to gain recognition, while B details the specific workflow to realize this desire (shooting, editing, review by best friend, posting). B is the concrete execution process of A, with extremely high entity overlap."
+  },
+  {
+    "pair_a_id": "multihop_01",
+    "pair_b_id": "multihop_02",
+    "shared_entities": [
+      "Friday Night",
+      "Recipe Notes"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.8,
+    "association_path": "Both mention 'Friday night' and 'notes,' but A involves cooking on Friday to soothe homesickness, while B involves recording notes on Wednesday (with Friday being just one of several cooking times; the core of B is the Wednesday notes). The time points and core events (homesickness soup vs. stress-relief noodles) do not match; the association relies mainly on fragmented entity overlap."
+  },
+  {
+    "pair_a_id": "time_07",
+    "pair_b_id": "entity_08",
+    "shared_entities": [
+      "Best Friend Chen Sisi",
+      "Beef Wellington"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.8,
+    "association_path": "There is almost no entity intersection. A discusses weekend store visits or bento preparation with a best friend, while B discusses a technical milestone from a 2023 steak challenge. Unless one assumes the best friend participated in the steak challenge, the two are completely independent in terms of semantics and narrative."
+  },
+  {
+    "pair_a_id": "time_11",
+    "pair_b_id": "entity_12",
+    "shared_entities": [
+      "Fusion Cuisine",
+      "Beef Wellington"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.6,
+    "association_path": "A mentions that success with steak motivated trying fusion cuisine, while B mentions that Wednesday is the testing ground for fusion dishes. Logically, A provides the motivation and B the practice scenario, forming a reasonable 'motivation -> action' deduction, though there is no direct link via specific characters or timing."
+  },
+  {
+    "pair_a_id": "time_02",
+    "pair_b_id": "multihop_02",
+    "shared_entities": [
+      "Recipe Notes"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 1
+    },
+    "overall_score": 1.6,
+    "association_path": "A involves Sunday shopping, while B involves making noodles under work pressure and recording notes on Wednesday. Apart from the broad concepts of 'food' and 'notes,' there is no direct connection in terms of time (Sunday vs. Wednesday/immediate) or events (shopping vs. stress-relief cooking), resulting in an extremely low association."
+  },
+  {
+    "pair_a_id": "time_11",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "Beef Wellington",
+      "Baking techniques",
+      "Fusion of Western cuisine",
+      "Creative plating"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "The professional confidence gained from tackling a high-difficulty dish like Beef Wellington naturally extends to a relentless pursuit of perfection in presentation (plating and composition), reflecting a deepened attention to detail as skills improve."
+  },
+  {
+    "pair_a_id": "behavior_03",
+    "pair_b_id": "multihop_05",
+    "shared_entities": [
+      "2023 Milestone",
+      "Beef Wellington",
+      "Professional confidence"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.8,
+    "association_path": "While both share key entities like 'Beef Wellington' and 'professional confidence,' their focuses differ: the former describes sensory focus (hearing) during cooking, while the latter outlines the macro journey of career growth, resulting in a weaker logical connection."
+  },
+  {
+    "pair_a_id": "time_06",
+    "pair_b_id": "entity_06",
+    "shared_entities": [
+      "Friday night",
+      "Siemens Steam Oven",
+      "Creative plating"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.9,
+    "association_path": "Sharing the 'Friday night' timeframe and the 'Siemens Steam Oven' equipment creates a complete behavioral loop, moving from 'enjoying the cooking process alone (hearing/smell)' to 'sharing the finished dish to gain recognition (vision/social).'"
+  },
+  {
+    "pair_a_id": "time_12",
+    "pair_b_id": "entity_10",
+    "shared_entities": [
+      "Ingredient origin",
+      "Ultimate freshness",
+      "Hand-picked"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.6,
+    "association_path": "Highly complementary: the former focuses on professional analysis of 'ingredient origins' when dining out, while the latter highlights personally going to the market to 'hand-pick' fresh ingredients. Together, they build a complete profile of the user's extreme demand for ingredient sourcing."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "emotion_05",
+    "shared_entities": [
+      "Work stress",
+      "Fresh ingredients",
+      "Emotional connection"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.7,
+    "association_path": "Both involve coping with negative emotions (work stress vs. loneliness) by cooking specific dishes (Wan Za Noodles vs. Twice-Cooked Pork). Although the triggering contexts differ, the core logic remains the same: 'food as a medium for emotional healing.'"
+  },
+  {
+    "pair_a_id": "time_03",
+    "pair_b_id": "time_08",
+    "shared_entities": [
+      "Friday night",
+      "French desserts"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "They share only the 'Friday night' timeframe and 'French desserts' elements, but the contexts are disjointed: the former is a healing moment spent alone, while the latter involves social exchange with a neighbor, lacking direct logical derivation or scene continuity."
+  },
+  {
+    "pair_a_id": "time_05",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "High work stress",
+      "Emotional release",
+      "Emotional connection"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.6,
+    "association_path": "Parallel structure: describes two different 'taste-based stress relief methods' (Boiled Cabbage corresponding to homesickness, Wan Za Noodles corresponding to work stress), jointly confirming the user's behavioral pattern of using cooking to regulate psychological states."
+  },
+  {
+    "pair_a_id": "time_07",
+    "pair_b_id": "emotion_03",
+    "shared_entities": [
+      "Best friend Chen Sisi",
+      "Creative plating",
+      "Xiaohongshu",
+      "Sense of achievement"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Strong causal chain: the former mentions making bento boxes for a best friend and treating her as a taste tester, while the latter details the process of editing photos and posting them on Xiaohongshu for interaction after achieving perfect plating. Together, they form a social loop of 'creation - sharing - feedback.'"
+  },
+  {
+    "pair_a_id": "time_03",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Friday night",
+      "French desserts",
+      "Best friend Chen Sisi",
+      "Xiaohongshu"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.9,
+    "association_path": "Perfect timeline衔接 (continuity): the former describes the process of making desserts on Friday night, while the latter immediately follows with subsequent actions such as photographing, editing, sending the images to a best friend for review, and publishing them, demonstrating extremely high scene coherence."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [
+      "Vitamix Blender",
+      "New-style Sichuan cuisine/Low-oil Sichuan cuisine",
+      "Sauce"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.7,
+    "association_path": "Deep binding of tool and application: the former proposes a theory of injecting 'design thinking' into Sichuan cuisine using a Vitamix, while the latter concretely demonstrates using this tool in a 'low-oil' scenario to solve flavor loss. Theory and practice correspond highly."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "entity_07",
+    "shared_entities": [
+      "Best friend Chen Sisi"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "Both describe food-based social interactions: the former involves a physical exchange between neighbors (beef for bread), while the latter entails emotional and content support between friends (tasting and social media feedback). Together, they construct the protagonist's 'culinary social circle'."
+  },
+  {
+    "pair_a_id": "emotion_04",
+    "pair_b_id": "behavior_02",
+    "shared_entities": [
+      "Slow simmering",
+      "Cookware"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Strong causal and contextual link: The specific act of 'slow-simmering a pot of soup' mentioned in 'emotion_04' highly depends on the meticulous care given to the Le Creuset cast iron pot in 'behavior_02', reflecting a closed loop from emotional need to rigorous execution."
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "behavior_01",
+    "shared_entities": [
+      "Baking",
+      "Craftsmanship"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Mapping macro achievements to micro habits: 'entity_08' represents a milestone achievement in fusing baking with Western cuisine, while the 'Mise en place' (precise weighing) in 'behavior_01' serves as the foundational methodology and organizational guarantee for realizing such high-difficulty fusion techniques."
+  },
+  {
+    "pair_a_id": "time_02",
+    "pair_b_id": "entity_08",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Weak association: The former describes a routine periodic shopping behavior, while the latter is a specific historical technical breakthrough. Unless the purchased ingredients were directly used for that specific challenge, the two share only a loose connection within the broader context of a 'culinary life'."
+  },
+  {
+    "pair_a_id": "time_08",
+    "pair_b_id": "emotion_04",
+    "shared_entities": [
+      "Neighbor Wang Haoran"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.0,
+    "association_path": "Timeline and character connection: These entries describe activities occurring at different times (irregular exchanges vs. Friday evenings), linked weakly through the character 'Neighbor Wang Haoran'. They showcase different slices of the protagonist's life but lack direct causal event linkage."
+  },
+  {
+    "pair_a_id": "time_10",
+    "pair_b_id": "entity_11",
+    "shared_entities": [
+      "Design thinking",
+      "Ingredients"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.6,
+    "association_path": "Consistency of core philosophy: Both perfectly corroborate the protagonist's application of 'design thinking' throughout the entire culinary process—'time_10' represents 'product design' on the production side (cooking as design), while 'entity_11' represents 'user experience analysis' on the consumption/evaluation side (writing reviews like writing reports)."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "High work stress",
+      "Soul-stirring Wan Za noodles",
+      "Plan revisions",
+      "Spicy taste"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "High overlap and logical progression: 'multihop_12' is essentially a detailed review and elevation of 'emotion_01'; the former describes an immediate reaction (making noodles to relieve stress), while the latter describes a complete closed loop (reviewing work after stress relief), resulting in extremely high entity overlap."
+  },
+  {
+    "pair_a_id": "entity_08",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Fusion cuisine",
+      "Recipe notes"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Skill evolution and methodology reuse: 'entity_08' establishes the turning point for 'fusion cuisine' skills, while 'multihop_10' demonstrates the routine application of this skill in daily life (clearing out the fridge) and elevates 'recipe notes' to an asset, reflecting growth from a single breakthrough to systematic management."
+  },
+  {
+    "pair_a_id": "time_11",
+    "pair_b_id": "behavior_05",
+    "shared_entities": [
+      "Recipe notes",
+      "Review/Reflection"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Resonance between mindset and action: The 'professional confidence' built from past successes (Beef Wellington) in 'time_11' drives the rigorous 'product iteration'-style recording of daily experiments (clearing out the fridge) in 'behavior_05', demonstrating how confidence leads to standardized operations."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "behavior_07",
+    "shared_entities": [
+      "Neighbor Wang Haoran",
+      "Best friend Chen Sisi",
+      "Homemade whole wheat bread"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.2,
+    "association_path": "Complete presentation of the social chain: 'entity_03' represents ingredient acquisition and neighborly interaction (input), while 'behavior_07' represents finished product display and interaction with a best friend (output/dissemination). Together, they showcase the protagonist's complete social closed loop from 'exchanging ingredients' to 'creating and sharing culinary content'."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "entity_11",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.25,
+    "association_path": "Both involve dietary preferences and personal expression, but A focuses on emotional release (stress relief) through bold-flavored home cooking, while B emphasizes rational analysis (writing reviews) via high-end, hidden restaurants. The settings and emotional tones differ significantly, resulting in a weak association."
+  },
+  {
+    "pair_a_id": "entity_01",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.25,
+    "association_path": "A discusses the debate between preserving and adapting traditional home-cooked dishes, while B describes innovative experiments using leftover ingredients and documenting the recipes. Together, they construct a complete portrait of the 'home cook,' evolving from upholding tradition (Twice-Cooked Pork) to creating surprises (Fusion cuisine), reflecting deep engagement in food management."
+  },
+  {
+    "pair_a_id": "time_09",
+    "pair_b_id": "behavior_10",
+    "shared_entities": [
+      "Mother Zhang Hui",
+      "Authentic Twice-Cooked Pork",
+      "Low-Oil Sichuan Dish"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Strong causal and complementary relationship. A mentions learning to make 'Authentic Twice-Cooked Pork' from one's mother, while B details the specific techniques (using a Vitamix blender) employed to create the 'Low-Oil Sichuan Dish' (the adapted version mentioned in A) to address flavor loss. Together, they form a complete loop from 'traditional inheritance' to 'modern healthy adaptation'."
+  },
+  {
+    "pair_a_id": "time_07",
+    "pair_b_id": "emotion_10",
+    "shared_entities": [
+      "Best Friend Chen Sisi",
+      "Neighbor Wang Haoran",
+      "Imported Beef",
+      "Whole Wheat Bread"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 3.25,
+    "association_path": "These entries describe interactions between the protagonist and different social contacts (best friend vs. neighbor). A involves active sharing (making bento boxes), while B involves passive exchange (swapping bread). Although they share some contextual entities, they represent parallel social threads lacking direct causal event connections."
+  },
+  {
+    "pair_a_id": "time_05",
+    "pair_b_id": "emotion_09",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.25,
+    "association_path": "A contrast of emotional coping mechanisms. A describes seeking connection through slow-simmered broth (introverted, nostalgic) during moments of 'loneliness/homesickness'; B describes calming down by visiting a Bistro (extroverted, escapist) when feeling 'irritable'. Together, they showcase the protagonist's different dietary healing strategies for various negative emotions."
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Sequential stages of the cooking process. A emphasizes the importance of premium ingredients (free-range chicken and mushrooms sent by father) and equipment (Le Creuset), representing meticulousness at the 'input' stage; B focuses on plating aesthetics after cooking (color composition, tweezers adjustment), representing perfection at the 'output' stage. Together, they reflect the protagonist's high standards throughout the entire cooking workflow."
+  },
+  {
+    "pair_a_id": "time_08",
+    "pair_b_id": "behavior_01",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Correspondence between philosophy and execution. In A, a neighbor asks 'how to make high-protein ingredients taste good,' implying a desire for technical knowledge; B demonstrates the protagonist's rigorous meal prep habits (Mise en place, precise weighing), which serve as the core technical foundation to answer A's question, reflecting professionalism."
+  },
+  {
+    "pair_a_id": "entity_06",
+    "pair_b_id": "multihop_07",
+    "shared_entities": [
+      "Best Friend Chen Sisi",
+      "Exquisite Bento"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "A contrast between solitary living and social feedback. A describes the 'quiet companionship' of cooking alone on a Friday night (self-healing); B describes sharing the prepared bento with a best friend and receiving feedback (social validation). Together, they illustrate the protagonist's journey of value realization from 'self-satisfaction' to 'gaining others' approval'."
+  },
+  {
+    "pair_a_id": "time_09",
+    "pair_b_id": "emotion_10",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.75,
+    "association_path": "Weak association. A focuses on blood ties and culinary inheritance within the core family (parents); B focuses on stranger socialization among neighbors and the exchange of health concepts. Although both involve 'food' and 'emotion,' the social circles and nature of the emotions are entirely different, making it difficult to form a coherent narrative."
+  },
+  {
+    "pair_a_id": "time_04",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "A comparison of kitchen behaviors under work stress. A describes 'emotional cooking' (bold flavors, fast-paced chopping) due to high work pressure; B describes 'efficiency cooking' (multi-tasking) utilizing technological tools (sous-vide machines). Together, they show that when dealing with stress or busyness, the protagonist exhibits both an emotional outlet and a rational management approach."
+  },
+  {
+    "pair_a_id": "emotion_06",
+    "pair_b_id": "behavior_05",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Both involve reflective actions after cooking, but the former focuses on emotional exchange (friendship), while the latter emphasizes rational review (product iteration), resulting in a moderate thematic connection."
+  },
+  {
+    "pair_a_id": "emotion_07",
+    "pair_b_id": "behavior_08",
+    "shared_entities": [
+      "Design Thinking"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "The commonality lies in transferring 'designer thinking' to the kitchen: the former applies it to ingredient experimentation, while the latter uses it for environment maintenance, reflecting a unified behavioral logic."
+  },
+  {
+    "pair_a_id": "behavior_05",
+    "pair_b_id": "multihop_08",
+    "shared_entities": [
+      "Review/Analysis Habits"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "The former is a specific recipe recording behavior, while the latter represents the logic behind forming procurement standards. Although both contain an 'analysis' component, the scenarios differ significantly (inside the kitchen vs. market/restaurant exploration)."
+  },
+  {
+    "pair_a_id": "entity_12",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Recipe Notes",
+      "Ingredient Preparation"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "A complete closed loop is formed: the former defines 'recipe notes' as a core asset, while the latter demonstrates the content production process from procurement to sharing, showing tight logical coherence."
+  },
+  {
+    "pair_a_id": "emotion_05",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Emotional Regulation"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Both use cooking to process emotions, but the former is a warm interaction driven by 'being cared for,' whereas the latter is a cathartic release driven by 'work stress,' resulting in opposite emotional tones."
+  },
+  {
+    "pair_a_id": "time_03",
+    "pair_b_id": "behavior_09",
+    "shared_entities": [
+      "Focus/Ritual Sense"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "The former emphasizes the healing attribute of a specific time period, while the latter highlights the acceptance ritual for specific ingredients (sent by father). Although both evoke a sense of focus, they lack a direct event connection."
+  },
+  {
+    "pair_a_id": "time_08",
+    "pair_b_id": "behavior_12",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.5,
+    "association_path": "The former involves ingredient exchange and socializing among neighbors, while the latter is a chopping behavior serving as personal emotional release; the two have almost no connection in terms of entities or semantics."
+  },
+  {
+    "pair_a_id": "entity_09",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "Exquisite Bento",
+      "Best Friend Chen Sisi"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.5,
+    "association_path": "Strong association: the former establishes the persona of a 'Designer Chef God,' while the latter concretely demonstrates the complete behavioral chain of applying this persona to 'best friend bento' and collecting 'user feedback'."
+  },
+  {
+    "pair_a_id": "time_07",
+    "pair_b_id": "entity_02",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "The former involves socializing with a best friend, while the latter concerns ingredients provided by a father. Although both occur in a cooking context, the interpersonal relationships and core events are entirely independent."
+  },
+  {
+    "pair_a_id": "time_03",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "Exquisite Bento"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Causal association along the timeline: the former involves preparing food on 'Friday night' (though the original text mentions desserts/soup, it can be extended to meal prep), while the latter involves sharing bento on 'Monday morning,' constituting a workflow from weekend preparation to Monday sharing."
+  },
+  {
+    "pair_a_id": "time_06",
+    "pair_b_id": "entity_10",
+    "shared_entities": [
+      "Freshness of ingredients",
+      "Cooking preparation"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "A linear cooking process linking the procurement of fresh ingredients (pair_b) to the creation and sharing of the finished dish (pair_a), though there is a contrast in atmosphere between the bustling wholesale market and the refined social setting."
+  },
+  {
+    "pair_a_id": "entity_12",
+    "pair_b_id": "emotion_05",
+    "shared_entities": [
+      "Leftover/Fresh ingredients",
+      "Home cooking",
+      "Recipe creation"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "A complementary association regarding ingredient sources: pair_b provides fresh core ingredients, while pair_a creatively transforms leftovers, together forming a complete loop for household food management."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "emotion_07",
+    "shared_entities": [
+      "Precision electronic scale",
+      "Experimental spirit",
+      "New-wave/New ingredients"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "A highly consistent association based on the 'geek cooking' philosophy: both emphasize using precision instruments (electronic scales) and scientific methods (design thinking/experimentation) to handle ingredients, pursuing ultimate accuracy."
+  },
+  {
+    "pair_a_id": "emotion_04",
+    "pair_b_id": "multihop_12",
+    "shared_entities": [
+      "Work stress",
+      "Emotional regulation",
+      "Healing through cooking"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.6,
+    "association_path": "A deep emotional logic connection: both describe the process of coping with work stress and achieving emotional release and psychological healing through specific cooking behaviors (slow stewing/making noodles)."
+  },
+  {
+    "pair_a_id": "entity_05",
+    "pair_b_id": "emotion_10",
+    "shared_entities": [
+      "Food exchange",
+      "Interpersonal interaction"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "Weak association: pair_a focuses on stress-relief cooking while alone, whereas pair_b centers on social exchange among neighbors; although both involve food, their motivations and settings are entirely different."
+  },
+  {
+    "pair_a_id": "behavior_10",
+    "pair_b_id": "multihop_09",
+    "shared_entities": [
+      "Vitamix blender",
+      "French desserts",
+      "Application of design thinking"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.8,
+    "association_path": "An intersection of tools and design philosophy: both demonstrate the application of professional design thinking (flavor compensation/color composition) and specific equipment (blender/steam oven) in culinary creation."
+  },
+  {
+    "pair_a_id": "entity_03",
+    "pair_b_id": "entity_10",
+    "shared_entities": [
+      "Ingredient acquisition",
+      "Pursuit of high quality"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "A complementary association within the ingredient supply chain: pair_b describes purchasing vegetables at a wholesale market, while pair_a describes exchanging meat among neighbors, together building a diversified network for acquiring high-quality ingredients."
+  },
+  {
+    "pair_a_id": "time_01",
+    "pair_b_id": "entity_06",
+    "shared_entities": [
+      "Wednesday/Friday timeline",
+      "Living alone",
+      "Cooking habits"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 5
+    },
+    "overall_score": 3.8,
+    "association_path": "An association linking time sequences and life rhythms: respectively describing fixed cooking rituals during the week (clearing out the fridge) and on weekends (healing moments), jointly outlining the weekly life map of someone living alone."
+  },
+  {
+    "pair_a_id": "time_09",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "New-wave Sichuan cuisine",
+      "Cooking techniques",
+      "Time management"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "A loose association between cooking scenarios: pair_a emphasizes the inheritance of family emotions (twice-cooked pork), while pair_b focuses on modern, efficient techniques (sous-vide); they are connected only under the broad theme of 'making Sichuan dishes'."
+  },
+  {
+    "pair_a_id": "emotion_09",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "Pursuit of aesthetics",
+      "Ritual of dining"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.6,
+    "association_path": "An aesthetic resonance between consumption and production: pair_b represents the ultimate process of plating creation, while pair_a involves the deep tasting and evaluation of the finished dish, forming a potential 'creation-appreciation' loop."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "emotion_11",
+    "shared_entities": [
+      "Cooking as stress relief",
+      "Creative impulse"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Both describe using cooking (making noodles vs. creating fusion dishes) to cope with emotions or spark creativity. Although the specific contexts differ (stress relief vs. turning waste into treasure), they are highly related in their core semantic meaning of 'the kitchen as an outlet for emotion and creativity'."
+  },
+  {
+    "pair_a_id": "entity_02",
+    "pair_b_id": "behavior_06",
+    "shared_entities": [
+      "Professional cookware",
+      "Cooking process"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "The former emphasizes an emotional attachment to specific ingredients and top-tier cookware, while the latter focuses on modern cooking techniques and efficiency management. Although both belong to advanced kitchen behaviors, their focuses differ ('emotion/utensils' vs. 'technique/process'), resulting in a moderate direct correlation."
+  },
+  {
+    "pair_a_id": "entity_11",
+    "pair_b_id": "multihop_01",
+    "shared_entities": [
+      "Father Lin Jianguo",
+      "Fresh free-range chicken"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Strong entity overlap. 'Father Lin Jianguo' and 'fresh free-range chicken' in Pair_b directly continue the family ingredient background implied but not explicitly stated in Pair_a (Correction: Pair_a is actually a restaurant review, while Pair_b is about home cooking. Re-evaluation: There is no direct entity overlap; Pair_a discusses visiting a restaurant and writing a review, while Pair_b describes making soup with a chicken sent by one's father. The previous extraction of shared_entities was incorrect. Corrected logic: While there is no direct entity overlap, both involve a 'deep focus on food' (one focusing on origin and writing a detailed review, the other on transforming ingredients into emotional connection). The association score should be lowered."
+  },
+  {
+    "pair_a_id": "entity_11",
+    "pair_b_id": "multihop_01",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Pair_a focuses on external dining experiences and professional critiques, while Pair_b centers on handling ingredients at home and emotional attachment. Although both reflect a serious attitude toward food, the settings (dining out vs. home cooking) and subjects (influencer spots/Bistros vs. chicken sent by father) are completely different, with no direct entity or plot connection."
+  },
+  {
+    "pair_a_id": "time_09",
+    "pair_b_id": "behavior_04",
+    "shared_entities": [
+      "Post-cooking activities"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Pair_a describes family interaction during the cooking process (via video call), while Pair_b depicts the aesthetics of plating after the dish is ready. These occur at different stages of the cooking workflow, and their themes (family bonding vs. aesthetics) differ significantly, resulting in a weak association."
+  },
+  {
+    "pair_a_id": "emotion_09",
+    "pair_b_id": "behavior_01",
+    "shared_entities": [
+      "Sense of order",
+      "Sense of control"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Pair_a calms irritability by selecting an environment and savoring美食 (fine dining), while Pair_b gains a sense of order through a rigorous prep process (Mise en place). Both utilize food-related behaviors to regulate psychological states, but the specific methods differ (dining-out experience vs. internal kitchen preparation)."
+  },
+  {
+    "pair_a_id": "behavior_12",
+    "pair_b_id": "multihop_02",
+    "shared_entities": [
+      "Plan revision",
+      "Soul-stirring Wan Za Noodles",
+      "Chopping rhythm",
+      "Stress relief"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.9,
+    "association_path": "Extremely strong association. Pair_b is essentially a complete retelling and extension of Pair_a's plot, explicitly including all key entities from Pair_a (source of anxiety, food, actions, purpose) and adding the subsequent情节 of taking notes, forming a direct causal chain."
+  },
+  {
+    "pair_a_id": "behavior_02",
+    "pair_b_id": "multihop_02",
+    "shared_entities": [],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Pair_a focuses on maintaining specific cookware to prepare a chicken sent by one's father, while Pair_b centers on making Wan Za Noodles to relieve work-related stress. The two share no common ground in terms of characters, ingredients, emotions, or actions, representing entirely independent events."
+  },
+  {
+    "pair_a_id": "time_08",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Ingredient sourcing",
+      "Community sharing"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Both involve 'acquiring high-quality ingredients' and 'social/community feedback' (neighborly exchange vs. sharing on Xiaohongshu). Although the specific individuals and platforms differ, there is a semantic resonance in the abstract concept of 'food as social currency'."
+  },
+  {
+    "pair_a_id": "time_11",
+    "pair_b_id": "multihop_06",
+    "shared_entities": [
+      "Skill growth",
+      "Content creation"
+    ],
+    "scores": {
+      "entity_overlap": 0,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "Pair_a reviews personal skill milestones to build confidence, while Pair_b describes the closed loop of content production from ingredient selection to sharing. Both reflect the protagonist's professional pursuit and sense of achievement in the culinary field, but one focuses on internal psychological construction while the other on external content output."
+  },
+  {
+    "pair_a_id": "behavior_07",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Wednesday night",
+      "Recipe notes",
+      "Xiaohongshu/Community"
+    ],
+    "scores": {
+      "entity_overlap": 3,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 4.0,
+    "association_path": "Highly relevant. Pair_b details the process of creating fusion dishes with leftover ingredients on 'Wednesday night' and recording 'recipe notes,' which complements the Xiaohongshu posting and image review workflow mentioned in Pair_a. Pair_b provides the specific content source for the actions in Pair_a (i.e., Wednesday's experimental notes), forming a complete before-and-after sequence in content production."
+  },
+  {
+    "pair_a_id": "time_08",
+    "pair_b_id": "multihop_10",
+    "shared_entities": [
+      "Ingredients"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 4,
+      "association_reasonability": 4,
+      "conversation_coherence": 4
+    },
+    "overall_score": 3.5,
+    "association_path": "Naturally transitions from 'exchanging ingredients with neighbors' to 'conducting culinary experiments with leftover ingredients.' Both revolve around the acquisition and creative utilization of ingredients, reflecting a shared focus on the value of food."
+  },
+  {
+    "pair_a_id": "time_12",
+    "pair_b_id": "emotion_03",
+    "shared_entities": [
+      "Food sharing",
+      "Community interaction"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.0,
+    "association_path": "From 'writing reviews after dining out' to 'posting homemade dishes on Xiaohongshu,' this forms a complete behavioral loop for food enthusiasts: whether tasting or cooking, the ultimate goal is gaining community recognition through content sharing."
+  },
+  {
+    "pair_a_id": "time_04",
+    "pair_b_id": "entity_10",
+    "shared_entities": [
+      "Ingredients",
+      "Cooking"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.8,
+    "association_path": "The former involves immediate cooking to relieve stress under pressure, while the latter represents an ultimate pursuit of ingredient origins on weekends. Although both involve food, one is the 'result' of emotional release, and the other is the 'cause' of a life ritual; thus, there are significant differences in time, setting, and motivation."
+  },
+  {
+    "pair_a_id": "entity_04",
+    "pair_b_id": "entity_05",
+    "shared_entities": [
+      "Soul-stirring Wan Za noodles",
+      "Chopping rhythm",
+      "Work stress",
+      "Rejecting takeout"
+    ],
+    "scores": {
+      "entity_overlap": 5,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 5.0,
+    "association_path": "Highly overlapping. Both describe the exact same scenario: under high work stress, personally preparing heavy-flavored Wan Za noodles (emphasizing chopping rhythm and spiciness) to reject takeout and relieve stress. The only difference lies in the focus (the former emphasizes tools, while the latter emphasizes psychology)."
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "emotion_05",
+    "shared_entities": [
+      "Cooking",
+      "Emotions"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "Both are emotional responses triggered by cooking, but in opposite directions: the former is self-healing ('negative stress -> spicy relief'), while the latter is emotional transmission ('positive care -> warm cooking'). They can serve as contrasting cases, but their direct coherence is weak."
+  },
+  {
+    "pair_a_id": "behavior_10",
+    "pair_b_id": "behavior_11",
+    "shared_entities": [
+      "Cooking behavior"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.6,
+    "association_path": "The former focuses on the micro-level 'sauce-making technique,' while the latter addresses the macro-level 'social feedback on bento boxes.' Although both involve cooking behaviors, they lack direct logical progression or situational connection, representing different slices of the same theme."
+  },
+  {
+    "pair_a_id": "behavior_02",
+    "pair_b_id": "multihop_11",
+    "shared_entities": [
+      "Le Creuset cast iron pot",
+      "Ingredients sent by father",
+      "Best friend Chen Sisi"
+    ],
+    "scores": {
+      "entity_overlap": 4,
+      "semantic_relevance": 5,
+      "association_reasonability": 5,
+      "conversation_coherence": 5
+    },
+    "overall_score": 4.8,
+    "association_path": "Extremely strong narrative coherence. The former describes the pre-processing of the cookware and the free-range chicken sent by the father (seasoning the pot), while the latter outlines the acceptance criteria for mushrooms sent by the father and their final use (making a bento for Sisi). Together, they construct a complete storyline: 'carefully selected ingredients + top-tier cookware -> treating friends.'"
+  },
+  {
+    "pair_a_id": "emotion_01",
+    "pair_b_id": "multihop_03",
+    "shared_entities": [
+      "Neighbor Wang Haoran",
+      "Imported beef"
+    ],
+    "scores": {
+      "entity_overlap": 2,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 2.0,
+    "association_path": "Weak association. The former is a personal stress release while alone (making noodles), while the latter is a neighborhood social interaction involving ingredient trading (beef for bread). Apart from a possible implicit concept of 'high protein,' there is no direct connection in setting, character interaction, or emotional tone."
+  },
+  {
+    "pair_a_id": "emotion_12",
+    "pair_b_id": "multihop_11",
+    "shared_entities": [
+      "Ingredients"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 2,
+      "association_reasonability": 2,
+      "conversation_coherence": 2
+    },
+    "overall_score": 1.8,
+    "association_path": "Almost no association. The former recalls confidence brought by career highlights, while the latter involves strict daily control over ingredient quality. The two lack intersection in terms of time span, event nature, and emotional dimensions."
+  },
+  {
+    "pair_a_id": "time_11",
+    "pair_b_id": "emotion_01",
+    "shared_entities": [
+      "Confidence",
+      "Stress"
+    ],
+    "scores": {
+      "entity_overlap": 1,
+      "semantic_relevance": 3,
+      "association_reasonability": 3,
+      "conversation_coherence": 3
+    },
+    "overall_score": 2.5,
+    "association_path": "A contrast of emotional states. The former represents 'professional confidence' gained from reflecting on past successes, while the latter depicts 'anxious stress' arising from workplace setbacks. These can serve as opposing portrayals of a character's psychological state, but they lack a direct causal or sequential relationship at the event level."
+  }
+]

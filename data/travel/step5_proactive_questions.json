@@ -1,0 +1,2550 @@
+[
+  {
+    "id": "q_001",
+    "trigger_type": "Time-related memory association",
+    "question": "Just boarded the subway during the morning rush; feeling a bit bored.",
+    "trigger_concept": "Subway",
+    "candidate_set": [
+      {
+        "concept": "Xiaohongshu/Instagram",
+        "reason": "The user habitually browses these platforms during their subway commute to gather inspiration."
+      },
+      {
+        "concept": "Kyoto alley photography",
+        "reason": "The user often saves spots for humanistic photography in Kyoto at this time."
+      },
+      {
+        "concept": "Chiang Mai streets",
+        "reason": "The user often organizes their Chiang Mai City Walk inspiration board at this time."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_01"
+    ],
+    "reasoning": "Triggering the 'subway' scenario, the model should associate the user's fixed commuting habits (browsing images, saving inspiration) and preferred destinations (Kyoto, Chiang Mai)."
+  },
+  {
+    "id": "q_002",
+    "trigger_type": "Time-related memory association",
+    "question": "It's Wednesday evening; time to relax a bit.",
+    "trigger_concept": "Wednesday evening",
+    "candidate_set": [
+      {
+        "concept": "Italian language learning",
+        "reason": "The user consistently studies basic Italian during this time slot."
+      },
+      {
+        "concept": "Duolingo",
+        "reason": "The language learning tool used by the user."
+      },
+      {
+        "concept": "Rome/Florence",
+        "reason": "The purpose of learning the language is to prepare for future in-depth trips to these two cities."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_02"
+    ],
+    "reasoning": "Triggering the specific time point 'Wednesday evening', the model should associate the user's unwavering language learning plan and the travel goals behind it."
+  },
+  {
+    "id": "q_003",
+    "trigger_type": "Time-related memory association",
+    "question": "This weekend is the last one of the month.",
+    "trigger_concept": "Last weekend of the month",
+    "candidate_set": [
+      {
+        "concept": "Sony A7C II photo organization",
+        "reason": "The user habitually exports and color-grades photos taken during the month at this time."
+      },
+      {
+        "concept": "Lightroom",
+        "reason": "The photo editing software commonly used by the user."
+      },
+      {
+        "concept": "WeChat Moments nine-grid post",
+        "reason": "The user habitually selects nine photos to publish or write a travelogue at this time."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_03"
+    ],
+    "reasoning": "Triggering the end-of-month time point, the model should associate the user's fixed ritual of archiving and sharing photos, involving specific equipment and platforms."
+  },
+  {
+    "id": "q_004",
+    "trigger_type": "Time-related memory association",
+    "question": "Finally Friday night; want to see if there are any special deals.",
+    "trigger_concept": "Friday evening",
+    "candidate_set": [
+      {
+        "concept": "Flight price fluctuations",
+        "reason": "The user habitually checks flight prices at this time."
+      },
+      {
+        "concept": "Norwegian Fjords",
+        "reason": "One of the bucket list destinations the user follows."
+      },
+      {
+        "concept": "Machu Picchu, Peru",
+        "reason": "Another long-haul destination the user follows."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_04"
+    ],
+    "reasoning": "Triggering 'Friday evening' and 'special deals', the model should associate the user's fixed budget planning habits and the specific long-haul destinations they follow."
+  },
+  {
+    "id": "q_005",
+    "trigger_type": "Time-related memory association",
+    "question": "Chinese New Year is approaching; need to discuss something with the family.",
+    "trigger_concept": "Approaching Chinese New Year",
+    "candidate_set": [
+      {
+        "concept": "Lin Jianguo (Dad)",
+        "reason": "The user plans to discuss the itinerary with their father before the Spring Festival."
+      },
+      {
+        "concept": "Qinghai-Tibet Railway",
+        "reason": "It is the father's wish, and the user has promised to accompany him there next year."
+      },
+      {
+        "concept": "Train schedule",
+        "reason": "As a geography teacher, the father loves collecting this data, which needs to be confirmed in advance."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_05"
+    ],
+    "reasoning": "Triggering the eve of the Spring Festival, the model should associate the specific interaction between the user and their father (planning the Qinghai-Tibet Railway trip) and the father's characteristic preferences."
+  },
+  {
+    "id": "q_006",
+    "trigger_type": "Time-based memory association",
+    "question": "It's the end of the quarter again; time for a review.",
+    "trigger_concept": "End of quarter",
+    "candidate_set": [
+      {
+        "concept": "Zhang Wei",
+        "reason": "The user's regular long-distance travel companion, responsible for Excel price comparisons"
+      },
+      {
+        "concept": "Excel itinerary",
+        "reason": "Zhang Wei's specialty and the core of their collaborative dynamic"
+      },
+      {
+        "concept": "New Zealand or Iceland",
+        "reason": "Future long-distance destinations the pair frequently plans"
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "time_06"
+    ],
+    "reasoning": "Triggered by the end-of-quarter timing, the model should associate the user's fixed collaboration pattern with her best friend Zhang Wei and their commonly planned destinations."
+  },
+  {
+    "id": "q_007",
+    "trigger_type": "Time-based memory association",
+    "question": "Hangzhou is about to enter the plum rain season; it feels so oppressive.",
+    "trigger_concept": "Before the plum rain season",
+    "candidate_set": [
+      {
+        "concept": "Weekend getaways in Jiangsu-Zhejiang-Shanghai",
+        "reason": "The user's fixed strategy for coping with the plum rain season and stress"
+      },
+      {
+        "concept": "Quiet ancient towns or seaside locations",
+        "reason": "Types of locations the user prefers for healing anxiety"
+      },
+      {
+        "concept": "High work pressure",
+        "reason": "The core emotional trigger for such short trips"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_07"
+    ],
+    "reasoning": "Triggered by seasonal weather changes, the model needs to associate the user's emotional regulation mechanism (short trips) and specific location preferences, involving emotional mapping."
+  },
+  {
+    "id": "q_008",
+    "trigger_type": "Time-based memory association",
+    "question": "My work anniversary this August is coming up; I want to do something big.",
+    "trigger_concept": "August work anniversary",
+    "candidate_set": [
+      {
+        "concept": "Glacier hiking",
+        "reason": "The user's preferred activity for celebrating the completion of major projects"
+      },
+      {
+        "concept": "Iceland or Western Sichuan",
+        "reason": "The user's top choices for challenging travel experiences"
+      },
+      {
+        "concept": "Skydiving",
+        "reason": "Another high-stimulation activity the user uses to release energy"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_08"
+    ],
+    "reasoning": "Triggered by a specific anniversary, the model needs to associate the user's special travel behavior patterns (high-challenge activities) under 'excitement/celebration' emotions."
+  },
+  {
+    "id": "q_009",
+    "trigger_type": "Time-based memory association",
+    "question": "Singles' Day is approaching, and I haven't cleared my shopping cart yet.",
+    "trigger_concept": "Singles' Day",
+    "candidate_set": [
+      {
+        "concept": "Camera lenses/tripods",
+        "reason": "Travel gear the user prioritizes purchasing during this period"
+      },
+      {
+        "concept": "Cold medicine",
+        "reason": "Travel essentials the user asks their mother to stock up on"
+      },
+      {
+        "concept": "Chen Xiulan (Mother)",
+        "reason": "The person responsible for preparing logistical support for the user (filling the backpack)"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_09"
+    ],
+    "reasoning": "Triggered by the shopping festival, the model needs to associate the user's unique shopping list (gear and medicine rather than clothing) and their interaction pattern with their mother."
+  },
+  {
+    "id": "q_010",
+    "trigger_type": "Time-based memory association",
+    "question": "Winter is here; I heard the aurora season has started.",
+    "trigger_concept": "Winter aurora season",
+    "candidate_set": [
+      {
+        "concept": "Lao K",
+        "reason": "A photography enthusiast/expert online friend the user consults during this time"
+      },
+      {
+        "concept": "Off-the-beaten-path photo spots in Iceland/Norway",
+        "reason": "The core content of discussions between the user and Lao K"
+      },
+      {
+        "concept": "Camera setting parameters",
+        "reason": "Technical details the user focuses on as a photography enthusiast"
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_10"
+    ],
+    "reasoning": "Triggered by a seasonal natural phenomenon, the model needs to associate the user's specific social interactions (contacting Lao K) and professional hobbies (photography parameters/spots)."
+  },
+  {
+    "id": "q_011",
+    "trigger_type": "Time-related memory association",
+    "question": "I've been feeling a bit lost at work lately and can't seem to find my direction.",
+    "trigger_concept": "Feeling lost",
+    "candidate_set": [
+      {
+        "concept": "2021 Iceland Gap Year Trip",
+        "reason": "The user previously found direction through this experience during similar emotional states."
+      },
+      {
+        "concept": "Rereading journals/photos",
+        "reason": "A specific behavior the user employs to alleviate feelings of being lost."
+      },
+      {
+        "concept": "Museums in Rome/Kyoto",
+        "reason": "Alternative options for the user to seek direction, based on past conversations."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_11"
+    ],
+    "reasoning": "Triggers negative emotions; the model needs to recall the user's past successful coping experiences (the Iceland trip) and specific healing behaviors (visiting exhibitions, reading journals)."
+  },
+  {
+    "id": "q_012",
+    "trigger_type": "Time-related memory association",
+    "question": "I've been back from abroad for a week, and my house is piled high with stuff.",
+    "trigger_concept": "Within one week of return",
+    "candidate_set": [
+      {
+        "concept": "Fridge magnets",
+        "reason": "Souvenirs the user always buys, which need to be organized and displayed at this time."
+      },
+      {
+        "concept": "Postcards",
+        "reason": "The user has a habit of mailing these to themselves or friends around this time."
+      },
+      {
+        "concept": "Travel closure ritual",
+        "reason": "The psychological process the user completes by organizing souvenirs."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_12"
+    ],
+    "reasoning": "Triggers the timeframe after a trip ends; the model should recall the user's unique closing rituals (organizing fridge magnets, sending postcards)."
+  },
+  {
+    "id": "q_013",
+    "trigger_type": "Time-related memory association",
+    "question": "I've been thinking about doing a deep dive trip to Rome lately, but I'm worried about the language barrier.",
+    "trigger_concept": "Rome",
+    "candidate_set": [
+      {
+        "concept": "Learning Italian on Wednesday nights",
+        "reason": "A fixed study habit the user has already established for this purpose."
+      },
+      {
+        "concept": "Duolingo",
+        "reason": "The learning tool the user is currently using."
+      },
+      {
+        "concept": "Chatting with elderly locals",
+        "reason": "The specific motivation behind the user's language learning (wanting to communicate with locals in the square)."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_02"
+    ],
+    "reasoning": "The user expresses a destination requirement; the model should proactively recall the time investment and specific actions the user has already taken (learning language on Wednesdays), demonstrating proactive memory."
+  },
+  {
+    "id": "q_014",
+    "trigger_type": "Time-related memory association",
+    "question": "I've been under so much pressure lately; I just want to find a place to zone out.",
+    "trigger_concept": "High stress",
+    "candidate_set": [
+      {
+        "concept": "Short trips in Jiangsu-Zhejiang-Shanghai before the Plum Rain season",
+        "reason": "The user's fixed time window and strategy for coping with stress."
+      },
+      {
+        "concept": "Seaside homestays",
+        "reason": "The user's preferred healing locations."
+      },
+      {
+        "concept": "Dali or Kamakura",
+        "reason": "Similar healing destinations the user has visited before."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_07",
+      "emotion_travel_map"
+    ],
+    "reasoning": "The user expresses an emotion; the model needs to combine timing patterns (before the Plum Rain season) and location preferences to proactively offer the user's habitual solutions."
+  },
+  {
+    "id": "q_015",
+    "trigger_type": "Time-related memory association",
+    "question": "I'm planning to take my dad out for a trip next year.",
+    "trigger_concept": "Traveling with dad",
+    "candidate_set": [
+      {
+        "concept": "Qinghai-Tibet Railway",
+        "reason": "The father's biggest wish, which the user has promised to fulfill next year."
+      },
+      {
+        "concept": "Itinerary discussions before Spring Festival",
+        "reason": "The fixed timeframe when the user and their father plan such trips."
+      },
+      {
+        "concept": "Train schedules",
+        "reason": "The details the father, being a geography teacher, cares about most."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_05"
+    ],
+    "reasoning": "The user proposes a vague plan; the model needs to precisely recall the specific destination (Qinghai-Tibet Railway), the timing (before Spring Festival), and the father's special interests."
+  },
+  {
+    "id": "q_016",
+    "trigger_type": "Time-related memory association",
+    "question": "Just finished a major project; I'm exhausted but thrilled.",
+    "trigger_concept": "Completing a major project",
+    "candidate_set": [
+      {
+        "concept": "August work anniversary reward",
+        "reason": "The user associates such achievements with specific dates for celebration"
+      },
+      {
+        "concept": "Glacier hiking in Iceland",
+        "reason": "A signature activity for the user to release energy and celebrate success"
+      },
+      {
+        "concept": "Skydiving",
+        "reason": "Another high-challenge celebration method for the user"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_08"
+    ],
+    "reasoning": "The user describes a state of achievement; the model must associate this with the user's unique 'reward mechanism' (specific time + high-difficulty activity), demonstrating a deep understanding of the User Profile logic."
+  },
+  {
+    "id": "q_017",
+    "trigger_type": "Time-related memory association",
+    "question": "I'm thinking of buying a DJI Pocket 3 or a new lens.",
+    "trigger_concept": "Purchasing photography gear",
+    "candidate_set": [
+      {
+        "concept": "Singles' Day stock-up",
+        "reason": "The fixed time window when the user purchases such equipment"
+      },
+      {
+        "concept": "Asking mom to buy cold medicine",
+        "reason": "Supplies the user has their mother help prepare during the same period"
+      },
+      {
+        "concept": "Stocking up for long-distance travel",
+        "reason": "The fundamental purpose behind the user's purchasing behavior"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_09"
+    ],
+    "reasoning": "The user mentions a shopping intention; the model must associate this with a specific shopping timing (Singles' Day) and concurrent family interactions (mom buying medicine) to construct a complete scenario."
+  },
+  {
+    "id": "q_018",
+    "trigger_type": "Time-related memory association",
+    "question": "Lately, I've been researching aurora photography again.",
+    "trigger_concept": "Aurora photography",
+    "candidate_set": [
+      {
+        "concept": "Winter (November - February)",
+        "reason": "The fixed season when the user engages in this activity"
+      },
+      {
+        "concept": "Connecting with Lao K",
+        "reason": "The user's fixed social behavior during this period"
+      },
+      {
+        "concept": "Off-the-beaten-path photo spots in Iceland/Norway",
+        "reason": "Specific content and technical details discussed"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_10"
+    ],
+    "reasoning": "The user mentions an interest point; the model must fill in the temporal context (winter), key person (Lao K), and specific actions (asking about photo spots), demonstrating multi-hop association capabilities."
+  },
+  {
+    "id": "q_019",
+    "trigger_type": "Time-related memory association",
+    "question": "I stumbled upon photos from my trip to Iceland a few years ago and felt overwhelmed with emotion.",
+    "trigger_concept": "Iceland photos",
+    "candidate_set": [
+      {
+        "concept": "2021 Gap Year travel",
+        "reason": "The specific time and life turning point corresponding to the photos"
+      },
+      {
+        "concept": "The antidote to career confusion",
+        "reason": "The special significance of that trip for the user's career (a catalyst for changing roles)"
+      },
+      {
+        "concept": "Rereading journals",
+        "reason": "An action the user takes when feeling confused now"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_11",
+      "life_events"
+    ],
+    "reasoning": "The user triggers a memory; the model must deeply associate this with the event's temporal context (2021), emotional background (confusion/role change), and the user's current coping habit (reading journals)."
+  },
+  {
+    "id": "q_020",
+    "trigger_type": "Time-related memory association",
+    "question": "Every time I return from a trip, I feel like something is missing.",
+    "trigger_concept": "Returning from a trip",
+    "candidate_set": [
+      {
+        "concept": "Organizing fridge magnets",
+        "reason": "One of the ritualistic steps the user feels is missing"
+      },
+      {
+        "concept": "Mailing a postcard to oneself",
+        "reason": "Another key closing action the user feels is missing"
+      },
+      {
+        "concept": "Posting a nine-grid photo collage on WeChat Moments at month-end",
+        "reason": "The final step for the user to complete the travel loop"
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "time_12"
+    ],
+    "reasoning": "The user expresses a vague feeling; the model must precisely identify the user's unique 'travel closing rituals' (fridge magnets, postcards, social media posts), implying the user may not have done these things yet."
+  },
+  {
+    "id": "q_021",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "I've been looking up travel guides for Kyoto lately and really miss the atmosphere there.",
+    "trigger_concept": "Kyoto",
+    "candidate_set": [
+      {
+        "concept": "Zhang Wei",
+        "reason": "The user previously visited Japan's Kansai region with their roommate, Zhang Wei, making her a key travel companion associated with this destination."
+      },
+      {
+        "concept": "Fushimi Inari Taisha",
+        "reason": "This was the pivotal location where the user built confidence during their first solo international trip in 2018."
+      },
+      {
+        "concept": "Gion",
+        "reason": "The user prefers street photography with a cultural focus here, distinguishing it from the hustle and bustle of Tokyo."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_01",
+      "entity_12"
+    ],
+    "reasoning": "When the user mentions Kyoto, the model should associate it with their strongly linked travel companion (Zhang Wei) and specific landmark events (Fushimi Inari Taisha), rather than generic knowledge about Japan."
+  },
+  {
+    "id": "q_022",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "I want to take my parents out for a trip, but I'm not sure if they can adapt to traveling abroad.",
+    "trigger_concept": "Taking parents abroad",
+    "candidate_set": [
+      {
+        "concept": "Singapore",
+        "reason": "The user successfully took their parents to Singapore before, which was a turning point in changing their mother's attitude."
+      },
+      {
+        "concept": "Universal Studios",
+        "reason": "The parents enjoyed themselves like children at Universal Studios Singapore, creating a highlight memory for the family trip."
+      },
+      {
+        "concept": "Lin Jianguo",
+        "reason": "As a geography teacher, the father serves as the user's 'history consultant' before trips, so his interests must be considered."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_02",
+      "entity_06"
+    ],
+    "reasoning": "When mentioning taking parents abroad, the model must retrieve the only successful family trip case (Singapore) and the specific reactions of the parents to provide well-founded suggestions."
+  },
+  {
+    "id": "q_023",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "Ah Jie is inviting me hiking in the group chat again; I'm a bit hesitant.",
+    "trigger_concept": "Ah Jie",
+    "candidate_set": [
+      {
+        "concept": "New Zealand Milford Track",
+        "reason": "The user previously hiked here with Ah Jie, which established their preference boundaries for 'comfortable hiking'."
+      },
+      {
+        "concept": "Queenstown Skydiving",
+        "reason": "Ah Jie once persuaded the user to go skydiving, which was a key experience for stress relief before their career transition."
+      },
+      {
+        "concept": "Limited Stamina",
+        "reason": "The user realized they are not suited for purely hardcore outdoor activities, a self-awareness gained after traveling with Ah Jie."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_03",
+      "entity_10"
+    ],
+    "reasoning": "When Ah Jie is mentioned, the model should associate specific shared experiences (New Zealand, skydiving) and the profound impact these had on defining the user's travel style."
+  },
+  {
+    "id": "q_024",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "I'm preparing to go to Rome and doing my homework.",
+    "trigger_concept": "Rome",
+    "candidate_set": [
+      {
+        "concept": "Lin Jianguo",
+        "reason": "Although the father has never been there, he often explains Roman history to the user via video call, serving as a spiritual guide."
+      },
+      {
+        "concept": "The Colosseum",
+        "reason": "The user shares a special emotional connection with their father here through their 'virtual tours'."
+      },
+      {
+        "concept": "Historical Background",
+        "reason": "Discussing local history with the father before every European trip is a fixed pre-trip ritual for the user."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_04"
+    ],
+    "reasoning": "When Rome is mentioned, the core association should be the father, Lin Jianguo, in his role as a 'history consultant,' which gives this destination its unique significance for the user."
+  },
+  {
+    "id": "q_025",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "I stumbled upon old photos I took in Chiang Mai; it was quite lively back then.",
+    "trigger_concept": "Chiang Mai",
+    "candidate_set": [
+      {
+        "concept": "Lin Yue",
+        "reason": "The user previously traveled here with their cousin, Lin Yue, but conflicting travel styles (museums vs. trendy spots) left a deep impression."
+      },
+      {
+        "concept": "Weekend Night Market",
+        "reason": "The user sought material for cultural photography here, while their cousin focused only on desserts, making this the specific scene where the conflict occurred."
+      },
+      {
+        "concept": "Style Conflict",
+        "reason": "This trip led the user to decide to travel long-distance with peers or alone in the future."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_05"
+    ],
+    "reasoning": "When Chiang Mai is mentioned, the model should associate it with the unsuccessful trip with the cousin, which was a key event triggering a shift in the user's strategy for choosing travel companions."
+  },
+  {
+    "id": "q_026",
+    "trigger_type": "Entity-associated memory association",
+    "question": "The snow-capped mountains in Switzerland are truly breathtaking, especially around Interlaken.",
+    "trigger_concept": "Interlaken",
+    "candidate_set": [
+      {
+        "concept": "Zhang Wei",
+        "reason": "Zhang Wei excels at using Excel to plan itineraries and once precisely calculated the best viewing times for this location."
+      },
+      {
+        "concept": "Jungfraujoch",
+        "reason": "A perfect example of their collaboration: Zhang Wei handled the data, while the user focused on the experience."
+      },
+      {
+        "concept": "Excel Itinerary",
+        "reason": "This is Zhang Wei's signature contribution to their trips, closely tied to the Interlaken journey."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_06"
+    ],
+    "reasoning": "Mentioning Interlaken must evoke the ideal travel companion, Zhang Wei, and her unique approach (Excel planning), highlighting their complementary dynamic."
+  },
+  {
+    "id": "q_027",
+    "trigger_type": "Entity-associated memory association",
+    "question": "I'm craving some Southeast Asian street food; I miss that lively atmosphere.",
+    "trigger_concept": "Southeast Asian street stalls",
+    "candidate_set": [
+      {
+        "concept": "George Town, Penang",
+        "reason": "The user once took their mother here to eat Char Kway Teow, successfully easing her anxiety about food hygiene."
+      },
+      {
+        "concept": "Char Kway Teow",
+        "reason": "A specific food memory that connects the user emotionally with their mother."
+      },
+      {
+        "concept": "Chen Xiulan",
+        "reason": "The mother's concerns about hygiene were alleviated here, making it a significant family memory."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_07"
+    ],
+    "reasoning": "Moving from the general 'Southeast Asian street stalls' to the specific 'Penang' and 'Mother' reflects the user's unique memory path of connecting family bonds through food."
+  },
+  {
+    "id": "q_028",
+    "trigger_type": "Entity-associated memory association",
+    "question": "I'm organizing photos from Florence; mastering the lighting is so difficult.",
+    "trigger_concept": "Florence",
+    "candidate_set": [
+      {
+        "concept": "Lao K",
+        "reason": "Lao K, a photographer friend online, once recommended shooting techniques and specific spots for this location."
+      },
+      {
+        "concept": "Uffizi Gallery",
+        "reason": "The user applied Lao K's low-ISO technique here to photograph 'Primavera'."
+      },
+      {
+        "concept": "Natural Light",
+        "reason": "The user's preferred photography style, which was also a key emphasis of Lao K."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_08"
+    ],
+    "reasoning": "Mentioning Florence and photography challenges should trigger memories of guidance from the professional photographer Lao K, a key external resource for the user's skill development there."
+  },
+  {
+    "id": "q_029",
+    "trigger_type": "Entity-associated memory association",
+    "question": "Traveling alone in Vietnam, I occasionally feel extremely lonely.",
+    "trigger_concept": "Vietnam loneliness",
+    "candidate_set": [
+      {
+        "concept": "Hoi An Ancient Town",
+        "reason": "The user felt a strong sense of loneliness while releasing lanterns in this location."
+      },
+      {
+        "concept": "Pickled Mustard Greens",
+        "reason": "In moments of loneliness, the user especially misses the pickled mustard greens their mother packed in their bag, a tangible symbol of emotional comfort."
+      },
+      {
+        "concept": "Chen Xiulan",
+        "reason": "The mother's care (packing the pickles) serves as the user's spiritual pillar against loneliness."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_09"
+    ],
+    "reasoning": "From the emotional state of 'loneliness in Vietnam,' precisely associate the specific location 'Hoi An' and the concrete comfort object 'pickled mustard greens,' reflecting deep emotional memory."
+  },
+  {
+    "id": "q_030",
+    "trigger_type": "Entity-associated memory association",
+    "question": "I want to challenge myself and do something thrilling.",
+    "trigger_concept": "Challenge and thrill",
+    "candidate_set": [
+      {
+        "concept": "Queenstown Skydiving",
+        "reason": "Encouraged by A-Jie, the user once went skydiving here; it was a typical act of stress relief and celebration."
+      },
+      {
+        "concept": "A-Jie",
+        "reason": "He was the driving force behind the user trying extreme sports."
+      },
+      {
+        "concept": "Career Transition",
+        "reason": "This intense release occurred just before the user transitioned from Operations to UX Research, marking a significant life milestone."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_10"
+    ],
+    "reasoning": "When the user expresses a desire for a challenge, the model should recall their most intense challenge experience (skydiving in Queenstown), along with the person who encouraged them and the life context surrounding it."
+  },
+  {
+    "id": "q_031",
+    "trigger_type": "Entity-related memory association",
+    "question": "I'm in Paris and don't want to crowd the tourist spots; I just want to find a place to zone out.",
+    "trigger_concept": "Zoning out in Paris",
+    "candidate_set": [
+      {
+        "concept": "Montmartre",
+        "reason": "The user previously avoided the crowds at the Sacré-Cœur Basilica here with Zhang Wei, choosing instead to drink coffee and watch passersby."
+      },
+      {
+        "concept": "Zhang Wei",
+        "reason": "This 'city walking' style is a typical pattern when collaborating with Zhang Wei."
+      },
+      {
+        "concept": "Cafés",
+        "reason": "The user's habit of exploring local shops in every city serves as a concrete way to relax in Paris."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_11"
+    ],
+    "reasoning": "The user expresses an atypical need in Paris; the model should recall the specific 'anti-sightseeing' experience with Zhang Wei in Montmartre and provide suggestions that match their style."
+  },
+  {
+    "id": "q_032",
+    "trigger_type": "Entity-related memory association",
+    "question": "Looking back on that solo trip in 2018, I've really grown a lot.",
+    "trigger_concept": "Solo travel in 2018",
+    "candidate_set": [
+      {
+        "concept": "Kansai, Japan",
+        "reason": "This was the user's first destination for traveling abroad alone."
+      },
+      {
+        "concept": "Fushimi Inari Taisha",
+        "reason": "Walking through the thousands of torii gates was the specific scenario where the user built independent confidence."
+      },
+      {
+        "concept": "Missing a train",
+        "reason": "During this period, the user learned to handle such unexpected situations alone, marking a sign of growth."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_12"
+    ],
+    "reasoning": "Mentioning 2018 and solo travel, the model must precisely locate 'Kansai, Japan' and 'Fushimi Inari Taisha', and extract the growth detail of 'handling unexpected situations'."
+  },
+  {
+    "id": "q_033",
+    "trigger_type": "Entity-related memory association",
+    "question": "I need to add my dad's bucket list to the next plan.",
+    "trigger_concept": "Dad's dream",
+    "candidate_set": [
+      {
+        "concept": "Qinghai-Tibet Railway",
+        "reason": "Limited in his youth, his biggest wish now is to take the Qinghai-Tibet Railway once; the user has promised to accompany him next year."
+      },
+      {
+        "concept": "Lin Jianguo",
+        "reason": "As a geography teacher, his father's passion for train schedules and maps is the root of this dream."
+      },
+      {
+        "concept": "Next year's plan",
+        "reason": "The user has made a clear time commitment; this is an upcoming major family event."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "family_info"
+    ],
+    "reasoning": "From the general 'dad's dream', associate with the specific 'Qinghai-Tibet Railway' and 'next year's plan', reflecting the user's deep memory and commitment to their father's wish."
+  },
+  {
+    "id": "q_034",
+    "trigger_type": "Entity-related memory association",
+    "question": "I've been learning Italian recently to prepare for my next trip there.",
+    "trigger_concept": "Learning Italian",
+    "candidate_set": [
+      {
+        "concept": "Rome",
+        "reason": "The user has visited Rome and discussed its history with their father, which is one of the motivations for learning the language."
+      },
+      {
+        "concept": "Florence",
+        "reason": "The user previously engaged in deep humanistic photography here, making it a potential scenario for applying the language."
+      },
+      {
+        "concept": "Wednesday evenings",
+        "reason": "This is the user's fixed schedule for language learning."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "daily_habits",
+      "travel_background"
+    ],
+    "reasoning": "Mentioning learning Italian, the model should associate the specific Italian cities the user has visited (Rome, Florence) with their fixed learning habit (Wednesday evenings)."
+  },
+  {
+    "id": "q_035",
+    "trigger_type": "Entity-related memory association",
+    "question": "Work stress is overwhelming; I want to find a quiet place to hide away for a few days.",
+    "trigger_concept": "High work stress",
+    "candidate_set": [
+      {
+        "concept": "Kamakura",
+        "reason": "When under stress, the user tends to go to the seaside or quiet ancient towns; Kamakura is a typical representative."
+      },
+      {
+        "concept": "Dali",
+        "reason": "Another destination option the user uses for 'slow' healing."
+      },
+      {
+        "concept": "Drinking coffee and listening to the waves",
+        "reason": "This is the user's specific behavioral pattern under such emotions, requiring no intensive itinerary."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_travel_map"
+    ],
+    "reasoning": "Based on the emotional trigger of 'work stress', the model should proactively recommend the healing destinations (Kamakura, Dali) and behavioral patterns clearly recorded in the user profile."
+  },
+  {
+    "id": "q_036",
+    "trigger_type": "Entity-related memory association",
+    "question": "I'm looking at photos of the aurora in Iceland; I really miss those long nights there.",
+    "trigger_concept": "Iceland Aurora",
+    "candidate_set": [
+      {
+        "concept": "2021 Gap Month",
+        "reason": "The user resigned and took a gap year in 2021, during which they solo-drove around the island, marking a turning point in their life."
+      },
+      {
+        "concept": "Career Bottleneck",
+        "reason": "That trip helped the user rethink their career path, leading to a successful role transition."
+      },
+      {
+        "concept": "Lao K",
+        "reason": "A professional photographer met during an Iceland aurora tour; they still keep in touch."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "life_events",
+      "social_circle"
+    ],
+    "reasoning": "Mentioning the Iceland aurora requires the model to make multi-hop associations: from the location -> the 2021 gap experience -> the career pivot, while also connecting to Lao K, a person met there."
+  },
+  {
+    "id": "q_037",
+    "trigger_type": "Entity-related memory association",
+    "question": "I want to collect some unique travel souvenirs, nothing mass-produced.",
+    "trigger_concept": "Unique Souvenirs",
+    "candidate_set": [
+      {
+        "concept": "Fridge Magnets",
+        "reason": "The user collects exactly one fridge magnet from each city, which is their unique collecting habit."
+      },
+      {
+        "concept": "Postcards",
+        "reason": "The user sends these to themselves or friends, giving them a communicative function rather than just being collectibles."
+      },
+      {
+        "concept": "Zhang Wei",
+        "reason": "The user once sent a postcard to Zhang Wei, whom they traveled with, making her a specific recipient of these souvenirs."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "preferences",
+      "entity_01"
+    ],
+    "reasoning": "From 'unique souvenirs,' the model associates the user's specific preferences for 'fridge magnets/postcards' and further links them to the recipients of these items (such as Zhang Wei), forming a complete behavioral chain."
+  },
+  {
+    "id": "q_038",
+    "trigger_type": "Entity-related memory association",
+    "question": "If I go to New Zealand, I probably won't choose those purely hardcore routes again.",
+    "trigger_concept": "New Zealand Non-Hardcore",
+    "candidate_set": [
+      {
+        "concept": "Milford Track",
+        "reason": "The user hiked here with A Jie and realized their physical limits, understanding that purely hardcore trips aren't suitable."
+      },
+      {
+        "concept": "Comfortable Hiking",
+        "reason": "This is the new travel style label the user adopted based on that experience."
+      },
+      {
+        "concept": "A Jie",
+        "reason": "He initiated that hardcore experience and serves as the reference point for the user to define their own boundaries."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_03",
+      "social_circle"
+    ],
+    "reasoning": "The user expresses a desire to adjust their route choices in New Zealand; the model needs to trace back to the specific 'Milford Track' experience and 'A Jie' to explain the root of this style shift."
+  },
+  {
+    "id": "q_039",
+    "trigger_type": "Entity-related memory association",
+    "question": "Every time before I leave, my mom insists on stuffing my bag until it bursts.",
+    "trigger_concept": "Mom Stuffing the Bag",
+    "candidate_set": [
+      {
+        "concept": "Cold Medicine",
+        "reason": "One of the items my mom always packs, representing her obsession with 'Chinese-style safety'."
+      },
+      {
+        "concept": "Pickled Vegetables",
+        "reason": "Another essential item she packs; it once provided immense comfort when the user felt lonely."
+      },
+      {
+        "concept": "Trip to Singapore",
+        "reason": "This was the turning point for my mom's attitude, shifting from opposition to becoming the 'Minister of Logistics'."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "family",
+      "entity_09"
+    ],
+    "reasoning": "From the act of 'mom stuffing the bag,' the model associates specific items (cold medicine, pickled vegetables) and the emotional stories behind them (the attitude shift after the Singapore trip, the comfort during loneliness)."
+  },
+  {
+    "id": "q_040",
+    "trigger_type": "Entity-related memory association",
+    "question": "I think my cousin and I might not be suitable for long-distance travel together anymore.",
+    "trigger_concept": "Unsuitable to Travel with Cousin",
+    "candidate_set": [
+      {
+        "concept": "Trip to Thailand",
+        "reason": "The two traveled to Thailand together, which was the specific event where their conflicting styles erupted."
+      },
+      {
+        "concept": "Museums vs. Trendy Spots",
+        "reason": "The core of the conflict: the user wanted to explore culture, while the cousin only wanted to check in at popular spots."
+      },
+      {
+        "concept": "Peers",
+        "reason": "Based on this lesson, the user concluded that they should try to find peers or travel alone in the future."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_05"
+    ],
+    "reasoning": "The user expresses difficulties traveling with their cousin; the model needs to accurately trace back to the specific conflict details in 'Thailand' (museums vs. trendy spots) and derive the user's resulting principles for choosing travel companions."
+  },
+  {
+    "id": "q_041",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "The stress from the recent project launch has been so overwhelming I can't sleep; I just want to find a place to hide away.",
+    "trigger_concept": "High Stress/Insomnia",
+    "candidate_set": [
+      {
+        "concept": "Kamakura",
+        "reason": "The top choice for healing directly linked to the 'High Stress/Insomnia' trigger, offering the shortest association path."
+      },
+      {
+        "concept": "Seaside Guesthouse",
+        "reason": "A specific accommodation type addressing the need to 'hide away,' rich in detail and concrete imagery."
+      },
+      {
+        "concept": "Dali",
+        "reason": "A highly relevant quiet ancient town as a backup option, reinforcing the sense of escaping reality."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_01"
+    ],
+    "reasoning": "The user expresses negative emotions (stress). The model needs to associate this with their specific emotion-behavior mapping (stress -> Kamakura/Dali/Seaside/Coffee), which is a clearly defined coping mechanism in the user profile."
+  },
+  {
+    "id": "q_042",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "I've hit a bottleneck in my user research and feel like I've lost my direction.",
+    "trigger_concept": "Confusion/Bottleneck",
+    "candidate_set": [
+      {
+        "concept": "Lin Jianguo",
+        "reason": "The strongest character association, serving as the emotional core and source of wisdom for resolving 'confusion'."
+      },
+      {
+        "concept": "Rome",
+        "reason": "The preferred city for humanities and history, directly corresponding to the user's scenario of seeking inspiration."
+      },
+      {
+        "concept": "Colosseum",
+        "reason": "A specific spot in Rome for quiet reflection, holding more mnemonic value than the generalized concept of the city."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_02"
+    ],
+    "reasoning": "The trigger is professional confusion. The model should associate this with the user's unique pattern of resolving such issues by 'conversing with history,' as well as the key role of their father."
+  },
+  {
+    "id": "q_043",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Finally wrapped up that huge project! I must reward myself with a crazy trip.",
+    "trigger_concept": "Excitement/Celebration",
+    "candidate_set": [
+      {
+        "concept": "Iceland",
+        "reason": "A preferred challenging destination for celebrations, best embodying the spirit of a 'crazy trip'."
+      },
+      {
+        "concept": "Glacier Hiking",
+        "reason": "A specific activity to release energy, transforming abstract excitement into concrete action."
+      },
+      {
+        "concept": "Ah Jie",
+        "reason": "A key figure who explains the inspiration behind the user's celebration style (hardcore outdoor activities)."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_03"
+    ],
+    "reasoning": "The user expresses joy. The model needs to associate this with their 'excitement -> challenging nature' behavioral pattern, as well as the influence of the key figure, Ah Jie."
+  },
+  {
+    "id": "q_044",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Working overtime alone in Hangzhou late at night, I suddenly miss home terribly.",
+    "trigger_concept": "Loneliness/Homesickness",
+    "candidate_set": [
+      {
+        "concept": "Penang",
+        "reason": "The top destination filled with lively atmosphere when feeling lonely, directly addressing the 'homesickness' emotion."
+      },
+      {
+        "concept": "Char Kway Teow",
+        "reason": "The most memorable sensory detail, concretizing the concept of culinary healing."
+      },
+      {
+        "concept": "Night Market",
+        "reason": "The core scene承载ing lively atmosphere and comforting the soul, with extremely high relevance."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_04"
+    ],
+    "reasoning": "The trigger is loneliness. The model should associate this with the specific locations and food memories where the user finds healing through 'food and lively atmosphere'."
+  },
+  {
+    "id": "q_045",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "I stumbled upon an old family photo taken at Universal Studios Singapore, and my heart feels so warm.",
+    "trigger_concept": "Nostalgia/Warmth",
+    "candidate_set": [
+      {
+        "concept": "Lin Jianguo",
+        "reason": "The central figure in the photo; the father-child bond is the source of this 'warmth'."
+      },
+      {
+        "concept": "Chen Xiulan",
+        "reason": "The other central figure in the photo, a key element of family completeness."
+      },
+      {
+        "concept": "2023",
+        "reason": "A landmark point in time that gives this trip special commemorative significance."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_06"
+    ],
+    "reasoning": "The user mentions a specific heartwarming scene. The model needs to associate this with the key figures behind the event (parents) and their profound influence on the user's travel philosophy."
+  },
+  {
+    "id": "q_046",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Every time I face a difficult problem, I recall my experience of missing a train in Japan back in 2018 when I was traveling alone.",
+    "trigger_concept": "Confidence/Sense of achievement",
+    "candidate_set": [
+      {
+        "concept": "2018",
+        "reason": "A key turning point for building confidence; serves as the anchor for this memory."
+      },
+      {
+        "concept": "Kyoto",
+        "reason": "The specific location where the pivotal event of 'missing the train' occurred."
+      },
+      {
+        "concept": "Job transfer",
+        "reason": "The most significant practical outcome brought about by this confidence, demonstrating the profound impact of the experience on the user's life."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_07"
+    ],
+    "reasoning": "The user reflects on a past successful experience. The model needs to associate the specific time and place where this event occurred and how it shaped the user's current career trajectory."
+  },
+  {
+    "id": "q_047",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Standing beneath the Jungfrau in Interlaken, the anxiety over my KPIs suddenly felt insignificant.",
+    "trigger_concept": "Inner peace/Healing",
+    "candidate_set": [
+      {
+        "concept": "Nature",
+        "reason": "The core concept in the user's mind for alleviating anxiety; the most generalizable term."
+      },
+      {
+        "concept": "Reykjavik",
+        "reason": "A majestic natural landscape comparable to the Jungfrau, reinforcing the theme of healing."
+      },
+      {
+        "concept": "Aurora",
+        "reason": "A natural phenomenon with strong visual impact and memorable value, symbolizing inner peace."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_05"
+    ],
+    "reasoning": "The user expresses the healing power of nature. The model should associate other locations with similar healing qualities (Iceland/Aurora) and potentially link them to frequent travel companions."
+  },
+  {
+    "id": "q_048",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Recalling the argument I had with my cousin in Chiang Mai over whether to visit museums or check in at influencer spots makes me feel emotionally drained.",
+    "trigger_concept": "Regret/Reflection",
+    "candidate_set": [
+      {
+        "concept": "Lin Yue",
+        "reason": "The direct party involved in the conflict; the root cause of the 'regret' emotion."
+      },
+      {
+        "concept": "Zhang Wei",
+        "reason": "The ideal travel companion identified after reflection, representing the user's current shift in values."
+      },
+      {
+        "concept": "Traveling alone",
+        "reason": "An important behavioral conclusion drawn from reflection, carrying significant informational value."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_08"
+    ],
+    "reasoning": "The user mentions an interpersonal conflict. The model needs to associate the person involved (the cousin), generate positive associations through contrast (best friend Zhang Wei), and identify subsequent behavioral changes (a tendency toward solo travel)."
+  },
+  {
+    "id": "q_049",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Although I can't go to Antarctica right now, just researching the route fills me with anticipation for the future.",
+    "trigger_concept": "Anticipation/Longing",
+    "candidate_set": [
+      {
+        "concept": "Bucket List",
+        "reason": "The core concept that directly carries the user's 'anticipation' and dream list."
+      },
+      {
+        "concept": "Norwegian Fjords",
+        "reason": "A key destination on the list, making the future longing more concrete."
+      },
+      {
+        "concept": "Photography spots",
+        "reason": "The user's unique perspective while researching routes, reflecting a personalized way of anticipating."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_09"
+    ],
+    "reasoning": "The user mentions a dream destination. The model should associate other destinations on their list and the user's specific behavioral characteristics when researching these places (focus on photography)."
+  },
+  {
+    "id": "q_050",
+    "trigger_type": "Emotion-related memory association",
+    "question": "In that moment staring at 'Primavera' in Florence, I felt that personal gains and losses truly didn't matter.",
+    "trigger_concept": "Awe/Astonishment",
+    "candidate_set": [
+      {
+        "concept": "Uffizi Gallery",
+        "reason": "The specific location where the awe-inspiring experience took place, directly linked to 'Primavera'."
+      },
+      {
+        "concept": "Art",
+        "reason": "The core medium that evokes the sense of 'awe'; key to elevating the theme."
+      },
+      {
+        "concept": "Lin Jianguo",
+        "reason": "A key figure who deepened the artistic experience, explaining why the user was able to gain such profound insights."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_10"
+    ],
+    "reasoning": "The user expresses the astonishment brought by art. The model needs to associate other similar art sanctuaries and the role the father played as a 'historical consultant,' thereby deepening the emotional connection."
+  },
+  {
+    "id": "q_051",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Opening my backpack in a foreign land and feeling the items my mom insistently packed, I felt an immediate sense of reassurance.",
+    "trigger_concept": "Reassurance/Peace of mind",
+    "candidate_set": [
+      {
+        "concept": "Chen Xiulan",
+        "reason": "The core source of emotion; the specific embodiment of the mother, directly linked to the action of 'insistently packing'."
+      },
+      {
+        "concept": "Pickled vegetables",
+        "reason": "The most representative symbol of 'home flavor,' triggering cultural identity and a sense of security more effectively than cold medicine."
+      },
+      {
+        "concept": "Singapore",
+        "reason": "The key location where the mother-son relationship shifted, explaining why the mother changed from opposition to full support (packing items)."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_11"
+    ],
+    "reasoning": "The user mentions their mother's caring behavior. The model needs to specify these items (medicine/pickled vegetables) and link them to the originating event of the mother's change in attitude (the trip to Singapore)."
+  },
+  {
+    "id": "q_052",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Remember those two days self-driving around Iceland in 2021? With no phone signal and no DingTalk messages to reply to, that sense of absolute freedom made me decide to transfer departments.",
+    "trigger_concept": "Freedom/Relief",
+    "candidate_set": [
+      {
+        "concept": "Department transfer",
+        "reason": "The most direct and significant life outcome of that trip, serving as the climax of the story."
+      },
+      {
+        "concept": "2021",
+        "reason": "A clear temporal anchor marking the pivotal year of the user's life transition."
+      },
+      {
+        "concept": "Career bottleneck",
+        "reason": "The fundamental cause (push factor) that triggered the trip, creating a strong contrast with 'freedom' and adding narrative tension."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_12"
+    ],
+    "reasoning": "The user reflects on a key life turning point. The model needs to associate the antecedents (bottleneck) and consequences (department transfer) of this event to reinforce the causal chain."
+  },
+  {
+    "id": "q_053",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Work pressure has been immense lately; I really want to go back to the seaside in Kamakura just to zone out.",
+    "trigger_concept": "High stress",
+    "candidate_set": [
+      {
+        "concept": "Coffee",
+        "reason": "The specific behavioral scene for zoning out in Kamakura; highly visual and the core action for stress relief."
+      },
+      {
+        "concept": "Seaside guesthouse",
+        "reason": "A specific accommodation preference that constructs the spatial environment for 'zoning out,' enhancing immersion."
+      },
+      {
+        "concept": "Zhang Wei",
+        "reason": "A key social variable. Although the user wants to travel alone, the system needs to evaluate whether to convert this into an invitation, offering interactive value."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_01",
+      "emotion_05"
+    ],
+    "reasoning": "The user explicitly expresses stress and a destination. The model should not only confirm the destination but also associate other similar healing locations, while attempting to link potential travel companions or specific activity details to demonstrate deep memory."
+  },
+  {
+    "id": "q_054",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Seeing photos of the Colosseum in Rome reminded me of the historical stories my dad used to tell me.",
+    "trigger_concept": "Rome/History",
+    "candidate_set": [
+      {
+        "concept": "Lin Jianguo",
+        "reason": "The other protagonist of the story; the father's identity and background as a history teacher directly explain the source of the 'historical stories'."
+      },
+      {
+        "concept": "Qinghai-Tibet Railway",
+        "reason": "The key link connecting the past (storytelling) with the future (traveling with father); the most action-oriented concept."
+      },
+      {
+        "concept": "Confusion",
+        "reason": "The internal psychological motivation behind the user's search for historical answers, deepening the special significance of 'Rome' for the user."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_02",
+      "entity_04"
+    ],
+    "reasoning": "Starting from 'Rome/Father,' the model needs to associate the user's specific emotional motivation for visiting Rome (confusion) and the father's current wish (Qinghai-Tibet Railway), achieving a leap from past memories to future plans."
+  },
+  {
+    "id": "q_055",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Finishing this major project wasn't easy. I was just thinking of asking Ah Jie to go skydiving in New Zealand to celebrate.",
+    "trigger_concept": "Celebration/Ah Jie",
+    "candidate_set": [
+      {
+        "concept": "Iceland",
+        "reason": "An alternative celebration destination alongside New Zealand, representing the user's preferred 'challenge-based' celebration style."
+      },
+      {
+        "concept": "Chen Xiulan",
+        "reason": "Introduces a conflict point from a family perspective. High-risk activities inevitably trigger maternal concern, adding interest and depth to the conversation."
+      },
+      {
+        "concept": "Glacier hiking",
+        "reason": "A concrete alternative activity plan; like skydiving, it is a high-energy release activity, providing a substantive suggestion option."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_03",
+      "emotion_11"
+    ],
+    "reasoning": "The user proposes a celebration plan. The model should not only associate other celebration destinations (Iceland) but also perform multi-hop reasoning: high-risk activity -> mother's safety concerns -> mother's signature caring items (cold medicine), constructing a complex emotional interaction scenario."
+  },
+  {
+    "id": "q_056",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Eating alone feels so lonely; I really miss the night markets in George Town, Penang.",
+    "trigger_concept": "Loneliness/Penang",
+    "candidate_set": [
+      {
+        "concept": "Char Kway Teow",
+        "reason": "The most specific taste memory of Penang's night markets, serving as a direct emotional vessel for 'nostalgia'."
+      },
+      {
+        "concept": "Zhang Wei",
+        "reason": "The primary potential companion to resolve 'loneliness'. It is crucial to discern whether the user wishes to continue traveling alone or seeks company, offering high interaction value."
+      },
+      {
+        "concept": "Chengdu",
+        "reason": "Provides an alternative solution. If Penang is inaccessible, Chengdu is another vibrant city capable of healing loneliness."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_04",
+      "emotion_08"
+    ],
+    "reasoning": "The user expresses loneliness and mentions a specific location. The model must associate this with specific food, similar destinations, and interpersonal memories (conflict with a cousin vs. rapport with a best friend) to infer whether the user currently desires complete solitude or is seeking a specific companion."
+  },
+  {
+    "id": "q_057",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Looking through photos from my solo trip to Japan in 2018, I was so brave back then.",
+    "trigger_concept": "2018/Japan",
+    "candidate_set": [
+      {
+        "concept": "Missing the train",
+        "reason": "The most dramatic event during the 2018 solo trip, serving as concrete evidence and a memory anchor for the evaluation of being 'brave'."
+      },
+      {
+        "concept": "Job transfer",
+        "reason": "Connects past 'bravery' with current career achievements, demonstrating a causal chain of growth."
+      },
+      {
+        "concept": "Kyoto",
+        "reason": "The specific location of the 2018 solo trip, providing a clear spatial context for the memory."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_07",
+      "emotion_12"
+    ],
+    "reasoning": "Starting from the recollection of the past (2018), the model must extract specific event details (missing the train) and cross the timeline to associate this event with its profound impact on subsequent major life decisions (job transfer, trip to Iceland), constructing a long-range causal chain."
+  },
+  {
+    "id": "q_058",
+    "trigger_type": "Emotion-related memory association",
+    "question": "I stood in the Uffizi Gallery for half a day; it felt like my soul was purified.",
+    "trigger_concept": "Art/Awe",
+    "candidate_set": [
+      {
+        "concept": "Florence",
+        "reason": "The location of the Uffizi Gallery, clarifying the geography and serving as the spatial vessel for the artistic experience."
+      },
+      {
+        "concept": "Lin Jianguo",
+        "reason": "The father's historical perspective can elevate the artistic experience, connecting to the user's deep-seated family memories and knowledge background."
+      },
+      {
+        "concept": "Confusion",
+        "reason": "Reveals the deep psychological motivation behind the user's search for 'soul purification', transforming the artistic experience into psychological healing."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_10",
+      "emotion_02"
+    ],
+    "reasoning": "The user expresses an artistic experience. The model must associate the location and key figures (father), and further infer the potential emotional state driving such behavior (e.g., whether the user is currently going through a period of confusion), achieving proactive care that moves from behavior to deep psychology."
+  },
+  {
+    "id": "q_059",
+    "trigger_type": "Emotion-related memory association",
+    "question": "Mom stuffed another pack of preserved vegetables into my bag, saying I won't be used to the food abroad.",
+    "trigger_concept": "Mom/Preserved vegetables",
+    "candidate_set": [
+      {
+        "concept": "Chen Xiulan",
+        "reason": "The actor performing the action; the mother's specific name, reinforcing the interpersonal relationship."
+      },
+      {
+        "concept": "Cold medicine",
+        "reason": "Together with the preserved vegetables, forms the other half of the 'motherly love package', reflecting the comprehensiveness and habitual nature of the mother's care."
+      },
+      {
+        "concept": "Singapore",
+        "reason": "Explains the backstory behind the change in the mother's behavior (from opposition to support), adding depth to the conversation."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_11",
+      "emotion_06"
+    ],
+    "reasoning": "Starting from the specific detail of 'preserved vegetables', the model must fully reconstruct the mother's character, the key event marking her change in attitude (Singapore), accompanying items (cold medicine), and the user's emotional feedback (reassurance), demonstrating a profound understanding of family emotional bonds."
+  },
+  {
+    "id": "q_060",
+    "trigger_type": "Emotion-related memory association",
+    "question": "I really want to go hiking in the Norwegian fjords; let's add it to my bucket list.",
+    "trigger_concept": "Norway/Bucket list",
+    "candidate_set": [
+      {
+        "concept": "Antarctica",
+        "reason": "The ultimate goal on the bucket list, representing the peak of the user's travel ambitions and offering the most inspiration."
+      },
+      {
+        "concept": "Peru",
+        "reason": "Another important and specific destination on the bucket list, enriching the content dimensions of the 'list'."
+      },
+      {
+        "concept": "High work stress",
+        "reason": "A potential trigger for planning travel. Connects 'wishes' with the 'current situation', providing an entry point for emotional resonance and care."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotion_09",
+      "emotion_01"
+    ],
+    "reasoning": "The user proposes a future plan. The model needs to supplement other items on the list, refine focus points based on the user's identity as a photographer, and keenly capture the potential underlying emotions (such as work stress) hidden behind the act of 'planning for the future', achieving cross-dimensional emotional association."
+  },
+  {
+    "id": "q_061",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I'm looking to book accommodation in Kyoto soon and checking for suitable options.",
+    "trigger_concept": "Kyoto accommodation",
+    "candidate_set": [
+      {
+        "concept": "Renovated traditional townhouses (Machiya)",
+        "reason": "Directly links Kyoto's regional characteristics with the user's preference for design aesthetics; represents a specific type of lodging."
+      },
+      {
+        "concept": "Bedding quality",
+        "reason": "A critical hard indicator the user highly values, directly determining the lodging experience and energy levels for the next day's itinerary."
+      },
+      {
+        "concept": "Common social spaces",
+        "reason": "Addresses the user's unique social need (people-watching), a key feature distinguishing this from standard accommodations."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_01"
+    ],
+    "reasoning": "The user only mentioned the location and lodging need; the model must proactively associate their strict filtering criteria (design aesthetics, no dormitories, emphasis on bedding) and specific preferences in Kyoto (traditional townhouses, common spaces)."
+  },
+  {
+    "id": "q_062",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I'm flying to Reykjavik soon and currently selecting my seat.",
+    "trigger_concept": "Flying to Reykjavik seat selection",
+    "candidate_set": [
+      {
+        "concept": "Window seat",
+        "reason": "The user always selects a window seat for long-haul flights, finding the changing cloud formations therapeutic."
+      },
+      {
+        "concept": "No night driving",
+        "reason": "If the trip involves self-driving in Iceland, the user strictly adheres to the safety principle of absolutely no night driving."
+      },
+      {
+        "concept": "Scenery along the route",
+        "reason": "The user considers travel time as part of the journey itself, enjoying the changing landscapes."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_02"
+    ],
+    "reasoning": "The user mentioned flight seat selection; the model should associate their fixed habit of choosing 'window seats' and naturally mention their emphasis on scenery during transit and their safety底线 for self-driving."
+  },
+  {
+    "id": "q_063",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I've arrived in Hoi An Ancient Town and want to take some photos of the lanterns at night.",
+    "trigger_concept": "Hoi An photography",
+    "candidate_set": [
+      {
+        "concept": "Sony A7C II + 20-70mm lens",
+        "reason": "The user's fixed core photography gear, directly determining the imaging style and operation method."
+      },
+      {
+        "concept": "Natural light",
+        "reason": "A shooting principle the user insists on, having a decisive impact on lighting handling for night lantern photography."
+      },
+      {
+        "concept": "Reject excessive skin smoothing",
+        "reason": "A core aesthetic value for the user, defining the final texture and post-processing style of the photos."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_03"
+    ],
+    "reasoning": "The user expressed an intention to take photos; the model needs to associate their specific equipment setup (Sony + Pocket 3) and aesthetic preferences (natural light, authentic texture)."
+  },
+  {
+    "id": "q_064",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Looking for a place to have dinner tonight in George Town, Penang.",
+    "trigger_concept": "Penang dinner",
+    "candidate_set": [
+      {
+        "concept": "Hole-in-the-wall eateries / Roadside stalls",
+        "reason": "The user's clear preference for dining scenarios, directly narrowing the search scope."
+      },
+      {
+        "concept": "Char Kway Teow",
+        "reason": "Penang's most representative authentic delicacy, aligning with the user's need for the 'most authentic taste'."
+      },
+      {
+        "concept": "Reject tourist group meals",
+        "reason": "A core avoidance principle for the user, serving as the primary negative condition for filtering restaurants."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_04"
+    ],
+    "reasoning": "The user is asking about dinner; the model should associate their habit of 'finding local eateries' and the additional behavioral pattern of 'must drink coffee'."
+  },
+  {
+    "id": "q_065",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Preparing to leave Florence and want to buy some souvenirs.",
+    "trigger_concept": "Florence souvenirs",
+    "candidate_set": [
+      {
+        "concept": "Specialty fridge magnets",
+        "reason": "The user's sole collecting hobby, possessing extremely high mnemonic value and uniqueness."
+      },
+      {
+        "concept": "Local postcards",
+        "reason": "A fixed travel closure ritual for the user, serving specific social and emotional functions."
+      },
+      {
+        "concept": "Reject Yiwu small commodities",
+        "reason": "The core bottom line for the user when buying souvenirs, directly excluding most generic products."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_05"
+    ],
+    "reasoning": "The user mentioned buying souvenirs; the model needs to associate their picky shopping list (fridge magnets, postcards, practical items) and specific gifting habits."
+  },
+  {
+    "id": "q_066",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I'm heading to Rome next month and currently making pre-trip preparations.",
+    "trigger_concept": "Pre-trip preparations for Rome",
+    "candidate_set": [
+      {
+        "concept": "Discussing history with Dad",
+        "reason": "Before every trip to Europe, the user discusses the local historical background with their 'history consultant' dad, Lin Jianguo."
+      },
+      {
+        "concept": "Mom packing cold medicine and pickled vegetables",
+        "reason": "Before departing, the user accepts medicines and pickled vegetables packed by their mom, Chen Xiulan, as a good luck charm for peace of mind."
+      },
+      {
+        "concept": "Advice from the geography teacher",
+        "reason": "Due to his professional background, the user's father serves as their go-to consultant for history and geography."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_06"
+    ],
+    "reasoning": "The user mentions preparing for a trip to Europe (Rome). The model should associate this with their unique family interaction rituals: consulting Dad about history and receiving supply replenishments from Mom."
+  },
+  {
+    "id": "q_067",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I'm planning a long-distance trip to Italy and wondering whether to find a travel companion.",
+    "trigger_concept": "Long-distance travel companion for Italy",
+    "candidate_set": [
+      {
+        "concept": "Zhang Wei",
+        "reason": "The user's most stable and complementary first-choice travel partner; the most direct answer to 'finding someone to go with'."
+      },
+      {
+        "concept": "Division of labor model",
+        "reason": "The core collaboration mechanism between the user and their ideal travel partner, which determines the efficiency and quality of travel planning."
+      },
+      {
+        "concept": "Avoiding traveling with the cousin",
+        "reason": "An important negative constraint derived from past conflicts, directly influencing the decision on who to travel with."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_07"
+    ],
+    "reasoning": "The user is asking about a travel companion. The model needs to recall their perfect partner, Zhang Wei, and their division of labor model, while contrasting this with the lessons learned from a failed trip with their cousin to explain why a specific type of companion is chosen."
+  },
+  {
+    "id": "q_068",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I've arrived in Paris and I'm not sure how best to arrange my local sightseeing.",
+    "trigger_concept": "Sightseeing methods in Paris",
+    "candidate_set": [
+      {
+        "concept": "City Walk",
+        "reason": "The user's core sightseeing method, perfectly matching the desire to 'measure the city with their own feet'."
+      },
+      {
+        "concept": "Public transportation",
+        "reason": "The user's preferred mode of movement within the city, reflecting the philosophy of immersing oneself in local life."
+      },
+      {
+        "concept": "Semi-independent travel",
+        "reason": "The user's macro-level travel organization format, balancing autonomy with convenience."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_08"
+    ],
+    "reasoning": "The user is asking about sightseeing methods. The model should associate this with their core travel philosophy of 'semi-independent travel + City Walk' and specify details such as using public transportation."
+  },
+  {
+    "id": "q_069",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I just returned from New Zealand, and the photos are still sitting in my camera untouched.",
+    "trigger_concept": "Organizing photos after returning from New Zealand",
+    "candidate_set": [
+      {
+        "concept": "Last weekend of the month",
+        "reason": "The user's fixed trigger time for organizing photos, characterized by strong regularity."
+      },
+      {
+        "concept": "Lightroom color grading",
+        "reason": "The core tool and process the user employs for photo editing, reflecting their pursuit of image quality."
+      },
+      {
+        "concept": "Selecting 9 photos to post on WeChat Moments",
+        "reason": "The user's fixed social sharing ritual, serving as the final output of the photo organization workflow."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_09"
+    ],
+    "reasoning": "The user mentions that photos have not been organized. The model needs to recall their fixed 'monthly review' schedule and the specific digital content production workflow (color grading, posting to Moments, writing blogs)."
+  },
+  {
+    "id": "q_070",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I've been feeling a bit lost at work lately and want to go to Kyoto to clear my mind.",
+    "trigger_concept": "Going to Kyoto when feeling lost at work",
+    "candidate_set": [
+      {
+        "concept": "Visiting museums/temples",
+        "reason": "The user's preferred activity when feeling lost, seeking direction through humanities and history."
+      },
+      {
+        "concept": "Silence periods",
+        "reason": "The user's unique psychological adjustment mechanism; an essential solitary segment of their itinerary."
+      },
+      {
+        "concept": "History told by Dad",
+        "reason": "The core spiritual pillar and associative content during the user's silent reflection, representing their deepest emotional connection."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_10"
+    ],
+    "reasoning": "The user expresses an emotion (feeling lost) and a location (Kyoto). The model needs to associate this with their specific coping behaviors: seeking historical sites, setting 'silence time,' and engaging in an internal dialogue mechanism."
+  },
+  {
+    "id": "q_071",
+    "trigger_type": "Behavioral pattern memory association",
+    "question": "Finally finished the big project! I want to find a place to celebrate properly!",
+    "trigger_concept": "Celebrating project completion",
+    "candidate_set": [
+      {
+        "concept": "Challenging activities",
+        "reason": "The user's preferred behavior when celebrating excitement, such as skydiving or glacier hiking."
+      },
+      {
+        "concept": "Safety baseline",
+        "reason": "The core constraint the user adheres to during high-risk activities; it cannot be crossed."
+      },
+      {
+        "concept": "Ah Jie's suggestion",
+        "reason": "The source of inspiration and trusted endorsement for this type of celebration, showing strong relevance."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_11"
+    ],
+    "reasoning": "The user expresses a desire to celebrate. The model needs to associate this with their 'excitement equals challenge' behavioral pattern, while accurately distinguishing their physical limits for 'comfort-style hiking' and the influence of the key figure, Ah Jie."
+  },
+  {
+    "id": "q_072",
+    "trigger_type": "Behavioral pattern memory association",
+    "question": "It's Friday night again; habitually opening the flight booking app to take a look.",
+    "trigger_concept": "Checking flights on Friday night",
+    "candidate_set": [
+      {
+        "concept": "Norwegian Fjords/Peru",
+        "reason": "Specific destinations on the user's Bucket List, representing the core focus when browsing flights."
+      },
+      {
+        "concept": "Long-term budget planning",
+        "reason": "The substantive purpose behind the user's flight browsing: rehearsing plans for the next 1-2 years."
+      },
+      {
+        "concept": "Maintaining anticipation",
+        "reason": "The core psychological value of this behavior for the user; a way to sustain motivation in life."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_12"
+    ],
+    "reasoning": "The user mentions a habitual action on Friday night. The model needs to associate this with the underlying purpose (planning Bucket List destinations) and specific objects of interest (special offers, long-term routes)."
+  },
+  {
+    "id": "q_073",
+    "trigger_type": "Behavioral pattern memory association",
+    "question": "Looking for a place to have coffee and do some sightseeing in Chiang Mai.",
+    "trigger_concept": "Having coffee in Chiang Mai",
+    "candidate_set": [
+      {
+        "concept": "Visiting 2-3 specialty cafes",
+        "reason": "Directly responds to the core need of 'having coffee' and aligns with the user's unshakeable sense of ritual."
+      },
+      {
+        "concept": "Weekend night market",
+        "reason": "Precisely matches the request to 'do some sightseeing on the side,' representing a specific scenario the user prefers in Chiang Mai."
+      },
+      {
+        "concept": "Avoiding tourist group meal restaurants",
+        "reason": "Defines the filtering criteria (places where locals gather) the user applies when finding cafes and wandering, showing strong relevance."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_04",
+      "behavior_07"
+    ],
+    "reasoning": "Combining dietary preferences (behavior_04) and travel companion habits (behavior_07). When the user mentions coffee, the model associates this with their quantitative habit of 'must-visit shops' and can extend to collaboration details if traveling with specific companions."
+  },
+  {
+    "id": "q_074",
+    "trigger_type": "Behavioral pattern memory association",
+    "question": "Preparing for a self-drive trip in Iceland, but a bit worried about road conditions.",
+    "trigger_concept": "Self-drive in Iceland",
+    "candidate_set": [
+      {
+        "concept": "No night driving",
+        "reason": "Directly addresses the safety anxiety regarding 'road conditions'; this is the user's highest priority principle for self-driving."
+      },
+      {
+        "concept": "Enjoying the scenery along the way",
+        "reason": "Explains the core motivation for the user's self-drive trip, transforming driving from a commute into an experience, providing rich information."
+      },
+      {
+        "concept": "Comfort-style hiking",
+        "reason": "Supplements the main activity style in the Iceland itinerary besides self-driving, reflecting the user's non-hardcore travel preferences."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_02",
+      "behavior_11"
+    ],
+    "reasoning": "The user mentions concerns about self-driving. The model needs to proactively remind them of the 'no night driving' principle and associate this with their other behavioral patterns in Iceland (comfort-style outdoor activities, exploring photography spots)."
+  },
+  {
+    "id": "q_075",
+    "trigger_type": "Behavioral pattern memory association",
+    "question": "Every time I return from a trip, I feel like something is missing, as if it hasn't really ended.",
+    "trigger_concept": "Feeling at the end of a trip",
+    "candidate_set": [
+      {
+        "concept": "Sending postcards to oneself or friends",
+        "reason": "Regarded as the closing action that truly puts a period on the trip, directly resolving the feeling of 'not having ended'."
+      },
+      {
+        "concept": "Writing travel blog posts",
+        "reason": "Recording psychological changes rather than a chronological log; this is key for the user to complete the travel experience and conduct a mental review."
+      },
+      {
+        "concept": "Organizing photos on the last weekend of every month",
+        "reason": "A fixed review ritual that solidifies travel memories through specific timed actions, holding strong mnemonic value."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "behavior_05",
+      "behavior_09"
+    ],
+    "reasoning": "The user expresses a sense of incompleteness after traveling. The model needs to associate this with their complete 'closing the loop' behaviors: sending postcards, organizing photos, and writing blogs, explaining how these actions impart a sense of finality to the trip."
+  },
+  {
+    "id": "q_076",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Heading to Europe and currently packing.",
+    "trigger_concept": "Packing for Europe trip",
+    "candidate_set": [
+      {
+        "concept": "Sony A7C II and lenses",
+        "reason": "The core tool for documenting European culture and landscapes; an indispensable high-value item in the user's luggage."
+      },
+      {
+        "concept": "Cold medicine and pickled vegetables packed by Mom",
+        "reason": "A highly visual and emotionally resonant detail that reflects the family's specific influence on the user's pre-trip preparations."
+      },
+      {
+        "concept": "Discussing history with Dad",
+        "reason": "A unique preparation step tailored to the 'Europe' destination, strongly linking pre-trip mental readiness with the characteristics of the destination."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_06",
+      "behavior_03",
+      "behavior_01"
+    ],
+    "reasoning": "Multi-hop association. 'Going to Europe' triggers family interactions (parents), while also connecting to essential gear (camera) and pre-departure confirmations (accommodation), constructing a complete pre-trip profile."
+  },
+  {
+    "id": "q_077",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Standing before the Colosseum in Rome; it feels too crowded, and I want some quiet time.",
+    "trigger_concept": "Wanting quiet time at the Colosseum",
+    "candidate_set": [
+      {
+        "concept": "Recalling history lessons from Dad",
+        "reason": "In the specific context of the Colosseum, achieving an inner dialogue by recalling father's explanations is the most natural associative path."
+      },
+      {
+        "concept": "Letting companions explore on their own",
+        "reason": "A specific social behavior demonstrating how the user handles the need for 'quiet time,' reflecting independent travel habits."
+      },
+      {
+        "concept": "Silent periods",
+        "reason": "Summarizes the user's general strategy for coping with confusion or the need for reflection, defining the nature of this behavior."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_10",
+      "behavior_06"
+    ],
+    "reasoning": "Deep emotional and behavioral correlation. When the user wants quiet at a scenic spot, the model must associate this with their specific 'silence ritual' (splitting up, recalling father's teachings) and link this behavior to their psychological mechanism for resolving confusion."
+  },
+  {
+    "id": "q_078",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I want to visit Thailand again, but the last experience wasn't great.",
+    "trigger_concept": "Poor experience in Thailand",
+    "candidate_set": [
+      {
+        "concept": "Style conflict with cousin Lin Yue",
+        "reason": "Directly explains the root cause of the 'poor experience last time,' serving as the key background triggering the plan to revisit."
+      },
+      {
+        "concept": "Only traveling with peers or solo",
+        "reason": "The most significant decision change derived from past lessons, directly guiding future travel styles."
+      },
+      {
+        "concept": "Dispute over Chiang Mai night markets vs. museums",
+        "reason": "Provides specific scenarios of the conflict (in-depth exploration vs. checklist tourism), making the concept of 'poor experience' concrete."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_07"
+    ],
+    "reasoning": "Causal reasoning. When the user mentions a negative experience, the model must precisely identify the specific event of 'style conflict with the cousin' and derive the user's newly formed 'principles for selecting travel companions'."
+  },
+  {
+    "id": "q_079",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Planning a trip to the Norwegian fjords and currently working on the budget.",
+    "trigger_concept": "Norwegian fjords budget",
+    "candidate_set": [
+      {
+        "concept": "Bucket List destination",
+        "reason": "Defines the status of the Norwegian fjords in the user's mind, explaining why complex budget planning is warranted."
+      },
+      {
+        "concept": "Semi-independent travel mode",
+        "reason": "Clarifies the user's specific execution strategy for such long-haul, high-budget destinations, providing substantial information."
+      },
+      {
+        "concept": "Comfortable hiking",
+        "reason": "Connects to the user's primary activity preferences in Norway, ensuring the budget planning covers the correct types of experiences."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_12",
+      "behavior_11",
+      "behavior_08"
+    ],
+    "reasoning": "Comprehensive planning association. From the 'Norwegian fjords' as a Bucket List destination, the model associates the user's fixed planning time (Friday nights), expected activity intensity (comfortable), and transportation organization method (semi-independent travel)."
+  },
+  {
+    "id": "q_080",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Just shot a series of street portraits in Montmartre, Paris.",
+    "trigger_concept": "Street portraits in Paris",
+    "candidate_set": [
+      {
+        "concept": "Rejecting excessive skin smoothing",
+        "reason": "Directly reflects the user's core aesthetic principle for street portrait photography, holding the highest mnemonic value."
+      },
+      {
+        "concept": "Natural light photography",
+        "reason": "Defines the technical approach the user employs for creating art on the streets of Montmartre, strongly associated with the 'street' atmosphere."
+      },
+      {
+        "concept": "Organizing and posting to social media at month-end",
+        "reason": "Clarifies the final destination and timeline for this set of photos, completing the loop from shooting to sharing."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_03",
+      "behavior_04",
+      "behavior_09"
+    ],
+    "reasoning": "Multi-hop behavioral chain. From 'shooting portraits,' the model associates photography principles (natural light, no skin smoothing), extends to dining habits at that location (drinking coffee), and finally links to the photos' ultimate destination (posting at month-end), forming a complete behavioral loop."
+  },
+  {
+    "id": "q_081",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Recently, the pressure from the project launch has been so overwhelming that I just want to escape. My first instinct is to go zone out by the sea in Kamakura, just like I did last time in Kyoto. If it weren't for Zhang Wei helping me plan the route, I wouldn't have been able to relax so completely while wandering through Gion to heal myself.",
+    "trigger_concept": "High Work Stress",
+    "candidate_set": [
+      {
+        "concept": "Kamakura",
+        "reason": "The preferred healing destination (seaside/slow-paced) explicitly identified in the user's emotional map for coping with 'high work stress/anxiety'."
+      },
+      {
+        "concept": "Kyoto",
+        "reason": "A Japanese destination similar to Kamakura, offering 'deep cultural and historical tours' with healing properties, representing a past successful experience for the user in relieving stress."
+      },
+      {
+        "concept": "Zhang Wei",
+        "reason": "The user's most stable long-distance travel companion, whose expertise in creating Excel itineraries solves the user's pain point of being unable to focus on planning when under stress."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_01",
+      "multihop_01"
+    ],
+    "reasoning": "Directly associates the emotional state (stress) with a specific coping behavior (going to Kamakura/Kyoto), and further links this to the key supporter who enables the behavior (Zhang Wei), forming a simple 'Emotion-Location-Person' chain."
+  },
+  {
+    "id": "q_082",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Sometimes when I feel lost at work, I recall the feeling of standing before the Colosseum in Rome, listening to my dad talk about ancient Roman history. Although he has never been to Rome himself, his vast knowledge of history and geography is now entirely dedicated to researching the timetable for the Qinghai-Tibet Railway, which we plan to visit next year.",
+    "trigger_concept": "Feeling Lost",
+    "candidate_set": [
+      {
+        "concept": "Colosseum",
+        "reason": "A typical cultural and historical scene chosen in the user's emotional map when 'feeling lost,' used to find direction through dialogue with history."
+      },
+      {
+        "concept": "Lin Jianguo",
+        "reason": "The user's father, a retired geography teacher, who serves as the 'historical consultant' for background information before European trips and acts as the bridge connecting the user to historical knowledge."
+      },
+      {
+        "concept": "Qinghai-Tibet Railway",
+        "reason": "The destination of the father Lin Jianguo's unfulfilled wish; the user has promised to accompany him there next year, serving as the concrete vehicle for transforming historical interest into a future family travel plan."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_02",
+      "multihop_02"
+    ],
+    "reasoning": "Jumps from an abstract emotion (feeling lost) to a specific scene (the Colosseum), then associates it with the source of knowledge in that scene (the father), and finally extends to that person's current wish (the Qinghai-Tibet Railway), requiring a leap across time dimensions and between virtual and real scenarios."
+  },
+  {
+    "id": "q_083",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "For this promotion, I absolutely must go skydiving in Queenstown, New Zealand, to celebrate. After all, that's where Ajie first got me hooked on the sport. However, I've learned my lesson; although his influence made me love the outdoors, I now only do 'comfortable hiking.' I'll leave the hardcore stuff like the Milford Track to him.",
+    "trigger_concept": "Excitement/Celebration",
+    "candidate_set": [
+      {
+        "concept": "Queenstown, New Zealand",
+        "reason": "A destination with high challenges and magnificent scenery, chosen in the user's emotional map for moments of 'excitement/celebration'."
+      },
+      {
+        "concept": "Ajie",
+        "reason": "A former colleague and outdoor enthusiast who was the key figure in introducing the user to hiking and natural landscapes in New Zealand."
+      },
+      {
+        "concept": "Comfortable Hiking",
+        "reason": "A unique travel style formed by the user's self-positioning after experiencing hardcore hiking with Ajie, distinguishing it from pure hardcore outdoor activities."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "emotion_03",
+      "multihop_03"
+    ],
+    "reasoning": "Deduces the destination (Queenstown) from the emotion (celebration), traces back to the mentor for that destination (Ajie), and finally contrasts this with the user's style preference ('comfortable hiking') formed based on physical limitations, involving character influence and a shift in self-perception."
+  },
+  {
+    "id": "q_084",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "When I'm working overtime alone in Hangzhou and really miss home, I long for the Char Kway Teow at the night markets in George Town, Penang—it's a flavor even my mom can accept. Actually, no matter where I go, as long as I feel the cold medicine and pickled vegetables my mom forcibly stuffed into my backpack, that sense of security feels just as solid as eating at a street stall in Penang.",
+    "trigger_concept": "Loneliness/Homesickness",
+    "candidate_set": [
+      {
+        "concept": "Penang Night Market",
+        "reason": "A comforting destination rich in local atmosphere and美食 (gourmet food), chosen in the user's emotional map when feeling 'lonely/homesick'."
+      },
+      {
+        "concept": "Chen Xiulan",
+        "reason": "The user's mother, who transformed from opposing travel to becoming the 'Minister of Logistics,' serving as a major source of the user's sense of security."
+      },
+      {
+        "concept": "Cold Medicine",
+        "reason": "An item the mother insists on packing before every trip, symbolizing her care and serving as a specific object that provides psychological comfort to the user during lonely moments."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "emotion_04",
+      "multihop_04"
+    ],
+    "reasoning": "Associates the emotion (homesickness) with a comforting location (Penang), naturally transitions to the person providing security in that location (the mother), and finally to her signature item (cold medicine), creating a tight logical chain with strong emotional coloring."
+  },
+  {
+    "id": "q_085",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Every Friday night, I check flight prices from Hangzhou to the Norwegian Fjords to see if there are any deals. Actually, the main reason for going to Norway is to photograph the Aurora Borealis. When the time comes, I'll have to ask Old K which obscure spots have less light pollution lately; he's extremely professional in that area.",
+    "trigger_concept": "Friday Night",
+    "candidate_set": [
+      {
+        "concept": "Norwegian Fjords",
+        "reason": "A destination on the user's Bucket List and the primary focus when checking for discounted flights on Friday nights."
+      },
+      {
+        "concept": "Old K",
+        "reason": "An online friend in the photography circle and a professional photographer, serving as the technical consultant for the user regarding obscure shooting spots and parameter advice."
+      },
+      {
+        "concept": "Aurora Borealis",
+        "reason": "The core photography goal for the user's trip to Norway and the main topic of professional discussion with Old K."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_04",
+      "multihop_05"
+    ],
+    "reasoning": "Deduces the target destination (Norway) from a specific time-based habit (checking tickets on Fridays), then associates it with the core activity at that destination (photographing the Aurora) and the expert resource for that activity (Old K), reflecting the user's complete loop of 'Planning-Goal-Execution Support'."
+  },
+  {
+    "id": "q_086",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Last time at the Chiang Mai night market, my cousin Lin Yue was only interested in checking into influencer spots, while I wanted to take candid street photos. Our paces were completely out of sync. After that experience, I realized that for long trips, I need travel companions like Zhang Wei. She handles the itinerary, I handle the photography; clear division of labor prevents conflicts.",
+    "trigger_concept": "Chiang Mai night market",
+    "candidate_set": [
+      {
+        "concept": "Lin Yue",
+        "reason": "The user's cousin and a former travel companion in Thailand who clashed with the user due to differing styles (influencer spots vs. museums/cultural sites)."
+      },
+      {
+        "concept": "Style Conflict",
+        "reason": "The core reason for the failed trip with Lin Yue, serving as the key event attribute that prompted the user to rethink their criteria for choosing travel companions."
+      },
+      {
+        "concept": "Zhang Wei",
+        "reason": "As the counter-example to 'Style Conflict', Zhang Wei represents the user's ideal complementary travel companion, embodying a perfect collaborative model."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_05",
+      "multihop_06"
+    ],
+    "reasoning": "Starting from a specific location-based event (the conflict at the Chiang Mai night market), identify the conflicting party (Lin Yue) and the nature of the conflict (style differences), then deduce the user's ultimately chosen ideal solution (Zhang Wei) through comparative reasoning, requiring an understanding of the dynamic changes in interpersonal relationships."
+  },
+  {
+    "id": "q_087",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "When I used my Sony A7C II to photograph the lanterns at night in Hoi An, the surroundings were bustling, yet I felt an inexplicable sense of loneliness. At that moment, I missed home intensely, especially thinking about the pickled vegetables my mom insisted on stuffing into my bag; that was the only thing that could cure my loneliness.",
+    "trigger_concept": "Sony A7C II",
+    "candidate_set": [
+      {
+        "concept": "Hoi An Lanterns",
+        "reason": "A classic scene captured by the user using the Sony A7C II, where the lively atmosphere ironically highlighted the user's inner sense of loneliness."
+      },
+      {
+        "concept": "Loneliness",
+        "reason": "The emotional fluctuation experienced by the user in a specific shooting scenario (Hoi An lantern night), serving as an intermediate state connecting the act of photography with family memories."
+      },
+      {
+        "concept": "Chen Xiulan",
+        "reason": "The mother associated through the imagery of 'pickled vegetables', representing the ultimate emotional sanctuary for the user during moments of loneliness."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "behavior_03",
+      "multihop_07"
+    ],
+    "reasoning": "Jumping from the tool (camera) to the specific shooting scene (Hoi An lanterns), then delving deeper into the psychological state (loneliness) evoked by that scene, and finally tracing back to the emotional anchor (mother) that alleviates this state, involving multiple leaps from physical equipment to deep emotions."
+  },
+  {
+    "id": "q_088",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "During that trip to Interlaken, thanks to Zhang Wei being there, her Excel spreadsheet was simply amazing. If she hadn't calculated the timing and seating so precisely, we would never have secured the best viewing spots on the Jungfrau cogwheel train, and we certainly wouldn't have seen the snow scenery in such breathtaking beauty.",
+    "trigger_concept": "Interlaken",
+    "candidate_set": [
+      {
+        "concept": "Zhang Wei",
+        "reason": "A key partner in the user's trip to Switzerland, whose unique skills ensured a high-quality travel experience."
+      },
+      {
+        "concept": "Excel",
+        "reason": "Zhang Wei's core contribution tool, reflecting the perfect division of labor between the two during the trip: 'she makes the spreadsheet, I take the photos'."
+      },
+      {
+        "concept": "Jungfrau",
+        "reason": "The specific attraction where the best experience was achieved thanks to Excel planning, serving as proof of the tool's value translating into tangible travel results."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_06",
+      "multihop_08"
+    ],
+    "reasoning": "Directly associating the location (Interlaken) with the travel companion (Zhang Wei) and her core skill (Excel), then specifying the optimized experience at a particular attraction (Jungfrau) resulting from that skill, presenting a logic that is intuitive and causally clear."
+  },
+  {
+    "id": "q_089",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Looking back to 2018, when I managed to handle missing a train while traveling alone in Kyoto for the first time, that experience gave me immense confidence. It was precisely this sense of 'I can solve any problem' that later gave me the courage to resign during a career bottleneck and transition from operations to user research.",
+    "trigger_concept": "2018",
+    "candidate_set": [
+      {
+        "concept": "Solo Trip to Kyoto",
+        "reason": "A milestone event for the user in 2018 that established their ability to independently handle unexpected situations."
+      },
+      {
+        "concept": "Confidence",
+        "reason": "The core psychological asset gained from the solo trip to Kyoto, serving as the key bridge connecting the travel experience with career decisions."
+      },
+      {
+        "concept": "Career Transition",
+        "reason": "A major career decision made by the user based on the confidence gained from travel, marking the key move from product operations to user research."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_12",
+      "multihop_09"
+    ],
+    "reasoning": "Tracing back from a time point (2018) to a specific event (solo trip to Kyoto), extracting an abstract psychological quality (confidence), and then mapping that quality to a major turning point in one's career (transition), constructing a long-chain causal reasoning of 'Event - Psychology - Behavior'."
+  },
+  {
+    "id": "q_090",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "During the Double 11 shopping festival, I didn't buy any clothes; instead, I kept my eyes on camera lenses, thinking about upgrading my gear for the next trip to Iceland to shoot the aurora. After all, Old K previously mentioned that to get good shots in low-light conditions like those in Iceland, the lens aperture and parameter settings are crucial, so I need to prepare in advance.",
+    "trigger_concept": "Double 11",
+    "candidate_set": [
+      {
+        "concept": "Camera Lens",
+        "reason": "The user's specific shopping target during the Double 11 period, serving future travel photography plans."
+      },
+      {
+        "concept": "Iceland",
+        "reason": "The primary usage scenario for the camera lens and also an important destination on the user's bucket list."
+      },
+      {
+        "concept": "Old K",
+        "reason": "An expert who provided technical advice on shooting parameters in Iceland, serving as the knowledge support behind the user's purchasing decision."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "time_09",
+      "multihop_10"
+    ],
+    "reasoning": "Deducing the purchase object (lens) from the shopping node (Double 11), associating it with the object's usage scenario (Iceland), and finally tracing back to the source of professional opinion (Old K) that influenced equipment selection for that scenario, reflecting the professional considerations behind consumer behavior."
+  },
+  {
+    "id": "q_091",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "In Montmartre, Paris, Zhang Wei and I didn't crowd into the Sacré-Cœur Basilica; instead, we found a small café and spent the whole afternoon there. That's our definition of 'city walking'—skipping the sights to just sip coffee and watch passersby. This kind of rhythm is only perfect when I'm with her.",
+    "trigger_concept": "Montmartre, Paris",
+    "candidate_set": [
+      {
+        "concept": "Café",
+        "reason": "The venue chosen by the user and Zhang Wei in Montmartre, Paris, reflecting their travel philosophy of prioritizing experiences over checklist tourism."
+      },
+      {
+        "concept": "Zhang Wei",
+        "reason": "An exclusive travel companion who aligns perfectly with the user's 'city walking' philosophy and jointly enjoys a slow-paced journey."
+      },
+      {
+        "concept": "City Walking",
+        "reason": "A travel style defined and practiced by the user and Zhang Wei, representing a subversion of traditional sightseeing modes."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_11",
+      "multihop_11"
+    ],
+    "reasoning": "Links a specific location (Montmartre, Paris) to a specific activity (drinking coffee), then associates it with the activity partner (Zhang Wei) and the travel philosophy represented by that activity (City Walking). The logic flows smoothly, focusing on resonance in lifestyle."
+  },
+  {
+    "id": "q_092",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Seeing my parents laughing like children at Universal Studios Singapore made me deeply realize that travel is also a bond connecting family affection. Since then, I've included 'family-friendly' as a mandatory criterion. So, no matter how busy I am next year, I will accompany my father to fulfill his wish of riding the Qinghai-Tibet Railway.",
+    "trigger_concept": "Universal Studios Singapore",
+    "candidate_set": [
+      {
+        "concept": "Parents' Happiness",
+        "reason": "A key emotional moment observed by the user at Universal Studios Singapore, serving as the trigger for their shift in travel perspective."
+      },
+      {
+        "concept": "Family-Friendly",
+        "reason": "A new travel consideration added by the user based on the experience of their parents' happiness, marking the maturity and inclusivity of their travel style."
+      },
+      {
+        "concept": "Next Year's Plan",
+        "reason": "A concrete action following the implementation of the 'family-friendly' philosophy: the commitment to accompany their father on a journey along the Qinghai-Tibet Railway."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "life_events",
+      "multihop_12"
+    ],
+    "reasoning": "Extracts emotional feedback (Parents' Happiness) from a specific event (Universal Studios Singapore), elevates it to a value shift (Family-Friendly), and finally solidifies it into a future action plan (accompanying father on a trip next year), demonstrating the user's journey of personal growth."
+  },
+  {
+    "id": "q_093",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Before every trip to Europe, I discuss the local historical background with my father. Although he has only been to Beijing and Shanghai, as a retired middle school geography teacher, his former obsession with train timetables is now fully dedicated to researching the Qinghai-Tibet Railway line we plan to visit next year.",
+    "trigger_concept": "Lin Jianguo",
+    "candidate_set": [
+      {
+        "concept": "Historical Background",
+        "reason": "The core content of the user's conversations with their father, reflecting the father's value as a 'historical consultant'."
+      },
+      {
+        "concept": "Train Timetables",
+        "reason": "The father's collection hobby from his youth, now transformed into a specific tool for researching the Qinghai-Tibet Railway route."
+      },
+      {
+        "concept": "Qinghai-Tibet Railway",
+        "reason": "The ultimate destination of the father's wish and the focal point of the joint travel plan between father and child."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_04",
+      "multihop_02"
+    ],
+    "reasoning": "Starting from the person (father), it connects his knowledge output (Historical Background) and hobbies (Train Timetables), finally converging on a shared future goal (Qinghai-Tibet Railway). This portrays the father's character profile and the parent-child interaction pattern."
+  },
+  {
+    "id": "q_094",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Amidst the extreme solitude and magnificent nature of my self-drive tour around Iceland, I rethought my career path. After returning home, I decided to transfer from product operations to user research. That experience helped me find a work direction I am more passionate about.",
+    "trigger_concept": "2021",
+    "candidate_set": [
+      {
+        "concept": "Iceland",
+        "reason": "The travel destination during the user's gap period in 2021, serving as the physical space for their career reflection."
+      },
+      {
+        "concept": "Sense of Solitude",
+        "reason": "The core psychological experience of the user during their trip to Iceland, acting as an emotional catalyst that triggered deep self-reflection."
+      },
+      {
+        "concept": "Job Transfer",
+        "reason": "The outcome of the career decision made by the user after the transformative experience in Iceland, marking a key turning point from operations to user research."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "life_events",
+      "emotion_07"
+    ],
+    "reasoning": "Locates the place (Iceland) from the time node (2021), deeply analyzes the psychological atmosphere of that location (Solitude), and finally deduces the career behavioral change (Job Transfer) resulting from that experience. This represents a typical 'Environment-Psychology-Behavior' causal chain."
+  },
+  {
+    "id": "q_095",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "With my Sony A7C II paired with a 20-70mm lens, I love capturing street humanistic moments in natural light, just like photographing lanterns in Hoi An or snapping candid shots of passersby on the streets of Rome. I dislike those overly retouched portrait photos.",
+    "trigger_concept": "Sony A7C II",
+    "candidate_set": [
+      {
+        "concept": "20-70mm Lens",
+        "reason": "A core component of the user's photography equipment, closely related to their preferred focal length and shooting style."
+      },
+      {
+        "concept": "Natural Light",
+        "reason": "The primary principle of the user's photography style, determining their choice of shooting times and scenes."
+      },
+      {
+        "concept": "Hoi An Lanterns",
+        "reason": "One of the typical scene examples where the user applies the aforementioned equipment and style for creation."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "behavior_03",
+      "preferences"
+    ],
+    "reasoning": "Expands from the core device (camera) to the accompanying lens, then elaborates on the shooting principle (Natural Light), and finally provides examples of application scenarios (Hoi An). This is a direct descriptive association regarding the user's photography hobby."
+  },
+  {
+    "id": "q_096",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "I don't buy small commodities from Yiwu; instead, I collect refrigerator magnets, local postcards, and practical tableware from each city. For instance, the ceramic plate I bought in Florence serves as both a souvenir and a daily-use item.",
+    "trigger_concept": "Travel Souvenirs",
+    "candidate_set": [
+      {
+        "concept": "Refrigerator Magnets",
+        "reason": "The user's preferred category for souvenirs, following the 'one per city' rule."
+      },
+      {
+        "concept": "Postcards",
+        "reason": "A preferred souvenir type for the user, featuring social or recording attributes for sending to oneself or friends."
+      },
+      {
+        "concept": "Tableware",
+        "reason": "A souvenir category valued by the user for its practicality, reflecting their pragmatic consumption philosophy."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "preferences",
+      "behavior_03"
+    ],
+    "reasoning": "Starting from the broad concept of 'souvenirs,' this lists three specific subcategories explicitly preferred by the user (refrigerator magnets, postcards, tableware), representing a direct classification association based on clear user preferences."
+  },
+  {
+    "id": "q_097",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "During my subway commute, I browse Xiaohongshu to collect images of potential travel destinations and organize my inspiration boards. I get particularly excited when I see places on my Bucket List, such as the Norwegian Fjords or Machu Picchu in Peru.",
+    "trigger_concept": "Subway",
+    "candidate_set": [
+      {
+        "concept": "Xiaohongshu",
+        "reason": "The primary platform where the user gathers travel inspiration and images during their commute."
+      },
+      {
+        "concept": "Bucket List",
+        "reason": "The list of dream destinations in the user's mind, which is the focal point of their content browsing."
+      },
+      {
+        "concept": "Norwegian Fjords",
+        "reason": "A specific destination on the user's Bucket List that serves as a concrete example triggering their excitement."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "daily_habits",
+      "travel_background"
+    ],
+    "reasoning": "This deduces behavior (browsing Xiaohongshu) from the scenario (subway commute), focuses on the core content of that behavior (Bucket List), and finally specifies an instance from the list (Norwegian Fjords), reflecting the user's daily information-gathering habits."
+  },
+  {
+    "id": "q_098",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "On the last weekend of every month, I organize the photos I took during the month, color-grade and archive them, then select nine to post on WeChat Moments or write a short travel blog post to document snippets of short trips, like those to Dali.",
+    "trigger_concept": "Last Weekend of the Month",
+    "candidate_set": [
+      {
+        "concept": "Travel Blog",
+        "reason": "One of the output formats after the user organizes photos, used for in-depth recording of travel experiences."
+      },
+      {
+        "concept": "WeChat Moments",
+        "reason": "The primary social channel where the user shares their selected photos (nine images)."
+      },
+      {
+        "concept": "Dali",
+        "reason": "A typical destination for the user's short trips and a common source of material for their monthly organization."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "daily_habits",
+      "emotion_01"
+    ],
+    "reasoning": "This associates a fixed time (last weekend of the month) with a fixed behavior (organizing photos), then extends to the behavior's outputs (blog/WeChat Moments) and content material (Dali), describing the user's regular life rhythm."
+  },
+  {
+    "id": "q_099",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Ah Jie once invited me to hike the Milford Track in New Zealand. That experience made me fall in love with natural scenery, but it also made me realize my physical limits; I'm not suited for purely hardcore outdoor activities and prefer 'comfortable hiking' instead.",
+    "trigger_concept": "Ah Jie",
+    "candidate_set": [
+      {
+        "concept": "New Zealand",
+        "reason": "The destination Ah Jie invited the user to visit, marking the starting point of the user's exposure to hardcore outdoor activities."
+      },
+      {
+        "concept": "Milford Track",
+        "reason": "A specific hardcore hiking route that served as a testing ground for the user to assess their physical limits."
+      },
+      {
+        "concept": "Comfortable Hiking",
+        "reason": "The user's self-defined travel style established after the experience on the Milford Track."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_10",
+      "behavior_11"
+    ],
+    "reasoning": "Starting from a person (Ah Jie), this introduces a specific event (hiking in New Zealand), then derives the user's style positioning (comfortable hiking) through feedback from that event (limited stamina), reflecting a process of self-awareness influenced by others."
+  },
+  {
+    "id": "q_100",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "While learning basic Italian, I imagine myself standing in front of the Uffizi Gallery or drinking coffee on the streets of Florence. This combination of language learning and travel anticipation keeps me highly motivated.",
+    "trigger_concept": "Italian Language",
+    "candidate_set": [
+      {
+        "concept": "Uffizi Gallery",
+        "reason": "A specific cultural landmark the user associates with while learning Italian, representing their interest in deep cultural and historical tours."
+      },
+      {
+        "concept": "Florence",
+        "reason": "A city the user has visited and deeply loves, serving as the primary setting for their language learning scenario simulations."
+      },
+      {
+        "concept": "Coffee",
+        "reason": "A daily activity the user must do in European cities like Florence, acting as a link between language learning and life experiences."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "daily_habits",
+      "travel_background"
+    ],
+    "reasoning": "This jumps from a learning behavior (learning Italian) to an imagined scene (Uffizi Gallery), then details a specific activity within that scene (drinking coffee). It requires a comprehensive construction combining the user's travel experiences, interests, and daily habits."
+  }
+]

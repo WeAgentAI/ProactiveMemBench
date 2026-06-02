@@ -1,0 +1,2400 @@
+[
+  {
+    "id": "q_001",
+    "trigger_type": "Time-related memory association",
+    "question": "The 6:30 AM alarm went off on Tuesday morning; getting ready to head out.",
+    "trigger_concept": "Tuesday/Thursday mornings",
+    "candidate_set": [
+      {
+        "concept": "Chen Yu",
+        "reason": "The user has a habit of meeting up with colleague Chen Yu at 6:30 AM on Tuesdays and Thursdays for LSD training."
+      },
+      {
+        "concept": "Binjiang Running Track",
+        "reason": "This is the specific location where the user and Chen Yu go for their Tuesday/Thursday morning runs."
+      },
+      {
+        "concept": "Fasted state",
+        "reason": "The user habitually drinks a cup of black coffee and performs activation training on an empty stomach immediately after waking up."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the specific morning workout time with a regular running partner, location, and the user's unique habit of training in a fasted state."
+  },
+  {
+    "id": "q_002",
+    "trigger_type": "Time-related memory association",
+    "question": "Encountered several tricky bugs right before last night's project launch.",
+    "trigger_concept": "Project launch pressure",
+    "candidate_set": [
+      {
+        "concept": "HIIT training",
+        "reason": "The user's specific coping behavior for anxiety triggered by code bugs is performing high-intensity interval running."
+      },
+      {
+        "concept": "Noise-canceling headphones",
+        "reason": "The user wears noise-canceling headphones to block out environmental sounds while running to clear their mind."
+      },
+      {
+        "concept": "Mental clarity",
+        "reason": "This is the emotional regulation goal the user aims to achieve through exercise-induced exhaustion."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Links the work stress trigger to the user's specific emotional coping mechanisms (exercise type, equipment, and psychological goals)."
+  },
+  {
+    "id": "q_003",
+    "trigger_type": "Time-related memory association",
+    "question": "Planning to enjoy a good meal for this Saturday's cheat meal.",
+    "trigger_concept": "Saturday cheat meal",
+    "candidate_set": [
+      {
+        "concept": "Guilt-free",
+        "reason": "The user schedules cheat meals on Saturdays to gain psychological compensation after strictly controlling their diet on weekdays, without feeling guilty."
+      },
+      {
+        "concept": "Long-distance training",
+        "reason": "Saturday mornings are typically reserved for the user's long-distance runs, which build up the metabolic allowance for the evening's cheat meal."
+      },
+      {
+        "concept": "Sense of satisfaction",
+        "reason": "The cheat meal is not just a dietary act but a crucial moment for the user to gain psychological satisfaction and self-reward."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the timing of the cheat meal with the surrounding training schedule and deeper psychological motivations."
+  },
+  {
+    "id": "q_004",
+    "trigger_type": "Time-related memory association",
+    "question": "Looking back to 2021, when I completed my first Hangzhou Marathon.",
+    "trigger_concept": "2021 Hangzhou Marathon",
+    "candidate_set": [
+      {
+        "concept": "Runner identity",
+        "reason": "The first marathon in 2021 was a key milestone where the user transitioned from simply losing weight to establishing a 'runner' identity."
+      },
+      {
+        "concept": "Recalling original intentions",
+        "reason": "This event marked a fundamental shift in the user's motivation for exercise, serving as an important node for reflecting on their original goals."
+      },
+      {
+        "concept": "Family pride",
+        "reason": "After seeing the marathon medal, the user's father, Lin Jianguo, changed his attitude and began to feel proud of his son."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Links a specific event from a particular year to its profound impact on the user's self-identity and changes in family dynamics."
+  },
+  {
+    "id": "q_005",
+    "trigger_type": "Time-related memory association",
+    "question": "Recalling the experience in 2023 when I had to stop training for two months.",
+    "trigger_concept": "2023 training hiatus",
+    "candidate_set": [
+      {
+        "concept": "Right knee Iliotibial Band Syndrome",
+        "reason": "This was the specific injury that caused the user to stop training in 2023."
+      },
+      {
+        "concept": "Sports anatomy",
+        "reason": "This injury prompted the user to systematically study sports anatomy and stop training blindly."
+      },
+      {
+        "concept": "Injury prevention",
+        "reason": "This setback made the user deeply realize the importance of scientific training and recovery for preventing injuries."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the period of training suspension with the specific name of the injury and the resulting changes in cognition and behavior."
+  },
+  {
+    "id": "q_006",
+    "trigger_type": "Time-related memory association",
+    "question": "Put down your phone exactly at 23:00 every night.",
+    "trigger_concept": "23:00 Sleep Routine",
+    "candidate_set": [
+      {
+        "concept": "Muscle Recovery",
+        "reason": "The user's primary goal in strictly maintaining sleep hours is to facilitate muscle recovery and growth."
+      },
+      {
+        "concept": "7.5 Hours of Sleep",
+        "reason": "This is the specific sleep duration the user calculated to ensure optimal recovery results."
+      },
+      {
+        "concept": "Schedule Discipline",
+        "reason": "Strictly adhering to a bedtime reflects the user's self-discipline and sense of order as an intermediate fitness enthusiast."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the bedtime with its underlying physiological goals (muscle recovery) and specific quantitative metrics."
+  },
+  {
+    "id": "q_007",
+    "trigger_type": "Time-related memory association",
+    "question": "It's a sunny Sunday afternoon, perfect for doing something to relax.",
+    "trigger_concept": "Sunday Active Recovery",
+    "candidate_set": [
+      {
+        "concept": "Massage Gun",
+        "reason": "The user habitually uses a massage gun on Sundays for deep relaxation of the outer thighs and calves."
+      },
+      {
+        "concept": "Foam Roller",
+        "reason": "This is another common relaxation tool used in the user's Sunday active recovery routine."
+      },
+      {
+        "concept": "Yoga",
+        "reason": "One of the user's active recovery options on Sunday afternoons, used to improve flexibility and relax the mind and body."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the Sunday recovery time slot with the user's specific recovery methods and tools."
+  },
+  {
+    "id": "q_008",
+    "trigger_type": "Time-related memory association",
+    "question": "Arrive at the gym at 19:30 every day after work.",
+    "trigger_concept": "Post-Work Time Slot",
+    "candidate_set": [
+      {
+        "concept": "Lefits Wensan Road Branch",
+        "reason": "This is the specific branch of the gym the user frequently visits, located 500 meters below their office."
+      },
+      {
+        "concept": "Strength Training",
+        "reason": "The user's main training content during evening sessions is 60-90 minutes of strength training."
+      },
+      {
+        "concept": "ON Whey Protein",
+        "reason": "The user habitually consumes this brand of protein powder immediately after finishing evening strength training."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the evening training time with the specific training location, training type, and post-workout nutrition habits."
+  },
+  {
+    "id": "q_009",
+    "trigger_type": "Time-related memory association",
+    "question": "It's time to push for heavy squat weights again.",
+    "trigger_concept": "Heavy Squats",
+    "candidate_set": [
+      {
+        "concept": "Wang Qiang",
+        "reason": "The user's friend and former personal trainer, Wang Qiang, provides spotting support when the user attempts heavy weights."
+      },
+      {
+        "concept": "Spotting",
+        "reason": "When performing heavy squats, the user relies on safety measures provided by a partner."
+      },
+      {
+        "concept": "Squat 1.5x Bodyweight Goal",
+        "reason": "This is the specific quantitative squat training goal for the user's current phase, driving their pursuit of heavy weights."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the moment of heavy training with key supporting personnel, safety behaviors, and long-term goals."
+  },
+  {
+    "id": "q_010",
+    "trigger_type": "Time-related memory association",
+    "question": "Just finished half-marathon training, breaking a new pace record.",
+    "trigger_concept": "Breaking Half-Marathon PB",
+    "candidate_set": [
+      {
+        "concept": "Strava Check-in",
+        "reason": "After achieving a record, the user's habitual behavior is to share data on Strava to gain social validation."
+      },
+      {
+        "concept": "Mastering Excitement",
+        "reason": "The core emotional experience achieving a PR brings to the user is a sense of accomplishment and control over their body."
+      },
+      {
+        "concept": "Garmin Forerunner 265",
+        "reason": "This is the specific watch device the user uses to record running data and pace."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the moment of achieving a result with the user's sharing habits, emotional feedback, and recording devices used."
+  },
+  {
+    "id": "q_011",
+    "trigger_type": "Time-related memory association",
+    "question": "Back home for the weekend, Mom is busy in the kitchen again.",
+    "trigger_concept": "Mother Zhang Hui",
+    "candidate_set": [
+      {
+        "concept": "Braised beef",
+        "reason": "A typical high-protein dish prepared by Mother Zhang Hui for the user."
+      },
+      {
+        "concept": "High-protein dishes",
+        "reason": "The primary way Mother supports the user's fitness journey, specifically through tailored meal preparation."
+      },
+      {
+        "concept": "Family support",
+        "reason": "Mother's actions reflect both logistical backing and emotional care from the family toward the user's fitness goals."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associating the scene of Mother's presence with her specific supportive actions (cooking) and the underlying emotional significance."
+  },
+  {
+    "id": "q_012",
+    "trigger_type": "Time-related memory association",
+    "question": "Dad has been staring blankly at the medals on the wall lately.",
+    "trigger_concept": "Father Lin Jianguo",
+    "candidate_set": [
+      {
+        "concept": "Change in attitude",
+        "reason": "Father shifted from initially discouraging exercise due to knee concerns to feeling proud upon seeing the medals."
+      },
+      {
+        "concept": "Safety of supplements",
+        "reason": "After his change in attitude, Father occasionally asks whether the supplements the user takes are safe, showing his concern."
+      },
+      {
+        "concept": "Marathon medal",
+        "reason": "This serves as the key visual evidence that prompted Father's change in perspective."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Linking the detail of Father focusing on the medals to the dynamic evolution of his mindset and his current points of interest."
+  },
+  {
+    "id": "q_013",
+    "trigger_type": "Time-related memory association",
+    "question": "Analyzing last week's training data using Excel.",
+    "trigger_concept": "Excel records",
+    "candidate_set": [
+      {
+        "concept": "Progressive overload",
+        "reason": "The core purpose of the user analyzing Excel data is to monitor and plan the progressive overload curve for strength."
+      },
+      {
+        "concept": "Programmer mindset",
+        "reason": "As a backend engineer, the user tends to manage training through data-driven and logical approaches (such as using Excel)."
+      },
+      {
+        "concept": "Load curve",
+        "reason": "This is the key metric that the user specifically analyzes and visualizes within Excel."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Connecting the act of using a specific tool to its analytical purpose, professional thinking habits, and the specific metrics being analyzed."
+  },
+  {
+    "id": "q_014",
+    "trigger_type": "Time-related memory association",
+    "question": "First thing in the morning, I drink a cup of black coffee.",
+    "trigger_concept": "Morning black coffee ritual",
+    "candidate_set": [
+      {
+        "concept": "Core activation",
+        "reason": "After drinking coffee, the user typically performs 30 minutes of core activation or cardio."
+      },
+      {
+        "concept": "Alertness switch",
+        "reason": "Black coffee helps the user rapidly transition from a sleepy state to an alert and focused mode for work or training."
+      },
+      {
+        "concept": "Fasted state",
+        "reason": "The user is accustomed to drinking black coffee on an empty stomach to kickstart metabolism."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associating the morning dietary habit with subsequent training content and the physiological or psychological effects of this habit."
+  },
+  {
+    "id": "q_015",
+    "trigger_type": "Time-related memory association",
+    "question": "Race day has arrived; time to put on those red shoes.",
+    "trigger_concept": "Race day performance",
+    "candidate_set": [
+      {
+        "concept": "Nike Vaporfly 3",
+        "reason": "These are the high-performance running shoes the user reserves specifically for races."
+      },
+      {
+        "concept": "Optimal gear condition",
+        "reason": "On race day, the user selects the best-performing equipment to ensure peak performance."
+      },
+      {
+        "concept": "Full marathon PB",
+        "reason": "The user's goal when wearing race shoes is often to chase a personal best (such as a 3:45 finish)."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Linking the race scenario to specific competition gear and the corresponding target performance times."
+  },
+  {
+    "id": "q_016",
+    "trigger_type": "Time-related memory association",
+    "question": "For daily jogging training, I still wear that pair with good support.",
+    "trigger_concept": "Asics Kayano 30 Training Run",
+    "candidate_set": [
+      {
+        "concept": "Running shoe rotation",
+        "reason": "The user strictly distinguishes and uses different running shoes based on training type (race vs. daily)."
+      },
+      {
+        "concept": "Injury prevention",
+        "reason": "Choosing the supportive Kayano 30 for daily training is aimed at reducing cumulative damage and preventing injuries."
+      },
+      {
+        "concept": "LSD training",
+        "reason": "These shoes are primarily used for daily endurance training scenarios such as Long Slow Distance (LSD) runs."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the choice of daily training shoes with the user's equipment management strategy (rotation) and the underlying health considerations."
+  },
+  {
+    "id": "q_017",
+    "trigger_type": "Time-related memory association",
+    "question": "My mind feels a bit cluttered during work breaks; I need a moment of quiet.",
+    "trigger_concept": "Sorting out code logic",
+    "candidate_set": [
+      {
+        "concept": "Shokz OpenRun",
+        "reason": "The user often wears bone conduction headphones during stress-relief exercises or when needing to isolate ambient noise."
+      },
+      {
+        "concept": "Ambient noise isolation",
+        "reason": "The user wears headphones to block out distractions, helping to focus or clear their mind."
+      },
+      {
+        "concept": "Sense of tranquility",
+        "reason": "This is the psychological state the user seeks after resolving anxiety or mental clutter."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the suboptimal work state with the user's common regulatory tools, behavioral methods, and desired psychological outcomes."
+  },
+  {
+    "id": "q_018",
+    "trigger_type": "Time-related memory association",
+    "question": "After training, my muscles feel a bit sore; it's time to do this.",
+    "trigger_concept": "Muscle recovery",
+    "candidate_set": [
+      {
+        "concept": "Contrast water therapy",
+        "reason": "This is a preferred advanced recovery method for the user to alleviate muscle soreness."
+      },
+      {
+        "concept": "Weekly sports massage",
+        "reason": "A deep recovery session the user performs regularly, typically scheduled when training intensity is high."
+      },
+      {
+        "concept": "Golden window",
+        "reason": "The user is well aware of the time sensitivity regarding nutrient supplementation and recovery post-training."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates post-training physical sensations with the specific professional recovery methods and time-awareness concepts the user employs."
+  },
+  {
+    "id": "q_019",
+    "trigger_type": "Time-related memory association",
+    "question": "From Monday to Friday at noon, I always open my lunchbox.",
+    "trigger_concept": "Bringing homemade bento on weekdays",
+    "candidate_set": [
+      {
+        "concept": "Strict control of oil and salt",
+        "reason": "The core principle behind the user's homemade bento is to maintain low body fat and good health."
+      },
+      {
+        "concept": "Meal prep and portioning",
+        "reason": "To bring lunch on weekdays, the user needs to prepare and portion ingredients in advance."
+      },
+      {
+        "concept": "Dietary control",
+        "reason": "Bringing a homemade bento is a concrete manifestation of the user executing a strict dietary control plan."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the weekday lunch habit with the underlying dietary principles, preparation work, and overall strategy."
+  },
+  {
+    "id": "q_020",
+    "trigger_type": "Time-related memory association",
+    "question": "Every time I finish a long run, I check the route on this app.",
+    "trigger_concept": "Strava route",
+    "candidate_set": [
+      {
+        "concept": "Social validation",
+        "reason": "The user shares routes and data on Strava to gain likes and recognition from the running community."
+      },
+      {
+        "concept": "WeChat Moments sharing",
+        "reason": "Besides Strava, the user also shares data screenshots to WeChat Moments to reinforce their sense of self-efficacy."
+      },
+      {
+        "concept": "Identity reinforcement",
+        "reason": "By recording and sharing running data, the user continuously reinforces their identity as a 'runner'."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the behavior of checking exercise routes with social motivations, cross-platform sharing habits, and the role in identity construction."
+  },
+  {
+    "id": "q_021",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "The recent project launch has been incredibly stressful; the code bugs are making me really frustrated.",
+    "trigger_concept": "Code Bug Anxiety",
+    "candidate_set": [
+      {
+        "concept": "HIIT Training",
+        "reason": "The user habitually uses high-intensity interval running to cope with anxiety and clear their mind."
+      },
+      {
+        "concept": "Noise-Canceling Headphones",
+        "reason": "Essential gear for the user when doing HIIT to relieve stress, used to block out environmental noise."
+      },
+      {
+        "concept": "Mental Clarity",
+        "reason": "The psychological state the user seeks through extreme exhaustion; it is the core goal for coping with frustration."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggers the user's specific emotional coping mechanism (HIIT + headphones) and expected psychological effect based on current work stress."
+  },
+  {
+    "id": "q_022",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "I finally broke my half-marathon personal record; it feels amazing!",
+    "trigger_concept": "Breaking Half-Marathon PB",
+    "candidate_set": [
+      {
+        "concept": "Strava Check-in",
+        "reason": "A habitual behavior for the user after achieving a record, used to log data."
+      },
+      {
+        "concept": "Social Validation",
+        "reason": "The psychological satisfaction the user gains by sharing data on WeChat Moments or within the community."
+      },
+      {
+        "concept": "Excitement of Mastery",
+        "reason": "The core emotional experience generated within the user after achieving a goal."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggers the user's sharing behavior, social needs, and internal emotional feedback based on an achievement event."
+  },
+  {
+    "id": "q_023",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "My knee feels a bit uncomfortable; I'm worried I might get injured again.",
+    "trigger_concept": "Fear",
+    "candidate_set": [
+      {
+        "concept": "2023 ITBS Injury",
+        "reason": "The user previously stopped training for two months due to Iliotibial Band Syndrome; this is the root memory of their fear."
+      },
+      {
+        "concept": "Sports Anatomy",
+        "reason": "The injury experience prompted the user to systematically study this discipline to avoid blind training."
+      },
+      {
+        "concept": "Persistence in Rehabilitation",
+        "reason": "Past injury experiences have left the user with a profound memory and emphasis on the recovery process."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggers specific past traumatic events (ITBS) and the resulting cognitive changes (learning anatomy) based on concerns about injury."
+  },
+  {
+    "id": "q_024",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "Dad actually praised my marathon performance recently and asked if the supplements I take are safe.",
+    "trigger_concept": "Father Lin Jianguo's Change in Attitude",
+    "candidate_set": [
+      {
+        "concept": "Marathon Medal",
+        "reason": "The key trigger for the father's change in attitude; the medium through which he shifted from discouragement to pride."
+      },
+      {
+        "concept": "Family Pride",
+        "reason": "The father's current emotional state regarding his son's athletic achievements."
+      },
+      {
+        "concept": "Father's Question About Supplements",
+        "reason": "A specific interactive behavior arising after the father's change in attitude, showing concern for supplement safety."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggers the specific object causing the change (the medal) and current interaction details (questions about supplements) based on the father's shift in attitude."
+  },
+  {
+    "id": "q_025",
+    "trigger_type": "Emotion-Related Memory Association",
+    "question": "Every time I go home, Mom makes me braised beef; it feels especially warm.",
+    "trigger_concept": "Mother Zhang Hui's Braised Beef",
+    "candidate_set": [
+      {
+        "concept": "Family Support",
+        "reason": "The emotional backing represented by the mother's actions; it is the family source of the user's healthy diet."
+      },
+      {
+        "concept": "High-Protein Dishes",
+        "reason": "The type of food the mother specifically prepares, aligning with the user's fitness nutrition needs."
+      },
+      {
+        "concept": "Zhang Hui",
+        "reason": "The specific person entity performing this act of care."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggers concepts of underlying emotional support and personal relationships based on a specific food item."
+  },
+  {
+    "id": "q_026",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Saturday night's cheat meal tasted guilt-free.",
+    "trigger_concept": "Guilt-free feeling",
+    "candidate_set": [
+      {
+        "concept": "Saturday cheat meal",
+        "reason": "A strictly scheduled node in the user's diet plan where this emotion arises."
+      },
+      {
+        "concept": "Psychological compensation",
+        "reason": "The function of the cheat meal at a psychological level, serving as a reward for a week of strict control."
+      },
+      {
+        "concept": "Sense of satisfaction",
+        "reason": "The direct emotional experience the user gains while enjoying delicious food."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggers specific diet plan arrangements and their psychological mechanisms (compensation and satisfaction) from an emotional state."
+  },
+  {
+    "id": "q_027",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Having a spotter while hitting heavy weights on squats makes me feel very secure.",
+    "trigger_concept": "Sense of security",
+    "candidate_set": [
+      {
+        "concept": "Wang Qiang spotting",
+        "reason": "The specific person and behavior providing security; the personal trainer friend provides spotting during heavy lifts."
+      },
+      {
+        "concept": "Lifting assistance",
+        "reason": "The specific assisting behavior that ensures training safety."
+      },
+      {
+        "concept": "Wang Qiang",
+        "reason": "The key social entity performing the spotting action."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggers the specific spotter (Wang Qiang) and the concrete actions they provide from the sense of security."
+  },
+  {
+    "id": "q_028",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Recalling failing the fitness test in my sophomore year feels like a lifetime ago.",
+    "trigger_concept": "Memory of original intention",
+    "candidate_set": [
+      {
+        "concept": "2021 Hangzhou Marathon identity",
+        "reason": "The pivotal turning point marking the huge transformation from failing a fitness test to establishing a 'runner' identity."
+      },
+      {
+        "concept": "Runner identity",
+        "reason": "The user's current core self-perception, contrasting with their past frail physique."
+      },
+      {
+        "concept": "2021 Hangzhou Marathon",
+        "reason": "The key milestone event that established this identity."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Triggers key milestone events regarding identity transformation and current self-identification from memories of past setbacks."
+  },
+  {
+    "id": "q_029",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Waking up at 6:30 AM every day for black coffee makes me feel like I have the whole day under control.",
+    "trigger_concept": "Morning sense of control",
+    "candidate_set": [
+      {
+        "concept": "Morning black coffee ritual",
+        "reason": "The specific habitual behavior that triggers the sense of control."
+      },
+      {
+        "concept": "Schedule discipline",
+        "reason": "The self-discipline and life order reflected behind the strict early rising."
+      },
+      {
+        "concept": "06:30 wake-up",
+        "reason": "The specific time entity that serves as the cornerstone of this habit."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggers specific morning ritual habits and the underlying trait of self-discipline from the emotion of control."
+  },
+  {
+    "id": "q_030",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Watching the weekly increasing weight curve in Excel gives me a great sense of accomplishment.",
+    "trigger_concept": "Sense of training completion",
+    "candidate_set": [
+      {
+        "concept": "Excel load curve",
+        "reason": "The specific tool format the user employs to record and analyze progressive overload."
+      },
+      {
+        "concept": "Programmer mindset",
+        "reason": "The mapping of the user's professional habit of using data analysis tools (Excel) to quantify training results."
+      },
+      {
+        "concept": "Progressive overload",
+        "reason": "The scientific training principle represented by the curve, which is the source of the sense of accomplishment."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Triggers the specific method of data recording (Excel curve) and the user's professional thinking characteristics from the sense of accomplishment."
+  },
+  {
+    "id": "q_031",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Using the massage gun to relax on Sunday evenings is the most peaceful moment of my week.",
+    "trigger_concept": "Sense of Tranquility",
+    "candidate_set": [
+      {
+        "concept": "Sunday Active Recovery",
+        "reason": "The time frame and activity context in which this emotion occurs."
+      },
+      {
+        "concept": "Massage Gun",
+        "reason": "The specific tool used for muscle relaxation that triggers the sense of tranquility."
+      },
+      {
+        "concept": "Muscle Relaxation",
+        "reason": "The physiological state during the activity, linked to mental peace."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggers specific recovery timing, tools, and physiological activities from the emotion of tranquility."
+  },
+  {
+    "id": "q_032",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Morning runs with Chen Yu on the Binjiang track; monitoring each other's pace is highly motivating.",
+    "trigger_concept": "Peer Pressure",
+    "candidate_set": [
+      {
+        "concept": "Chen Yu",
+        "reason": "The running partner entity for joint training and a source of motivation."
+      },
+      {
+        "concept": "Binjiang Track LSD",
+        "reason": "The specific location and content (Long Slow Distance) agreed upon for training."
+      },
+      {
+        "concept": "Tuesday/Thursday Mornings",
+        "reason": "The fixed schedule for this social training activity."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggers specific partners, locations, and fixed training times from the motivation brought by companions."
+  },
+  {
+    "id": "q_033",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Even without buying more sessions, discussing movement details with Wang Qiang gives me a sense of security.",
+    "trigger_concept": "Sense of Trust",
+    "candidate_set": [
+      {
+        "concept": "Wang Qiang",
+        "reason": "The personal trainer friend entity with whom a trust relationship has been established."
+      },
+      {
+        "concept": "Movement Details",
+        "reason": "The core content of their communication, reflecting professionalism."
+      },
+      {
+        "concept": "Technical Movements",
+        "reason": "The specific domain of communication, concerning training efficiency and safety."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggers specific interpersonal relationships (Wang Qiang) and professional communication content from the feeling of security."
+  },
+  {
+    "id": "q_034",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Standing at the starting line in my Vaporfly 3, my heart races but I am filled with anticipation.",
+    "trigger_concept": "Race Day Performance",
+    "candidate_set": [
+      {
+        "concept": "Nike Vaporfly 3",
+        "reason": "The racing shoes used specifically by the user; key equipment triggering the race scenario."
+      },
+      {
+        "concept": "Starting Line",
+        "reason": "The specific scene just before the race begins, triggering emotional fluctuations."
+      },
+      {
+        "concept": "Optimal Gear Condition",
+        "reason": "The user's psychological preset regarding equipment before the race, enhancing confidence."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggers specific race equipment, scenarios, and psychological presets from pre-race anticipation."
+  },
+  {
+    "id": "q_035",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Working towards a squat goal of 1.5 times my body weight, I proceed with every weight increase cautiously.",
+    "trigger_concept": "Squat Goal",
+    "candidate_set": [
+      {
+        "concept": "Squat Goal of 1.5x Body Weight",
+        "reason": "The user's specific quantified fitness goal, which is the source of the cautious emotion."
+      },
+      {
+        "concept": "Injury Prevention",
+        "reason": "The core motivation behind the caution, stemming from past injury lessons."
+      },
+      {
+        "concept": "2023 Training Hiatus Setback",
+        "reason": "The historical traumatic memory causing the user's current caution."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Triggers specific goal values, motivations (injury prevention), and historical lessons from the cautious attitude toward the goal."
+  },
+  {
+    "id": "q_036",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Although packing my own lunch for work is a hassle, seeing the clean, balanced nutrition brings me a sense of satisfaction.",
+    "trigger_concept": "Sense of Order",
+    "candidate_set": [
+      {
+        "concept": "Bringing lunch on weekdays",
+        "reason": "A specific behavioral habit that generates a sense of satisfaction."
+      },
+      {
+        "concept": "Dietary control",
+        "reason": "The core purpose and principle behind bringing your own lunch."
+      },
+      {
+        "concept": "Meal prep and portioning",
+        "reason": "The specific operational process to achieve dietary control, reflecting a sense of order."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggers specific dietary habits, principles, and operational details from the emotion of satisfaction."
+  },
+  {
+    "id": "q_037",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Although contrast water therapy is painful, I feel like my body's systems have been rebooted afterward.",
+    "trigger_concept": "Body Systems",
+    "candidate_set": [
+      {
+        "concept": "Contrast water therapy",
+        "reason": "A specific recovery method adopted by the user."
+      },
+      {
+        "concept": "Muscle recovery",
+        "reason": "The physiological effect this method aims to achieve."
+      },
+      {
+        "concept": "Active recovery",
+        "reason": "The categorical attribute of this behavior within the user's training plan."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Triggers specific recovery methods, their physiological purposes, and classifications from the sensation of a body reboot."
+  },
+  {
+    "id": "q_038",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Sharing my route on Strava and seeing likes from friends makes me very happy.",
+    "trigger_concept": "Social Validation",
+    "candidate_set": [
+      {
+        "concept": "Strava",
+        "reason": "The core platform the user uses for data tracking and social sharing."
+      },
+      {
+        "concept": "Strava route",
+        "reason": "The specific content carrier shared by the user."
+      },
+      {
+        "concept": "Sharing on WeChat Moments",
+        "reason": "Another parallel channel for the user to gain social validation, linked by memory."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggers specific social platforms, shared content, and other related sharing channels from the emotion of happiness."
+  },
+  {
+    "id": "q_039",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Going to bed promptly at 23:00 gives me a strong sense of security due to this regularity.",
+    "trigger_concept": "Sleep Discipline",
+    "candidate_set": [
+      {
+        "concept": "23:00 bedtime habit",
+        "reason": "The specific sleep time strictly adhered to by the user."
+      },
+      {
+        "concept": "Muscle recovery",
+        "reason": "The physiological purpose behind strict sleep, aimed at optimizing training results."
+      },
+      {
+        "concept": "Sleep routine",
+        "reason": "A systematic description of the user's overall sleep management."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Triggers specific sleep times, physiological purposes, and overall habit descriptions from the sense of security."
+  },
+  {
+    "id": "q_040",
+    "trigger_type": "Emotion-Linked Memory Association",
+    "question": "Running with bone conduction headphones while listening to music makes me feel very free.",
+    "trigger_concept": "Ambient Noise Isolation",
+    "candidate_set": [
+      {
+        "concept": "Shokz OpenRun",
+        "reason": "The specific brand and model of bone conduction headphones used by the user."
+      },
+      {
+        "concept": "Shokz headphones and HIIT",
+        "reason": "A specific memory association of this equipment in the user's high-intensity training scenarios."
+      },
+      {
+        "concept": "Equipment care",
+        "reason": "The user's emotional attitude towards their frequently used training gear."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Triggers specific equipment models, scenario associations (HIIT), and the user's attitude towards the gear from the feeling of freedom."
+  },
+  {
+    "id": "q_041",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "The recent project launch has been quite stressful; my mind feels cluttered.",
+    "trigger_concept": "Project launch stress",
+    "candidate_set": [
+      {
+        "concept": "HIIT Training",
+        "reason": "The user habitually uses high-intensity interval running to cope with anxiety triggered by code bugs, aiming to clear their mind."
+      },
+      {
+        "concept": "Noise-canceling headphones",
+        "reason": "When performing HIIT training to relieve stress, the user wears noise-canceling headphones to block out ambient noise."
+      },
+      {
+        "concept": "Mental clarity",
+        "reason": "This is the core psychological goal the user seeks after high-intensity exercise to counteract work-related irritability."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Links work stress to specific emotional coping mechanisms (HIIT + headphones) and the expected psychological state."
+  },
+  {
+    "id": "q_042",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I plan to have a proper meal this weekend to relax.",
+    "trigger_concept": "Weekend relaxation dining",
+    "candidate_set": [
+      {
+        "concept": "Saturday cheat meal",
+        "reason": "The user strictly schedules their cheat meal for Saturday night as a reward for a week of dietary control."
+      },
+      {
+        "concept": "Guilt-free",
+        "reason": "The user views the cheat meal as a planned psychological compensation, so they feel no guilt while eating it."
+      },
+      {
+        "concept": "Metabolic allowance accumulation",
+        "reason": "The user accumulates metabolic allowance through strict control during the week to enjoy the cheat meal to the fullest."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Connects the vague intention of relaxing with food to the user's specific 'Saturday cheat meal' system and its underlying psychological logic."
+  },
+  {
+    "id": "q_043",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I have to wake up early again tomorrow morning for a run.",
+    "trigger_concept": "Morning run plan",
+    "candidate_set": [
+      {
+        "concept": "06:30 Wake-up",
+        "reason": "The user's unwavering wake-up time on weekdays is 06:30, dedicated to morning workouts."
+      },
+      {
+        "concept": "Morning black coffee ritual",
+        "reason": "Drinking black coffee on an empty stomach after waking up is the user's standard routine for morning activation."
+      },
+      {
+        "concept": "Chen Yu",
+        "reason": "On Tuesday and Thursday mornings, the user meets with colleague Chen Yu at the Binjiang track for LSD training."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the intention to run in the morning with specific timing, a前置 habit (coffee), and a specific social partner (Chen Yu)."
+  },
+  {
+    "id": "q_044",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Leg day tonight; ready to push some heavy weights.",
+    "trigger_concept": "Heavy squats",
+    "candidate_set": [
+      {
+        "concept": "Wang Qiang",
+        "reason": "When the user attempts heavy lifts, gym friend Wang Qiang often provides spotting."
+      },
+      {
+        "concept": "Squat 1.5x bodyweight goal",
+        "reason": "The user's current explicit goal is to squat 1.5 times their body weight, which serves as the motivation for pushing heavy weights."
+      },
+      {
+        "concept": "Movement protection",
+        "reason": "Based on an ITBS injury experienced in 2023, the user now places great emphasis on safety protection when attempting极限 lifts."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Links the leg workout intention to a specific spotter, a long-term goal, and heightened safety awareness due to past injury history."
+  },
+  {
+    "id": "q_045",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Just finished a half marathon; the result was pretty good.",
+    "trigger_concept": "Running achievement",
+    "candidate_set": [
+      {
+        "concept": "Strava check-in",
+        "reason": "The user habitually shares data on Strava after achieving a record to gain social validation."
+      },
+      {
+        "concept": "Sense of control and excitement",
+        "reason": "Completing long distances or breaking a PB gives the user a strong sense of accomplishment and control."
+      },
+      {
+        "concept": "Breaking half marathon PB",
+        "reason": "The user's specific goal is to break the 1 hour 40 minutes barrier, which is the concrete benchmark for judging a result as 'good'."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Connects completing a run to the user's social sharing habits, psychological feedback mechanisms, and specific quantitative goals."
+  },
+  {
+    "id": "q_046",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Mom has prepared a huge feast again now that I'm home.",
+    "trigger_concept": "Family dinner",
+    "candidate_set": [
+      {
+        "concept": "Mother Zhang Hui",
+        "reason": "Mother Zhang Hui is the user's primary family supporter for a healthy diet and often prepares high-protein dishes."
+      },
+      {
+        "concept": "Braised beef",
+        "reason": "A typical high-protein dish specially prepared by the mother, aligning with the user's muscle-building goals."
+      },
+      {
+        "concept": "Family support",
+        "reason": "The mother's actions demonstrate logistical support and emotional validation for the user's fitness hobby."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the family dining scenario with specific family roles, typical dishes, and the underlying support dynamics."
+  },
+  {
+    "id": "q_047",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "My knees have been feeling a bit uncomfortable lately; I dare not train recklessly.",
+    "trigger_concept": "Knee discomfort",
+    "candidate_set": [
+      {
+        "concept": "2023 ITBS injury",
+        "reason": "The user previously suffered from right knee Iliotibial Band Syndrome (ITBS) and stopped training for two months, making them highly sensitive to such symptoms."
+      },
+      {
+        "concept": "Sports anatomy",
+        "reason": "The injury experience prompted the user to systematically study anatomy, preventing blind training."
+      },
+      {
+        "concept": "Father Lin Jianguo's change in attitude",
+        "reason": "The father previously advised against training due to concerns about knee injuries; the user's current caution may evoke memories of his past worries."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates physical discomfort with specific past injury history, the resulting knowledge updates, and the conflict and reconciliation of family perspectives."
+  },
+  {
+    "id": "q_048",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I need to log this week's training data.",
+    "trigger_concept": "Training log",
+    "candidate_set": [
+      {
+        "concept": "Excel load curve",
+        "reason": "The user is accustomed to using Excel to record weights and sets, analyzing progressive overload curves."
+      },
+      {
+        "concept": "Programmer mindset",
+        "reason": "As a backend engineer, the user prefers managing training via structured data (Excel) rather than relying solely on apps."
+      },
+      {
+        "concept": "Progressive overload",
+        "reason": "The core purpose of recording data is to scientifically achieve progressive overload, avoiding plateaus or injuries."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the act of logging with the user's unique tool preferences (Excel), the mapping of professional mindset, and core training principles."
+  },
+  {
+    "id": "q_049",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Dad asked me if these powders I'm taking are safe.",
+    "trigger_concept": "Father inquiring about supplements",
+    "candidate_set": [
+      {
+        "concept": "Father Lin Jianguo",
+        "reason": "The father holds traditional views and once believed exercise was harmful to health; although now proud, he remains skeptical about the safety of nutritional supplements."
+      },
+      {
+        "concept": "ON Whey Protein",
+        "reason": "The primary supplement brand the user takes daily, which is the specific object of the father's skepticism."
+      },
+      {
+        "concept": "Change in attitude",
+        "reason": "The father's shift from discouragement to pride, and now to inquiring about details, reflects the evolution of his attitude after recognizing his son's marathon medal."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the conversation content with the specific background of the questioner, the specific item being questioned, and the dynamics of the family relationship."
+  },
+  {
+    "id": "q_050",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "I need to properly relax my muscles on Sunday night.",
+    "trigger_concept": "Sunday recovery",
+    "candidate_set": [
+      {
+        "concept": "Sunday active recovery",
+        "reason": "The user's fixed schedule for Sunday afternoon/evening is active recovery, such as yoga or using a foam roller."
+      },
+      {
+        "concept": "Massage gun",
+        "reason": "The user frequently uses a massage gun to relax the outer thighs and calves, making it a key tool in the recovery routine."
+      },
+      {
+        "concept": "Iliotibial band relaxation",
+        "reason": "Given the history of ITBS, the outer thigh (iliotibial band) is a key area for the user to focus on for relaxation and vigilance."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the intention to recover with specific timing, tools used, and key body parts targeted due to specific injury history."
+  },
+  {
+    "id": "q_051",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Tomorrow's race means I need to pick the right shoes.",
+    "trigger_concept": "Choosing race shoes",
+    "candidate_set": [
+      {
+        "concept": "Nike Vaporfly 3",
+        "reason": "The user explicitly defines this running shoe as dedicated for races, distinguishing it from daily training shoes."
+      },
+      {
+        "concept": "Shoe rotation discipline",
+        "reason": "The user strictly adheres to a rotation strategy separating race shoes from training shoes to extend equipment lifespan and maintain performance."
+      },
+      {
+        "concept": "Optimal equipment condition",
+        "reason": "The purpose of selecting race shoes is to ensure the equipment is at peak performance on race day."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates race preparation with specific equipment models, the user's gear management strategy, and the underlying pursuit of performance."
+  },
+  {
+    "id": "q_052",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Heading straight to the gym after work.",
+    "trigger_concept": "Evening training",
+    "candidate_set": [
+      {
+        "concept": "Leke Sports Wensan Road Branch",
+        "reason": "This is the user's frequent gym located 500 meters below their office, making it the top choice after work."
+      },
+      {
+        "concept": "Evening strength training",
+        "reason": "The user's fixed routine on weekdays after 19:30 is 60-90 minutes of strength training."
+      },
+      {
+        "concept": "Golden window",
+        "reason": "This refers to the timing for protein shake consumption post-workout; the user places great importance on nutrient intake timing after training."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the intention to go to the gym after work with specific locations, training types, and subsequent nutritional habits."
+  },
+  {
+    "id": "q_053",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "My sleep quality has been quite good lately.",
+    "trigger_concept": "Sleep status",
+    "candidate_set": [
+      {
+        "concept": "23:00 bedtime habit",
+        "reason": "The user strictly ensures falling asleep before 23:00 to guarantee a continuous 7.5 hours of sleep."
+      },
+      {
+        "concept": "Muscle recovery",
+        "reason": "The core reason the user values sleep is to promote muscle repair and growth."
+      },
+      {
+        "concept": "Schedule discipline",
+        "reason": "Good sleep stems from the user's athlete-like self-discipline regarding their daily schedule."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the result of good sleep with specific time-based habits, physiological goals, and traits of self-discipline."
+  },
+  {
+    "id": "q_054",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "See you at the usual spot on Tuesday morning.",
+    "trigger_concept": "Tuesday morning workout appointment",
+    "candidate_set": [
+      {
+        "concept": "Binjiang Running Track",
+        "reason": "This is the specific location where the user and running partner Chen Yu meet every Tuesday and Thursday morning for LSD training."
+      },
+      {
+        "concept": "Chen Yu",
+        "reason": "The user's fixed morning running partner, a frontend colleague at the same company, with whom they mutually monitor pace."
+      },
+      {
+        "concept": "LSD training",
+        "reason": "Tuesday morning sessions typically consist of Long Slow Distance (LSD) runs, rather than interval training or strength work."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the appointment of time and place with specific partners, location names, and particular types of training content."
+  },
+  {
+    "id": "q_055",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Looking at the medals in the cabinet, I'm filled with emotion.",
+    "trigger_concept": "Reviewing medals",
+    "candidate_set": [
+      {
+        "concept": "2021 Hangzhou Marathon",
+        "reason": "The 2021 first marathon was a milestone for the user, marking the shift from weight loss to enjoying challenges and establishing their identity as a 'runner'."
+      },
+      {
+        "concept": "Runner identity affirmation",
+        "reason": "The medals represent not just achievements, but also symbolize the user's self-identity transformation from an ordinary person to a runner."
+      },
+      {
+        "concept": "Father Lin Jianguo's change in attitude",
+        "reason": "The medals also serve as key evidence in changing the father's traditional views and earning family pride."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the physical object of medals with the milestone events they represent, psychological identity shifts, and impacts on family relationships."
+  },
+  {
+    "id": "q_056",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Brought my own lunch today.",
+    "trigger_concept": "Bringing lunch from home",
+    "candidate_set": [
+      {
+        "concept": "Weekday bento boxes",
+        "reason": "The user consistently brings bento boxes on weekdays to strictly control oil and salt intake."
+      },
+      {
+        "concept": "Meal prepping and portioning",
+        "reason": "Bringing lunch from home presupposes that the user has engaged in advance meal prepping and portioning, demonstrating planning."
+      },
+      {
+        "concept": "Dietary control",
+        "reason": "The core motivation for bringing lunch is to enforce strict macronutrient management and dietary control."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [],
+    "reasoning": "Associates the act of bringing lunch with the user's daily habits, preparatory work, and core motivations."
+  },
+  {
+    "id": "q_057",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Want to try a new training plan.",
+    "trigger_concept": "New training plan",
+    "candidate_set": [
+      {
+        "concept": "Wang Qiang",
+        "reason": "The user frequently discusses training plan details and technical movements with Wang Qiang, a personal trainer friend, even after stopping paid sessions."
+      },
+      {
+        "concept": "Movement details",
+        "reason": "Influenced by a previous ITBS injury, the user pays special attention to the scientific accuracy of movement details when formulating new plans."
+      },
+      {
+        "concept": "Sports anatomy",
+        "reason": "The theoretical foundation for the user's plan formulation stems from self-studied knowledge of sports anatomy."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates the intention to create a plan with the consultation target, key focus areas, and sources of theoretical knowledge."
+  },
+  {
+    "id": "q_058",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "All cycling gear is checked and ready.",
+    "trigger_concept": "Cycling preparation",
+    "candidate_set": [
+      {
+        "concept": "Garmin Forerunner 265",
+        "reason": "The core device for recording the user's cycling data; battery levels and data synchronization must be ensured."
+      },
+      {
+        "concept": "Shokz OpenRun",
+        "reason": "Bone conduction headphones worn by the user while cycling, allowing them to listen to music while maintaining situational awareness for safety."
+      },
+      {
+        "concept": "Saturday long-distance training",
+        "reason": "Cycling is typically one of the long-distance training activities the user performs on Saturday mornings."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates gear checks with specific electronic device preferences and the typical time frame for this activity."
+  },
+  {
+    "id": "q_059",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Feeling exhausted but great after the workout.",
+    "trigger_concept": "Post-workout feelings",
+    "candidate_set": [
+      {
+        "concept": "Sense of workout completion",
+        "reason": "This feeling of being tired yet happy represents the 'sense of workout completion' the user pursues, reinforcing self-efficacy."
+      },
+      {
+        "concept": "ON Whey Protein",
+        "reason": "The standard post-workout routine is to immediately consume protein powder to initiate the recovery process."
+      },
+      {
+        "concept": "Muscle repair logic",
+        "reason": "The user understands that this fatigue results from micro-tears in the muscles, which is a necessary mechanism for subsequent supercompensation (muscle growth)."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [],
+    "reasoning": "Associates subjective feelings with psychological satisfaction, immediate follow-up actions, and underlying physiological understanding."
+  },
+  {
+    "id": "q_060",
+    "trigger_type": "Behavioral pattern-related memory association",
+    "question": "Time to get back on track with my diet; I ate too much during the holiday.",
+    "trigger_concept": "Post-holiday diet recovery",
+    "candidate_set": [
+      {
+        "concept": "MyFitnessPal data",
+        "reason": "The user habitually uses this app to calculate calories and macronutrients to quickly return to their routine."
+      },
+      {
+        "concept": "Brown rice",
+        "reason": "A typical staple food choice for the user during recovery periods, replacing the high-oil, high-sugar carbohydrates consumed during the holiday."
+      },
+      {
+        "concept": "Psychological compensation",
+        "reason": "The user views cheat meals as rewards, while post-holiday control serves to balance this prior psychological compensation and restore a sense of order."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [],
+    "reasoning": "Associates the intention to resume dieting with specific management tools, typical food choices, and deeper psychological balancing mechanisms."
+  },
+  {
+    "id": "q_061",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "When mentioning push-pull-legs split training at Lefits on Wensan Road after work, it naturally brings to mind the specific safety partners in that scenario and the spotting mechanisms used when lifting heavy weights.",
+    "trigger_concept": "Lefits Wensan Road Branch",
+    "candidate_set": [
+      {
+        "concept": "Wang Qiang",
+        "reason": "As a personal trainer friend met at the gym, he is the user's fixed spotter for heavy lifting sessions at Lefits."
+      },
+      {
+        "concept": "Movement Spotting",
+        "reason": "When attempting极限 weights like squats, the user relies on Wang Qiang for physical spotting and detailed form guidance."
+      },
+      {
+        "concept": "1.5x Bodyweight Squat Goal",
+        "reason": "This is the core progression goal for the user's leg training at Lefits and the primary motivation for seeking a spotter."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_02",
+      "entity_06"
+    ],
+    "reasoning": "Directly associating the training location with key figures and specific training goals within that scene represents an explicit contextual link."
+  },
+  {
+    "id": "q_062",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "When discussing the preciousness of the Nike Vaporfly 3 as a race-day shoe, the subconscious naturally contrasts it with the cushioned running shoes used for daily training and their corresponding long-distance run scenarios.",
+    "trigger_concept": "Nike Vaporfly 3",
+    "candidate_set": [
+      {
+        "concept": "Asics Kayano 30",
+        "reason": "The user clearly distinguishes between race shoes and training shoes; the Kayano 30 is their dedicated equipment for daily runs and LSD sessions."
+      },
+      {
+        "concept": "Saturday Long Run",
+        "reason": "This is the primary training scenario where the Asics Kayano 30 is used, complementing the race-day scenarios for the Vaporfly."
+      },
+      {
+        "concept": "Shoe Rotation Discipline",
+        "reason": "The user strictly follows an equipment management strategy of 'using the best steel for the cutting edge,' reflecting meticulous care for shoe lifespan and performance."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_03",
+      "behavior_06"
+    ],
+    "reasoning": "A direct association based on the binary opposition of equipment functions (race vs. training), featuring clear and simple logic."
+  },
+  {
+    "id": "q_063",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "When describing the act of attempting heavy squats under Wang Qiang's spotting, the underlying psychological motivation points to past injury experiences and the cautious training philosophy formed as a result.",
+    "trigger_concept": "Wang Qiang Spotting",
+    "candidate_set": [
+      {
+        "concept": "2023 ITBS Injury",
+        "reason": "The hiatus from training due to right knee Iliotibial Band Syndrome (ITBS) is the fundamental reason for the user's shift in training mindset and emphasis on safety."
+      },
+      {
+        "concept": "Fear Psychology",
+        "reason": "Concerns about re-injury stemming from memory of past injuries compel the user to require a spotter when attempting heavy weights."
+      },
+      {
+        "concept": "Sports Anatomy",
+        "reason": "After the injury, the user began systematically studying anatomy, shifting from blindly lifting heavy to training scientifically, thereby understanding the importance of spotting."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_06",
+      "emotion_03"
+    ],
+    "reasoning": "Inferring historical trauma and psychological mechanisms from current safety behaviors requires understanding the causal chain between 'action and reason'."
+  },
+  {
+    "id": "q_064",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "When stating the closing-loop behaviors after completing evening strength training at Lefits, it inevitably links to recovery methods targeting specific muscle groups and specific operations to prevent old injuries from recurring.",
+    "trigger_concept": "End of Strength Training",
+    "candidate_set": [
+      {
+        "concept": "Massage Gun",
+        "reason": "The user habitually uses a massage gun post-workout to relax the outer thighs and calves, making it a core tool in their recovery routine."
+      },
+      {
+        "concept": "Iliotibial Band Release",
+        "reason": "Given the history of ITBS, the outer thigh (iliotibial band) is a key area for the user to focus on for release and monitoring."
+      },
+      {
+        "concept": "Injury Prevention",
+        "reason": "The ultimate goal of all recovery behaviors is to prevent the pain from 2023 from returning, ensuring training continuity."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_02",
+      "behavior_07"
+    ],
+    "reasoning": "Connecting post-workout actions with specific recovery tools, body parts, and health goals constitutes a procedural association of medium difficulty."
+  },
+  {
+    "id": "q_065",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "When mentioning the highlight moment of setting a full marathon PB while wearing Nike Vaporfly 3, the emotional layer extends to the identity affirmation granted by this equipment and the sharing behavior on social platforms.",
+    "trigger_concept": "Full Marathon PB",
+    "candidate_set": [
+      {
+        "concept": "Runner Identity Affirmation",
+        "reason": "Achieving a PB reinforces the user's identity shift from 'weight loser' to 'serious runner,' with the Vaporfly serving as a symbol of this identity."
+      },
+      {
+        "concept": "Strava Check-in",
+        "reason": "The user habitually shares data on Strava after setting records to gain social validation and reinforce self-efficacy."
+      },
+      {
+        "concept": "Controlled Excitement",
+        "reason": "The intense sense of achievement and bodily control felt when breaking a record is the core emotion driving the user's continued training."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_03",
+      "emotion_11"
+    ],
+    "reasoning": "Associating objective performance with subjective emotional experiences and social behaviors involves an intersection of psychological and social dimensions."
+  },
+  {
+    "id": "q_066",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Discuss how the user's behavior of engaging in systematic strength training at Leke and meticulously recording data reflects the migration of a programmer's mindset into the fitness domain, characterized by quantitative management.",
+    "trigger_concept": "Strength Training",
+    "candidate_set": [
+      {
+        "concept": "Excel Load Curve",
+        "reason": "The user habitually uses Excel to log weights and sets to analyze progressive overload, a typical manifestation of an engineer's data-driven thinking."
+      },
+      {
+        "concept": "Programmer Mindset",
+        "reason": "Treating fitness as an optimizable and monitorable system, using data analysis to iterate training plans much like debugging code."
+      },
+      {
+        "concept": "Progressive Overload",
+        "reason": "This is the core principle of the user's strength training and the primary metric tracked and analyzed in their Excel spreadsheets."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_02",
+      "multihop_03"
+    ],
+    "reasoning": "Requires abstracting the deep isomorphic relationship between the user's professional background (programmer) and fitness habits (data logging), representing a cross-domain concept mapping."
+  },
+  {
+    "id": "q_067",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Analyzing the user's resource allocation strategy of strictly separating racing shoes from training shoes reveals a high degree of isomorphism with the self-discipline logic of 'restraint on weekdays, rewards on weekends' in their diet management.",
+    "trigger_concept": "Asics Kayano 30",
+    "candidate_set": [
+      {
+        "concept": "Saturday Cheat Meal",
+        "reason": "The user adopts a similar 'putting the best steel to the sharpest edge' strategy in their diet, maintaining strict control during the week and scheduling a cheat meal only on Saturday nights."
+      },
+      {
+        "concept": "Resource Allocation Strategy",
+        "reason": "Whether rotating gear or cycling diets, this reflects the user's refined configuration of limited resources (physical state/metabolic allowance)."
+      },
+      {
+        "concept": "Self-Discipline Management",
+        "reason": "This consistent strategy across different domains reflects the user's high level of self-discipline and long-termist values."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_03",
+      "behavior_06"
+    ],
+    "reasoning": "Requires identifying the identical underlying logic (resource management and self-discipline) behind different life domains (gear vs. diet), representing a high-level abstract association."
+  },
+  {
+    "id": "q_068",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Recalling the setback of stopping training in 2023 due to Iliotibial Band Syndrome (ITBS), this event has become the core decision-making basis for the user's current caution in equipment selection and mandatory post-workout recovery.",
+    "trigger_concept": "2023 Training Hiatus Setback",
+    "candidate_set": [
+      {
+        "concept": "Equipment Care",
+        "reason": "The injury taught the user to better protect their body and gear, avoiding blind consumption; for instance, they are now reluctant to wear Vaporflys for daily runs."
+      },
+      {
+        "concept": "Muscle Repair Logic",
+        "reason": "The experience of stopping training gave the user a profound understanding of the importance of recovery, leading to the establishment of strict post-workout relaxation and sleep discipline."
+      },
+      {
+        "concept": "Injury Prevention",
+        "reason": "This is the highest priority goal for all the user's training adjustments (such as seeking protection or specific relaxation), directly stemming from this setback."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "entity_03",
+      "multihop_06"
+    ],
+    "reasoning": "Requires establishing a complex causal network between a past negative event (cause) and current behavioral changes across multiple dimensions (effect), testing the understanding of the character's growth arc."
+  },
+  {
+    "id": "q_069",
+    "trigger_type": "Multi-Hop Memory Association",
+    "question": "The memory of my right knee Iliotibial Band Syndrome (ITBS) in 2023 makes me exceptionally focused when using a massage gun to relax my outer thigh on Sundays; this reverence for recovery directly drove me to develop the habit of strictly going to bed at 23:00 on weekdays to ensure muscle repair.",
+    "trigger_concept": "Injury Memory Driving Recovery Loop",
+    "candidate_set": [
+      {
+        "concept": "2023 ITBS Injury",
+        "reason": "This is the root cause that triggered the entire chain of recovery behaviors; without this injury, there would be no excessive reverence for recovery."
+      },
+      {
+        "concept": "Sunday Massage Gun Relaxation",
+        "reason": "This is the specific action taken by the user based on the injury memory, serving as the intermediate link connecting psychological fear with physiological repair."
+      },
+      {
+        "concept": "23:00 Bedtime Habit",
+        "reason": "This is the final lifestyle habit established by the user to achieve the goal of muscle repair, representing the endpoint of the entire logical chain."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "multihop_01"
+    ],
+    "reasoning": "The user associates a specific injury experience with a particular relaxation action, and further deduces a change in daily routine, forming a linear causal chain with direct and clear entity relationships."
+  },
+  {
+    "id": "q_070",
+    "trigger_type": "Multi-Hop Memory Association",
+    "question": "To maximize performance while wearing Nike Vaporfly 3 to break the 1-hour-40-minute barrier in the half marathon, I must wear Asics Kayano 30 during Saturday long runs to build endurance, while the Saturday cheat meal following the run serves as energy compensation for the week's arduous preparation.",
+    "trigger_concept": "Closed Loop of Equipment Strategy and Dietary Reward",
+    "candidate_set": [
+      {
+        "concept": "Nike Vaporfly 3",
+        "reason": "This is the race-specific equipment for achieving the PB goal, representing the ultimate performance output scenario."
+      },
+      {
+        "concept": "Asics Kayano 30 Long Run",
+        "reason": "This is the daily training method adopted to protect the feet and build a base of endurance, forming the foundation for reaching race condition."
+      },
+      {
+        "concept": "Saturday Cheat Meal",
+        "reason": "This is the psychological and physiological compensation mechanism following the expenditure of a long-distance run, completing the loop from arduous training to satisfaction."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_02"
+    ],
+    "reasoning": "Requires understanding the functional distinction between race gear and training gear, and associating it with a specific dietary reward mechanism on a timeline (Saturday), involving strategic thinking."
+  },
+  {
+    "id": "q_071",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The peer pressure from my Tuesday morning LSD run with Chen Yu on the Binjiang track not only helped me overcome inertia but also extended that self-discipline into late-night Excel training data analysis to handle Wednesday's high-pressure project period.",
+    "trigger_concept": "Transfer of Social Accountability to Work Self-Discipline",
+    "candidate_set": [
+      {
+        "concept": "Chen Yu",
+        "reason": "As a running partner, he is the key individual entity responsible for generating the psychological mechanism of 'peer pressure'."
+      },
+      {
+        "concept": "Binjiang Track LSD",
+        "reason": "This is the specific scenario and training content where social interaction occurred, serving as the physical space where self-disciplined behavior took place."
+      },
+      {
+        "concept": "Excel Data Analysis",
+        "reason": "This represents the concrete projection of the self-discipline gained from running into the professional domain, demonstrating cross-contextual capability transfer."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_03"
+    ],
+    "reasoning": "Requires identifying the abstract mapping relationship from 'sports socialization' to 'personal self-discipline' and then to 'work performance,' with entities spanning both life and professional domains."
+  },
+  {
+    "id": "q_072",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The high-quality protein from the beef stew meticulously prepared by my mother, Zhang Hui, combined with my father, Lin Jianguo's, shift in attitude from worry to pride which alleviated my psychological burden, together empowered me to ask Wang Qiang for spotting at the gym so I could attempt a new squat PR.",
+    "trigger_concept": "Empowerment for极限 Challenges through Family Support Systems",
+    "candidate_set": [
+      {
+        "concept": "Mother Zhang Hui's Beef Stew",
+        "reason": "Represents family support at the material and nutritional level, serving as the foundation for physical capability."
+      },
+      {
+        "concept": "Father Lin Jianguo's Attitude Shift",
+        "reason": "Represents family support at the psychological level, eliminating the user's concerns about attempting heavy weights."
+      },
+      {
+        "concept": "Wang Qiang's Spotting",
+        "reason": "Represents technical support from the professional social circle, providing the safety assurance needed for the user to dare execute极限 movements."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_04"
+    ],
+    "reasoning": "Requires synthesizing different forms of support from family members (parents) (material/psychological) along with professional support from friends to construct a multi-dimensional 'support system' that explains a single high-difficulty goal (Squat PR)."
+  },
+  {
+    "id": "q_073",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "When code bugs before a project launch trigger anxiety, I immediately put on my Shokz bone conduction headphones for a HIIT session; this mechanism of trading physical exhaustion for mental clarity allows me to sort through code logic as clearly as analyzing a progressive overload curve.",
+    "trigger_concept": "Mechanism of Trading Physical Fatigue for Cognitive Reboot",
+    "candidate_set": [
+      {
+        "concept": "Code Bug Anxiety",
+        "reason": "This is the source of negative emotions and the stressful event that triggers the entire coping mechanism."
+      },
+      {
+        "concept": "Shokz Headphones and HIIT",
+        "reason": "This is the specific intervention method adopted by the user, combining specific equipment with a high-intensity exercise format."
+      },
+      {
+        "concept": "Code Logic Sorting",
+        "reason": "This is the resulting state of cognitive recovery achieved after physiological regulation, demonstrating how exercise feeds back into work."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "multihop_05"
+    ],
+    "reasoning": "This is a typical 'Stimulus-Response-Outcome' model where the causal relationships between entities are very intuitive, primarily testing the ability to reconstruct the emotional regulation process."
+  },
+  {
+    "id": "q_074",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "After syncing my Garmin running data to Strava, I cross-analyze it with the strength training load curves recorded in Excel; upon detecting any signs of cumulative fatigue, I immediately adjust my plan to increase the frequency of contrast baths to prevent injury recurrence.",
+    "trigger_concept": "Data-Driven Injury Prevention System",
+    "candidate_set": [
+      {
+        "concept": "Garmin Data",
+        "reason": "Represents the data input source for aerobic endurance training, constituting half of the monitoring system."
+      },
+      {
+        "concept": "Excel Load Curves",
+        "reason": "Represents the data input source for anaerobic strength training, reflecting an engineer's quantitative mindset and constituting the other half of the monitoring system."
+      },
+      {
+        "concept": "Contrast Baths",
+        "reason": "This is the specific recovery intervention taken based on data analysis conclusions, used to block potential injury risks."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_06"
+    ],
+    "reasoning": "Requires understanding how multi-source data (running + strength) converges for analysis and leads to specific recovery behaviors, involving complex data processing logic and preventive thinking."
+  },
+  {
+    "id": "q_075",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The 'runner' identity established during the 2021 Hangzhou Marathon served as my spiritual pillar that enabled me to persist in rehabilitation after being sidelined for two months due to ITBS in 2023; this belief now fills me with anticipation every morning at 6:30 AM when I drink my black coffee on an empty stomach.",
+    "trigger_concept": "Identity Transcending Setbacks to Reshape Daily Rituals",
+    "candidate_set": [
+      {
+        "concept": "2021 Hangzhou Marathon Identity",
+        "reason": "This is the user's core self-perception anchor, serving as a source of spiritual motivation that spans across time dimensions."
+      },
+      {
+        "concept": "2023 Training Hiatus Setback",
+        "reason": "This is a major negative event experienced by the user, serving as a touchstone to test the strength of their identity."
+      },
+      {
+        "concept": "Morning Black Coffee Ritual",
+        "reason": "This is the concrete behavioral projection of identity in the present, transforming grand beliefs into small daily habits."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_07"
+    ],
+    "reasoning": "Requires connecting past highlights, intermediate setbacks, and current micro-habits to construct a temporal narrative chain regarding the 'inheritance of belief'."
+  },
+  {
+    "id": "q_076",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Wang Qiang's precise spotting during my heavy squat attempts built the confidence I needed to refine my technique. This technical improvement, in turn, allowed me to provide my father, Lin Jianguo, with more scientifically grounded anatomical evidence when addressing his questions about supplement safety.",
+    "trigger_concept": "Transformation of professional skills from input to output",
+    "candidate_set": [
+      {
+        "concept": "Wang Qiang's spotting",
+        "reason": "This represents the user's input channel for acquiring professional knowledge and a sense of security, serving as the starting point for skill development."
+      },
+      {
+        "concept": "Refinement of squat technique",
+        "reason": "This is the process of capability enhancement after internalizing knowledge, acting as the intermediate state connecting input and output."
+      },
+      {
+        "concept": "Father's questions about supplements",
+        "reason": "This is the output scenario where the user applies learned knowledge to solve family issues, reflecting a role reversal from being guided to guiding others."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_08"
+    ],
+    "reasoning": "Involves complex role transitions and knowledge transfer, requiring an understanding of how the user applies professional expertise learned in the gym to family communication scenarios. The logical chain is long and abstract."
+  },
+  {
+    "id": "q_077",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The strict self-discipline of bringing brown rice and chicken breast bento boxes every weekday is aimed at accumulating enough 'metabolic credit.' This allows me to enjoy a cheat meal with a clear conscience after completing a long-distance training session on Saturday. This sense of satisfaction then becomes a powerful motivator to persist with a healthy diet in the following week.",
+    "trigger_concept": "The cyclical mechanism of dietary discipline and psychological compensation",
+    "candidate_set": [
+      {
+        "concept": "Bringing bento boxes on weekdays",
+        "reason": "This is a periodic act of restraint, serving as the means to accumulate 'metabolic credit'."
+      },
+      {
+        "concept": "Saturday long-distance training",
+        "reason": "This is the key event triggering the reward mechanism, providing both physiological and psychological justification for the cheat meal."
+      },
+      {
+        "concept": "Satisfaction from the cheat meal",
+        "reason": "This marks both the end of one cycle and the start of a new one; such psychological satisfaction is the fuel that sustains long-term discipline."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "multihop_09"
+    ],
+    "reasoning": "Describes a clear 'restraint-release-restraint' cycle. The relationships between entities are typical of chronological order and causal compensation, making them easy to understand."
+  },
+  {
+    "id": "q_078",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Strictly rotating my Asics Kayano 30 shoes during regular training to protect my feet ensures that my Nike Vaporfly 3 remains in optimal condition for race day. This careful management of equipment mirrors the rigor I apply to code architecture, ultimately helping me continuously break personal records on Strava and gain social recognition.",
+    "trigger_concept": "Mapping equipment management philosophy to professional thinking",
+    "candidate_set": [
+      {
+        "concept": "Discipline in rotating running shoes",
+        "reason": "This is a specific management behavior reflecting the user's strategy for refined resource operation."
+      },
+      {
+        "concept": "Race day performance",
+        "reason": "This is the direct outcome of strict management, representing the moment where quantitative changes lead to qualitative leaps."
+      },
+      {
+        "concept": "Social recognition on Strava",
+        "reason": "This represents the final realization of value, transforming physical world performance into social world acknowledgment, echoing the open-source sharing spirit of programmers."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_10"
+    ],
+    "reasoning": "Requires elevating specific equipment maintenance behaviors to the level of professional thinking (code architecture) and linking them to final social feedback, involving analogical reasoning."
+  },
+  {
+    "id": "q_079",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Black coffee and core activation at 6:30 AM inject high efficiency into my workday, enabling me to leave work on time at 7:30 PM and head to Leke Sports for a high-quality strength training session. This, in turn, ensures I have sufficient energy before bed for foam rolling recovery, forming a perfect closed loop from awakening to restoration.",
+    "trigger_concept": "A closed-loop system for all-day energy management",
+    "candidate_set": [
+      {
+        "concept": "Morning black coffee and activation",
+        "reason": "This is the starting point of the loop, determining the baseline energy level for the entire day."
+      },
+      {
+        "concept": "Evening strength training",
+        "reason": "This is the core execution phase of the loop, relying on the punctual departure from work made possible by the high-efficiency state accumulated in the morning."
+      },
+      {
+        "concept": "Pre-sleep foam rolling recovery",
+        "reason": "This is the concluding phase of the loop, relying on remaining energy after evening training to ensure sleep quality."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "multihop_11"
+    ],
+    "reasoning": "A daily routine unfolding along a timeline, where entities share strict sequential dependencies, resulting in simple and clear logic."
+  },
+  {
+    "id": "q_080",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "As an engineer with a computer science background from Zhejiang University, I treat calorie data in MyFitnessPal as input parameters and load curves in Excel as algorithm outputs. This quantitative mindset allows me to precisely adjust my intake of ON protein powder and creatine just like debugging code, thereby steadily approaching my goal of squatting 1.5 times my body weight.",
+    "trigger_concept": "Algorithmic application of engineering thinking in sports nutrition",
+    "candidate_set": [
+      {
+        "concept": "Computer science background",
+        "reason": "This is the source of the user's unique cognitive framework, determining their approach to processing sports data."
+      },
+      {
+        "concept": "MyFitnessPal data",
+        "reason": "Regarded as the system's 'input parameters,' this serves as the foundational data source for quantitative management."
+      },
+      {
+        "concept": "Precise adjustment of supplements",
+        "reason": "This is the final execution action derived from the 'algorithm' (Excel analysis), directly serving the squatting goal."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_12"
+    ],
+    "reasoning": "Requires understanding how the user maps abstract computer science concepts (input, algorithm, debugging) onto specific sports nutrition behaviors, involving cross-domain conceptual metaphors."
+  },
+  {
+    "id": "q_081",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Tuesday's LSD run with Chen Yu on the Binjiang track relied not only on mutual pace monitoring to overcome inertia but also on the fear of falling behind in front of a teammate. This peer pressure enabled me to stay calm during Wednesday's high-pressure project phase, even extending this self-discipline to late-night Excel training data analysis.",
+    "trigger_concept": "Cross-domain self-discipline effect triggered by peer pressure",
+    "candidate_set": [
+      {
+        "concept": "Chen Yu",
+        "reason": "The source of the pressure; without this specific individual, peer pressure would not exist."
+      },
+      {
+        "concept": "Binjiang Track LSD",
+        "reason": "The specific context where pressure was generated, serving as the physical scene triggering psychological changes."
+      },
+      {
+        "concept": "Excel Data Analysis",
+        "reason": "The concrete behavioral manifestation of transferred self-discipline, proving the positive spillover effect of sports on work."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_03"
+    ],
+    "reasoning": "Examines the leap in association from specific social interaction (running) to an abstract psychological state (calmness), and then to concrete behavior in another domain (data analysis)."
+  },
+  {
+    "id": "q_082",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The high-quality protein from the beef stew carefully prepared by my mother, Zhang Hui, combined with my father Lin Jianguo's shift from worry to pride which eliminated my psychological burden, jointly empowered me to ask Wang Qiang for spotting at the gym and attempt the极限 goal of squatting 1.5 times my body weight.",
+    "trigger_concept": "Convergence of multiple support systems on an极限 goal",
+    "candidate_set": [
+      {
+        "concept": "Mother Zhang Hui's stewed beef",
+        "reason": "The concretization of material support, representing logistical backing."
+      },
+      {
+        "concept": "Father Lin Jianguo's attitude shift",
+        "reason": "The concretization of emotional support, representing psychological relief."
+      },
+      {
+        "concept": "Squatting 1.5 times body weight goal",
+        "reason": "The ultimate convergence point of all supportive forces, representing the final challenge objective."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_04"
+    ],
+    "reasoning": "Requires identifying how different types of support (material vs. emotional) jointly act on a single high-difficulty goal, examining many-to-one aggregation logic."
+  },
+  {
+    "id": "q_083",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "After syncing running data recorded by my Garmin watch to Strava, I cross-analyze it with the strength training load curves logged in Excel. Upon detecting signs of accumulated fatigue, I immediately adjust the following week's plan and increase the frequency of contrast baths to prevent a recurrence of the injuries suffered in 2023.",
+    "trigger_concept": "Preventive recovery driven by cross-data analysis",
+    "candidate_set": [
+      {
+        "concept": "Garmin Data",
+        "reason": "Data input for the aerobic dimension, serving as the primary basis for fatigue monitoring."
+      },
+      {
+        "concept": "Excel Load Curve",
+        "reason": "Data input for the anaerobic dimension, serving as the secondary basis for fatigue monitoring; both must be combined for a comprehensive assessment."
+      },
+      {
+        "concept": "Contrast Baths",
+        "reason": "Targeted preventive measures taken based on dual data analysis, aimed at avoiding the recurrence of historical injuries."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_06"
+    ],
+    "reasoning": "Emphasizes the concept of 'cross-analysis,' requiring an understanding of the limitations of single data sources and the precise guiding role of multi-source data fusion on decision-making (recovery methods)."
+  },
+  {
+    "id": "q_084",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The 'runner' identity established during the 2021 Hangzhou Marathon served as the spiritual pillar that enabled me to persist in rehabilitation after a two-month training hiatus due to ITBS in 2023. This conviction ensures that every morning at 6:30, when I drink black coffee on an empty stomach, I am filled with anticipation for the day's training rather than pain.",
+    "trigger_concept": "Psychological mechanism transforming pain into anticipation via identity",
+    "candidate_set": [
+      {
+        "concept": "2021 Hangzhou Marathon Identity",
+        "reason": "The core psychological asset, representing the inner strength to resist setbacks."
+      },
+      {
+        "concept": "2023 Training Hiatus Setback",
+        "reason": "The severe external challenge, serving as a stress test for the strength of one's identity."
+      },
+      {
+        "concept": "Morning Black Coffee Ritual",
+        "reason": "The daily behavior externalizing the psychological mechanism, transforming abstract beliefs into concrete morning joy."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_07"
+    ],
+    "reasoning": "Explores how psychological identity alters the emotional experience of daily behaviors (drinking coffee/training), involving the transformation from macro identity to micro sensations."
+  },
+  {
+    "id": "q_085",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Wang Qiang's precise spotting while I attempted heavy squats built the confidence to refine my movement details. This technical improvement, in turn, enabled me to provide more scientific and persuasive anatomical evidence when addressing my father Lin Jianguo's questions regarding supplement safety.",
+    "trigger_concept": "Refinement of sports techniques empowering family science communication",
+    "candidate_set": [
+      {
+        "concept": "Wang Qiang's Spotting",
+        "reason": "The source of technical input, providing opportunities for safe experimentation and detailed observation."
+      },
+      {
+        "concept": "Squat Technique Refinement",
+        "reason": "The process of knowledge internalization, where the user shifts from mere strength gains to understanding movement principles."
+      },
+      {
+        "concept": "Father's Supplement Questions",
+        "reason": "The scenario for knowledge output, where the user applies learned anatomical knowledge to resolve family members' practical concerns."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_08"
+    ],
+    "reasoning": "Requires insight into how the user makes tacit knowledge gained in the gym (movement details/anatomy) explicit and applies it in family conversations, demonstrating cross-boundary knowledge flow."
+  },
+  {
+    "id": "q_086",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "The strict self-discipline of bringing homemade brown rice and chicken breast bento boxes every weekday is about accumulating enough 'metabolic credit.' This allows me to enjoy a cheat meal guilt-free after completing a long-distance training run on Saturday. That sense of satisfaction, in turn, becomes a powerful motivator to stick to a healthy diet the following week.",
+    "trigger_concept": "Dietary Psychological Gaming Under the Metabolic Credit Theory",
+    "candidate_set": [
+      {
+        "concept": "Bringing Bento Boxes on Weekdays",
+        "reason": "A 'saving' behavior that accumulates psychological and physiological capital through daily restraint."
+      },
+      {
+        "concept": "Saturday Long-Distance Training",
+        "reason": "The prerequisite for 'spending'; high-intensity expenditure provides legitimate justification for subsequent dietary indulgence."
+      },
+      {
+        "concept": "Satisfaction from Cheat Meals",
+        "reason": "The 'return on investment' feedback; this psychological satisfaction is the key incentive keeping the entire system running."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "multihop_09"
+    ],
+    "reasoning": "Uses economic terminology (credit, saving, spending) to analogize dietary behaviors. The logic is accessible, focusing on understanding this psychological compensation mechanism."
+  },
+  {
+    "id": "q_087",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "Strictly rotating my Asics Kayano 30 shoes during regular training to protect my feet ensures that my Nike Vaporfly 3 are in peak condition on race day. This meticulous care for my gear mirrors my rigorous approach to code architecture, ultimately helping me continuously break personal records on Strava and gain social recognition.",
+    "trigger_concept": "Isomorphism Between Rigorous Gear Management and Professionalism",
+    "candidate_set": [
+      {
+        "concept": "Running Shoe Rotation Discipline",
+        "reason": "A concrete behavior demonstrating rigor, representing the projection of professional habits into the sports domain."
+      },
+      {
+        "concept": "Race Day Performance",
+        "reason": "The direct dividend of rigorous management, marking the tipping point where quantitative changes lead to qualitative leaps."
+      },
+      {
+        "concept": "Strava Social Recognition",
+        "reason": "The final validation of social value, transforming personal rigor into collective approval."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "multihop_10"
+    ],
+    "reasoning": "Re-emphasizes the isomorphism between professional thinking (code architecture) and athletic behavior (shoe rotation), requiring the user to understand the deep logic behind this analogy."
+  },
+  {
+    "id": "q_088",
+    "trigger_type": "Multi-hop Memory Association",
+    "question": "As an engineer with a computer science background from Zhejiang University, I treat calorie data in MyFitnessPal as input parameters and load curves in Excel as algorithm outputs. This quantitative mindset allows me to precisely adjust my intake of ON protein powder and creatine, much like debugging code, steadily approaching my goal of squatting 1.5 times my body weight.",
+    "trigger_concept": "Refined Supplement Management Guided by Algorithmic Thinking",
+    "candidate_set": [
+      {
+        "concept": "Computer Science Background",
+        "reason": "The root of the thinking pattern, determining the user's unique perspective on sports data."
+      },
+      {
+        "concept": "Excel Load Curves",
+        "reason": "The carrier of the core algorithm, transforming training volume into a calculable numerical model."
+      },
+      {
+        "concept": "Precise Supplement Adjustment",
+        "reason": "The final action of algorithm execution, optimizing output results (squat weight) by fine-tuning variables (supplements)."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "multihop_12"
+    ],
+    "reasoning": "The most challenging association, requiring a full understanding of the user's geek mindset that views the body as a system, training as an algorithm, and supplements as parameters. The entities share a relationship of rigorous logical deduction."
+  },
+  {
+    "id": "q_089",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "Mentioning those Nike Vaporfly 3 shoes that I can't bear to wear on regular days immediately brings to mind that specific race experience.",
+    "trigger_concept": "Nike Vaporfly 3",
+    "candidate_set": [
+      {
+        "concept": "Marathon PB",
+        "reason": "The user explicitly recorded wearing these shoes to achieve a personal best (PB) of 3:45:12 in a full marathon, directly binding the gear to a highlight moment."
+      },
+      {
+        "concept": "2021 Hangzhou Marathon",
+        "reason": "This was the milestone event where the user completed their first full marathon and established their identity as a 'runner.' Such top-tier racing shoes are typically associated with major debuts or breakthroughs."
+      },
+      {
+        "concept": "Asics Kayano 30",
+        "reason": "The user established a strict 'running shoe rotation discipline' in their description; mentioning racing shoes inevitably triggers an association with the stable training shoes, the Kayano 30, used for daily contrast."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_03"
+    ],
+    "reasoning": "Associations based on the direct attributes of the entity 'Nike Vaporfly 3' (race use), the user profile's core achievements (Marathon PB), and comparison habits (training shoes). This belongs to explicit memory retrieval."
+  },
+  {
+    "id": "q_090",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "Speaking of the Leke Fitness on Wensan Road that I often visit after work, besides the location itself, my mind is filled with those specific training modes and partners.",
+    "trigger_concept": "Leke Fitness Wensan Road Branch",
+    "candidate_set": [
+      {
+        "concept": "Strength Training",
+        "reason": "The user primarily conducts systematic strength training with a 'Push/Pull/Legs' split at this location, making it the core activity tag for the venue."
+      },
+      {
+        "concept": "Wang Qiang",
+        "reason": "Wang Qiang is a personal trainer friend the user met at this gym. He often provides spotting when the user attempts heavy lifts (such as squats), making him a key figure in this scenario."
+      },
+      {
+        "concept": "Goal of Squatting 1.5 Times Body Weight",
+        "reason": "One of the core goals of the user's strength training at this venue is to reach a squat of 1.5 times their body weight, creating a strong association between the location and this key KPI."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_02",
+      "entity_06"
+    ],
+    "reasoning": "Starting from the location entity, this associates the primary activities hosted there (strength training), key social connections (Wang Qiang), and core goals (squat target). These are all high-frequency co-occurring elements in the user persona."
+  },
+  {
+    "id": "q_091",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "Whenever Wang Qiang is needed to spot me, it's usually when I'm attempting to hit a specific strength target.",
+    "trigger_concept": "Wang Qiang Spotting",
+    "candidate_set": [
+      {
+        "concept": "Squat Target: 1.5x Bodyweight",
+        "reason": "The user has explicitly set a goal to squat 1.5 times their bodyweight, and Wang Qiang's spotting is required during these heavy attempts, establishing a causal link between the two."
+      },
+      {
+        "concept": "2023 ITBS Injury",
+        "reason": "Due to the user's experience with Iliotibial Band Syndrome (ITBS) in 2023, they have become exceptionally cautious; the behavior of seeking a spotter stems from a fear of re-injury."
+      },
+      {
+        "concept": "Movement Details",
+        "reason": "The interaction between the user and Wang Qiang extends beyond just spotting; they frequently discuss technical movement details, which is another core aspect of their dynamic."
+      }
+    ],
+    "difficulty": "easy",
+    "source_pairs": [
+      "entity_06",
+      "emotion_03"
+    ],
+    "reasoning": "Focuses on the act of 'spotting,' associating it with the direct goal it serves (squat metrics), the underlying psychological driver (memory of injury), and the accompanying interaction content (movement details)."
+  },
+  {
+    "id": "q_092",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "Mentioning the Asics Kayano 30 used for regular training always brings to mind those specific long-distance training scenarios and habits.",
+    "trigger_concept": "Asics Kayano 30",
+    "candidate_set": [
+      {
+        "concept": "Saturday Long-Distance Runs",
+        "reason": "As a daily training shoe, it primarily supports the user's long-distance running or cycling sessions on Saturdays, distinguishing it from the Vaporfly used on race days."
+      },
+      {
+        "concept": "Binjiang Running Track",
+        "reason": "The user and their running partner, Chen Yu, often conduct LSD (Long Slow Distance) training at the Binjiang Running Track, making it the geographic setting where the Kayano 30 appears most frequently."
+      },
+      {
+        "concept": "Shoe Rotation Discipline",
+        "reason": "The user maintains a strict equipment management strategy; distinguishing between race shoes and training shoes reflects their philosophy of 'using the best steel for the cutting edge' in resource allocation."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_03",
+      "behavior_02"
+    ],
+    "reasoning": "Starting from the training shoe entity, this requires associating it with the specific training types it suits (LSD/long runs), common locations (Binjiang Running Track), and the underlying management logic (rotation discipline), involving a mapping of scenarios and habits."
+  },
+  {
+    "id": "q_093",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "When discussing the habit of logging data after strength training at Leke, one immediately thinks of using that specific tool to analyze progressive overload curves.",
+    "trigger_concept": "Strength Training",
+    "candidate_set": [
+      {
+        "concept": "Excel Log Sheet",
+        "reason": "The user habitually uses Excel specifically to record weekly strength training weights and sets, making it their core tool for quantifying training."
+      },
+      {
+        "concept": "Progressive Overload",
+        "reason": "The purpose of the user's data logging is to analyze progressive overload curves to scientifically improve strength; this is the core objective of the record-keeping."
+      },
+      {
+        "concept": "Programmer Mindset",
+        "reason": "As a backend engineer, the user transfers their data analysis skills from work to fitness; using Excel for modeling and analysis reflects how their professional traits permeate their hobbies."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "entity_02",
+      "entity_08"
+    ],
+    "reasoning": "From the broad concept of 'strength training,' the user's specific habit (data-driven monitoring) leads to associations with concrete tools (Excel) and analytical methods (progressive overload), further abstracting to user traits (programmer mindset)."
+  },
+  {
+    "id": "q_094",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "Mentioning the forced training hiatus in 2023 brings to mind not just the pain, but also a profound shift in my training philosophy regarding that aspect.",
+    "trigger_concept": "2023 Training Hiatus Setback",
+    "candidate_set": [
+      {
+        "concept": "Sports Anatomy",
+        "reason": "The injury experience prompted the user to systematically study sports anatomy, shifting from blindly lifting heavy weights to pursuing scientific training, representing a key cognitive transformation."
+      },
+      {
+        "concept": "Injury Prevention",
+        "reason": "This setback made the user deeply realize the importance of recovery and scientific training, making 'injury prevention' the primary principle for all subsequent training."
+      },
+      {
+        "concept": "Massage Gun",
+        "reason": "As an upgrade in recovery methods, the user began frequently using a massage gun to relax specific areas (such as the iliotibial band); this is a concrete manifestation of behavioral change following the injury."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "life_milestones",
+      "entity_03"
+    ],
+    "reasoning": "Starting from a negative event (training hiatus), this associates it with positive cognitive upgrades (learning anatomy, valuing prevention) and specific behavioral compensations (using recovery tools), testing understanding of the causal chain."
+  },
+  {
+    "id": "q_095",
+    "trigger_type": "Entity-Related Memory Association",
+    "question": "When mentioning the stewed beef prepared by my mother, Zhang Hui, it feels like more than just a dish; it represents the kind of support my family offers for my athletic career.",
+    "trigger_concept": "Mother Zhang Hui's Stewed Beef",
+    "candidate_set": [
+      {
+        "concept": "High-Protein Dish",
+        "reason": "My mother specifically prepares this type of dish to meet my nutritional needs for muscle gain and recovery, concretizing her dietary support."
+      },
+      {
+        "concept": "Family Support",
+        "reason": "My mother handles logistics, demonstrating emotional and substantive support through dietary care; together with my father's change in attitude, this forms a complete family support system."
+      },
+      {
+        "concept": "Saturday Cheat Meal",
+        "reason": "Under strict daily dietary control, delicious dishes prepared by the family sometimes trigger associations with the psychological compensation mechanism of weekend 'cheat meals,' balancing self-discipline with satisfaction."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "family_relations",
+      "preferences"
+    ],
+    "reasoning": "Starting from the concrete food entity, this associates its nutritional attributes (high protein), emotional attributes (family support), and its special position within the user's strict diet plan (cheat meal/reward), involving multiple layers of meaning."
+  },
+  {
+    "id": "q_096",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Mentioning the shift in Lin Jianguo's attitude toward marathon medals inevitably brings to mind his previous views on exercise and his current questions.",
+    "trigger_concept": "Father Lin Jianguo's attitude shift",
+    "candidate_set": [
+      {
+        "concept": "Traditional belief that exercise harms knees",
+        "reason": "This was the core reason Father initially discouraged his son from running; it serves as the baseline before his attitude changed, creating a sharp contrast."
+      },
+      {
+        "concept": "Father's questions about supplements",
+        "reason": "After shifting to pride, Father began focusing on details, asking whether supplements are safe, reflecting a transformation in how he expresses care."
+      },
+      {
+        "concept": "Family pride",
+        "reason": "The medal, as a tangible achievement, sparked Father's pride. This is the emotional outcome of his attitude shift and a key node in family interaction."
+      }
+    ],
+    "difficulty": "medium",
+    "source_pairs": [
+      "family_relations"
+    ],
+    "reasoning": "Tests understanding of dynamic changes in interpersonal relationships. It requires tracing back from the result ('attitude shift') to the 'original beliefs' and 'current behaviors (questions)' to construct a complete narrative of character interaction."
+  },
+  {
+    "id": "q_097",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Speaking of the 6:30 AM appointments on Tuesdays and Thursdays, beyond the time itself, this scenario is strongly associated with a specific running partner and a particular type of training.",
+    "trigger_concept": "Tuesday/Thursday mornings",
+    "candidate_set": [
+      {
+        "concept": "Chen Yu",
+        "reason": "Chen Yu is the user's fixed morning workout partner; they supervise each other's pace, making him the sole designated social contact for this time slot."
+      },
+      {
+        "concept": "Binjiang Runway LSD",
+        "reason": "The fixed training content for this time slot is a 10km Long Slow Distance (LSD) run on the Binjiang Runway, where time, location, and activity are tightly bound."
+      },
+      {
+        "concept": "Morning black coffee ritual",
+        "reason": "The user has a habit of drinking black coffee on an empty stomach after waking up at 06:30 to activate their body. This is an indispensable personal ritual before morning workouts, complementing the group training."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "social_circle",
+      "daily_habits"
+    ],
+    "reasoning": "Starting from a specific time point, this requires associating a specific person (Chen Yu), a specific activity (LSD), and a personal pre-habit (black coffee), testing granular memory of complex schedules."
+  },
+  {
+    "id": "q_098",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "When code bugs before a project launch trigger anxiety, putting on noise-canceling headphones for a HIIT session has become my instinctive response to relieve stress.",
+    "trigger_concept": "Code bug anxiety",
+    "candidate_set": [
+      {
+        "concept": "Mental clearing",
+        "reason": "The user exchanges extreme physical exhaustion for mental clarity and calmness; this is the core coping mechanism for dealing with anxiety."
+      },
+      {
+        "concept": "Shokz OpenRun",
+        "reason": "Although noise-canceling headphones are mentioned, the user prefers bone conduction headphones (Shokz) to maintain environmental awareness. This may indicate a conflict in equipment memory or a specific situational choice, triggering associations with the equipment inventory."
+      },
+      {
+        "concept": "Sense of tranquility",
+        "reason": "This is the psychological state resulting from the physiological response after high-intensity exercise. It is the ultimate emotional goal the user seeks, standing in opposition to anxiety."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotional_mapping",
+      "preferences"
+    ],
+    "reasoning": "Starting from a negative emotional trigger, this associates the deep psychological needs behind the coping behavior (mental clearing/tranquility) and implicitly tests precise memory of equipment details (bone conduction vs. noise-canceling) and the logic of situational adaptation."
+  },
+  {
+    "id": "q_099",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Mentioning the use of Excel to record squat and deadlift data, this 'programmer-style' fitness approach also extends to load management following that injury.",
+    "trigger_concept": "Excel load curve",
+    "candidate_set": [
+      {
+        "concept": "2023 ITBS injury",
+        "reason": "The injury experience shifted the user from blind training to data-driven training. Excel recording is not just a habit but a monitoring tool to prevent a recurrence of the 2023 pain."
+      },
+      {
+        "concept": "Fatigue analysis",
+        "reason": "Conducting fatigue analysis through data recording to scientifically schedule training and recovery is the specific application logic of the Excel tool in injury prevention."
+      },
+      {
+        "concept": "Sports anatomy",
+        "reason": "The theoretical basis for data recording stems from the user's self-study of sports anatomy and understanding of bodily mechanisms; together, they form a closed loop of scientific training."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "preferences",
+      "life_milestones"
+    ],
+    "reasoning": "Connects 'tool usage' (Excel) with 'historical events' (ITBS injury) and 'theoretical knowledge' (anatomy/fatigue analysis) across dimensions, testing how the user transforms professional skills into a systematic solution for sports injuries."
+  },
+  {
+    "id": "q_100",
+    "trigger_type": "Entity-Associated Memory Association",
+    "question": "Speaking of the sense of achievement after hitting a half-marathon PB or completing a long-distance run, it always brings to mind sharing data on that social platform to gain recognition.",
+    "trigger_concept": "Excitement of control",
+    "candidate_set": [
+      {
+        "concept": "Strava check-in",
+        "reason": "Strava is the user's primary platform for recording running/cycling data and social sharing, used to gain 'social recognition' and reinforce self-efficacy."
+      },
+      {
+        "concept": "WeChat Moments sharing",
+        "reason": "The user also checks in on WeChat Moments, which serves as a channel to gain recognition from a broader social circle, including family members like their father."
+      },
+      {
+        "concept": "Half-marathon PB goal",
+        "reason": "This excitement often stems directly from breaking the specific goal of a '1 hour 40 minute half-marathon,' tightly linking the emotion to a concrete KPI."
+      }
+    ],
+    "difficulty": "hard",
+    "source_pairs": [
+      "emotional_mapping",
+      "preferences"
+    ],
+    "reasoning": "Starting from an abstract emotion (excitement of control), this requires associating specific behavioral outlets (Strava/WeChat Moments sharing) and the specific achievement metrics that trigger the emotion (half-marathon PB goal), involving a triple mapping of emotion-behavior-goal."
+  }
+]

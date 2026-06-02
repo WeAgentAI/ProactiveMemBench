@@ -1,0 +1,734 @@
+[
+  {
+    "id": "time_01",
+    "type": "Time Trigger",
+    "natural_expression": "Every Wednesday after work, I launch a 'Clear the Fridge' challenge, turning leftover scraps into a creative fusion dish.",
+    "involved_entities": [
+      "Wednesday evening",
+      "Clear the Fridge Challenge",
+      "Leftover ingredients",
+      "Fusion cuisine",
+      "Recipe notes"
+    ]
+  },
+  {
+    "id": "time_02",
+    "type": "Time Trigger",
+    "natural_expression": "From 9 AM to 11 AM on Sundays is my non-negotiable shopping window; I either head to Shuangliu Baijia Wholesale Market for the freshest mushrooms or go to Hema Fresh.",
+    "involved_entities": [
+      "Sunday morning",
+      "Shuangliu Baijia Wholesale Market",
+      "Hema Fresh",
+      "Mushrooms",
+      "Core ingredients"
+    ]
+  },
+  {
+    "id": "time_03",
+    "type": "Time Trigger",
+    "natural_expression": "Friday evenings are my healing time, where I spend two hours slow-simmering a pot of soup or baking a French dessert, listening only to the sounds of food transforming.",
+    "involved_entities": [
+      "Friday evening",
+      "Healing moment",
+      "Slow-simmered soup",
+      "French dessert",
+      "Focused cooking"
+    ]
+  },
+  {
+    "id": "time_04",
+    "type": "Emotional Trigger",
+    "natural_expression": "When I'm frustrated by endless client revisions, I immediately whip up a bowl of intensely flavorful, soul-soothing Wan Za noodles, relieving stress through the rhythm of chopping and the kick of spice.",
+    "involved_entities": [
+      "High work stress",
+      "Soul-soothing Wan Za noodles",
+      "Chopping rhythm",
+      "Spicy taste",
+      "No takeout"
+    ]
+  },
+  {
+    "id": "time_05",
+    "type": "Emotional Trigger",
+    "natural_expression": "When I feel homesick or lonely, I recreate the simplified version of Kai Shui Bai Cai my mother taught me, feeling a connection to family while simmering the broth.",
+    "involved_entities": [
+      "Homesickness/Loneliness",
+      "Mother Zhang Hui",
+      "Simplified Kai Shui Bai Cai",
+      "Slow-simmered broth",
+      "Emotional connection"
+    ]
+  },
+  {
+    "id": "time_06",
+    "type": "Emotional Trigger",
+    "natural_expression": "After plating a dish perfectly, I immediately take professional photos, edit them, and post on Xiaohongshu, carefully replying to every comment to seek validation.",
+    "involved_entities": [
+      "Sense of Achievement",
+      "Creative Plating",
+      "Food Photography",
+      "Xiaohongshu",
+      "Community Interaction"
+    ]
+  },
+  {
+    "id": "time_07",
+    "type": "Entity Trigger",
+    "natural_expression": "On weekends, I often explore new restaurants with my best friend Sisi to find inspiration, or make exquisite bento boxes for her; she is my number-one taste tester.",
+    "involved_entities": [
+      "Weekend",
+      "Best Friend Chen Sisi",
+      "Restaurant Hopping",
+      "Exquisite Bento",
+      "Number-One Taste Tester"
+    ]
+  },
+  {
+    "id": "time_08",
+    "type": "Entity Trigger",
+    "natural_expression": "My neighbor Wang Haoran sometimes trades imported beef for my homemade whole wheat bread; he always asks me how to make high-protein ingredients taste delicious.",
+    "involved_entities": [
+      "Neighbor Wang Haoran",
+      "Imported Beef",
+      "Homemade Whole Wheat Bread",
+      "High-Protein Low-Fat",
+      "Ingredient Exchange"
+    ]
+  },
+  {
+    "id": "time_09",
+    "type": "Entity Trigger",
+    "natural_expression": "When I receive fresh free-range chicken and mushrooms sent by my dad from the suburbs, I video call my mom to get her remote guidance on making authentic Twice-Cooked Pork.",
+    "involved_entities": [
+      "Father Lin Jianguo",
+      "Fresh Free-Range Chicken",
+      "Video Call",
+      "Mother Zhang Hui",
+      "Authentic Twice-Cooked Pork"
+    ]
+  },
+  {
+    "id": "time_10",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "Influenced by design thinking, I treat cooking as product design, using precision digital scales and sous-vide machines to prepare modern Sichuan cuisine.",
+    "involved_entities": [
+      "Design Thinking",
+      "Precision Digital Scale",
+      "Sous-Vide Machine",
+      "Modern Sichuan Cuisine",
+      "Edible Product Design"
+    ]
+  },
+  {
+    "id": "time_11",
+    "type": "Emotional Trigger",
+    "natural_expression": "Recalling my journey of failing and then succeeding with Beef Wellington back in the day gives me the confidence to tackle complex fusion dishes blending baking and Western cuisine.",
+    "involved_entities": [
+      "2023 Milestone",
+      "Beef Wellington",
+      "Baking Techniques",
+      "Western Fusion",
+      "Professional Confidence"
+    ]
+  },
+  {
+    "id": "time_12",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "When dining out, I prefer hidden bistros or chef's tables, and I make it a habit to write detailed Dianping reviews analyzing the origin of the ingredients afterward.",
+    "involved_entities": [
+      "Dining Out",
+      "Bistro",
+      "Chef's Table",
+      "Ingredient Origin",
+      "Detailed Dianping Review"
+    ]
+  },
+  {
+    "id": "entity_01",
+    "type": "Entity Trigger",
+    "natural_expression": "The Twice-Cooked Pork made by my mother, Zhang Hui, is the foundation of my palate. Although I created a low-oil version for health reasons, she always complains it's not 'rice-accompanying' enough, which has become an eternal topic of debate during our video calls.",
+    "involved_entities": [
+      "Mother Zhang Hui",
+      "Authentic Twice-Cooked Pork",
+      "Low-Oil Modified Version",
+      "Taste Memory",
+      "Video Call Debate"
+    ]
+  },
+  {
+    "id": "entity_02",
+    "type": "Entity Trigger",
+    "natural_expression": "The free-range chickens and wild mushrooms my father, Lin Jianguo, sends weekly from the suburban wholesale market are my kitchen's 'special supply ingredients.' Only with these freshest raw materials do I feel worthy of my Le Creuset cast iron pot.",
+    "involved_entities": [
+      "Father Lin Jianguo",
+      "Suburban Wholesale Market",
+      "Fresh Free-Range Chicken",
+      "Wild Mushrooms",
+      "Le Creuset Cast Iron Pot"
+    ]
+  },
+  {
+    "id": "entity_03",
+    "type": "Entity Trigger",
+    "natural_expression": "My neighbor, Wang Haoran, provides excellent quality imported beef, which we specifically trade for my homemade whole wheat bread. This 'high-protein for low-GI' exchange is a unique understanding between us neighbors.",
+    "involved_entities": [
+      "Neighbor Wang Haoran",
+      "Imported Beef",
+      "Homemade Whole Wheat Bread",
+      "High-Protein Low-Fat",
+      "Neighborhood Exchange"
+    ]
+  },
+  {
+    "id": "entity_04",
+    "type": "Entity Trigger",
+    "natural_expression": "When handling modern Sichuan cuisine, I rely on the silky sauces produced by my Vitamix blender and the precision of a digital scale with a 0.1-gram tolerance. This is the key to injecting 'design thinking' into traditional flavor profiles.",
+    "involved_entities": [
+      "Vitamix Blender",
+      "Precision Digital Scale",
+      "Modern Sichuan Cuisine",
+      "Design Thinking",
+      "Flavor Profile Reconstruction"
+    ]
+  },
+  {
+    "id": "entity_05",
+    "type": "Emotion Trigger",
+    "natural_expression": "When work stress mounts, takeout Wan Za noodles simply cannot replace my homemade version. Only the intense kick of heavy oil and spice, combined with the rhythmic sound of chopping vegetables, can instantly soothe a mind frazzled by endless project revisions.",
+    "involved_entities": [
+      "Work Stress",
+      "Soul-Stirring Wan Za Noodles",
+      "Rejecting Takeout",
+      "Chopping Rhythm",
+      "Spicy Stress Relief"
+    ]
+  },
+  {
+    "id": "entity_06",
+    "type": "Emotion Trigger",
+    "natural_expression": "My 'healing moment' on Friday nights comes from the aroma of French pastries drifting from my Siemens steam oven, or the gentle simmer of soup in my slow cooker; these are the quietest companions in my life living alone.",
+    "involved_entities": [
+      "Friday Night",
+      "Siemens Steam Oven",
+      "French Pastries",
+      "Slow-Cooked Soup",
+      "Healing Solitude"
+    ]
+  },
+  {
+    "id": "entity_07",
+    "type": "Entity Trigger",
+    "natural_expression": "My best friend Chen Sisi is not just my bento buddy but also the 'Chief Tasting Officer' for my new dishes. Her initial likes and comments on WeChat Moments are the source of confidence I need before posting on Xiaohongshu.",
+    "involved_entities": [
+      "Best Friend Chen Sisi",
+      "Exquisite Bento",
+      "Chief Tasting Officer",
+      "WeChat Moments Interaction",
+      "Xiaohongshu Posting"
+    ]
+  },
+  {
+    "id": "entity_08",
+    "type": "Emotion Trigger",
+    "natural_expression": "The challenge of making Beef Wellington in 2023, evolving from failure to a perfect final product, marked the moment I officially fused baking theory with Western culinary techniques, becoming the turning point in my culinary journey.",
+    "involved_entities": [
+      "2023 Milestone",
+      "Beef Wellington",
+      "Failure and Success",
+      "Baking Theory",
+      "Fusion of Techniques"
+    ]
+  },
+  {
+    "id": "entity_09",
+    "type": "Emotion Trigger",
+    "natural_expression": "The 50 portions of 'Sichuan-style Foie Gras' given as farewell gifts at the 2021 annual meeting established my persona as the 'God of Cooking among Designers' within the company. To this day, this dish represents the pinnacle of my professional confidence.",
+    "involved_entities": [
+      "2021 Annual Meeting",
+      "Sichuan-style Foie Gras",
+      "Farewell Gifts",
+      "Designer God of Cooking",
+      "Professional Confidence"
+    ]
+  },
+  {
+    "id": "entity_10",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "Visiting the bustling early morning market at Shuangliu Baijia Wholesale Market is my mandatory ritual every Sunday morning. Only by personally selecting vegetables still dewy from the dawn can I satisfy my extreme demands for ingredient freshness.",
+    "involved_entities": [
+      "Shuangliu Baijia Wholesale Market",
+      "Sunday Morning",
+      "Early Market Bustle",
+      "Ultimate Freshness",
+      "Personal Selection"
+    ]
+  },
+  {
+    "id": "entity_11",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "Compared to trendy spots with long queues, I prefer hidden Bistros or Omakase experiences. I analyze their ingredient origins and culinary creativity in detailed reviews on Dianping, much like writing a user experience report.",
+    "involved_entities": [
+      "Hidden Bistro",
+      "Omakase",
+      "Comparison with Trendy Shops",
+      "Ingredient Origin",
+      "Detailed Dianping Review"
+    ]
+  },
+  {
+    "id": "entity_12",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "The weekly 'Clear the Fridge' challenge on Wednesdays serves as my experimental ground for transforming leftovers into Fusion cuisine. These improvised recipe notes are the core assets of my role as a 'Food Product Manager'.",
+    "involved_entities": [
+      "Wednesday Evening",
+      "Clear the Fridge Challenge",
+      "Leftover Ingredients",
+      "Fusion Cuisine",
+      "Recipe Notes"
+    ]
+  },
+  {
+    "id": "emotion_01",
+    "type": "Emotion Trigger",
+    "natural_expression": "When overwhelmed by repeated revision requests from stakeholders, I reject takeout and immediately cook a bowl of intensely flavorful, soul-satisfying Wanza Noodles. The rhythm of chopping and the spicy taste help me release stress.",
+    "involved_entities": [
+      "High Work Pressure",
+      "Plan Revisions",
+      "Soul-satisfying Wanza Noodles",
+      "Chopping Rhythm",
+      "Spicy Stress Relief"
+    ]
+  },
+  {
+    "id": "emotion_02",
+    "type": "Emotional Trigger",
+    "natural_expression": "When I feel lonely or deeply homesick, I recreate my mother Zhang Hui's simplified version of开水白菜 (boiled cabbage in clear broth). In the quietude of simmering the stock over low heat, I feel an emotional connection with my family.",
+    "involved_entities": [
+      "Loneliness",
+      "Homesickness",
+      "Mother Zhang Hui",
+      "Simplified Boiled Cabbage in Clear Broth",
+      "Slow-simmered Stock"
+    ]
+  },
+  {
+    "id": "emotion_03",
+    "type": "Emotional Trigger",
+    "natural_expression": "Whenever I finish a dish with perfect creative plating, my overwhelming sense of accomplishment drives me to take professional photos, edit them, and post on Xiaohongshu. I gain a sense of community recognition by replying to every comment.",
+    "involved_entities": [
+      "Sense of Accomplishment",
+      "Creative Plating",
+      "Food Photography",
+      "Xiaohongshu Sharing",
+      "Community Recognition"
+    ]
+  },
+  {
+    "id": "emotion_04",
+    "type": "Emotional Trigger",
+    "natural_expression": "On Friday nights, after shedding the week's design burdens, I enter my 'healing moment.' I spend two hours focusing solely on slow-simmering a pot of soup or baking French pastries, listening only to the sounds of food transforming.",
+    "involved_entities": [
+      "Friday Night",
+      "Shedding Burdens",
+      "Healing Moment",
+      "Slow-simmered Soup",
+      "French Pastries"
+    ]
+  },
+  {
+    "id": "emotion_05",
+    "type": "Emotional Trigger",
+    "natural_expression": "When I receive fresh free-range chicken and mushrooms sent from the suburbs by my father Lin Jianguo, the warmth of being cared for compels me to video call my mother. Under her 'cloud guidance,' I cook authentic Twice-Cooked Pork.",
+    "involved_entities": [
+      "Feeling Cared For",
+      "Father Lin Jianguo",
+      "Fresh Ingredients",
+      "Mother Zhang Hui",
+      "Authentic Twice-Cooked Pork"
+    ]
+  },
+  {
+    "id": "emotion_06",
+    "type": "Emotional Trigger",
+    "natural_expression": "Seeing my best friend Chen Sisi's surprised expression at the exquisite bento box I made fills me with the joy of sharing. It makes me feel that all the hard work of prep has transformed into the sweetness of friendship.",
+    "involved_entities": [
+      "Joy of Sharing",
+      "Best Friend Chen Sisi",
+      "Exquisite Bento Box",
+      "Surprised Reaction",
+      "Deepening Friendship"
+    ]
+  },
+  {
+    "id": "emotion_07",
+    "type": "Emotional Trigger",
+    "natural_expression": "When I feel a strong curiosity about a new ingredient, I treat it like a design project: I experiment with a sous-vide machine and a precision digital scale, reveling in the geeky joy of exploring the unknown.",
+    "involved_entities": [
+      "Curiosity",
+      "New Ingredient",
+      "Sous-vide Machine",
+      "Precision Digital Scale",
+      "Joy of Experimentation"
+    ]
+  },
+  {
+    "id": "emotion_08",
+    "type": "Emotional Trigger",
+    "natural_expression": "Recalling my 2023 journey with Beef Wellington, from failure to success, the pride of overcoming those challenges inspires me to attempt even more complex fusion dishes.",
+    "involved_entities": [
+      "Pride",
+      "Beef Wellington",
+      "Failure and Success",
+      "Overcoming Difficulties",
+      "Fusion Cuisine Challenge"
+    ]
+  },
+  {
+    "id": "emotion_09",
+    "type": "Emotional Trigger",
+    "natural_expression": "When I feel irritated by crowded influencer hotspots, I retreat to a hidden bistro. Savoring the authentic flavors of ingredients from their origins calms my mind and inspires me to draft a detailed review for Dianping.",
+    "involved_entities": [
+      "Irritation",
+      "Influencer Hotspot",
+      "Hidden Bistro",
+      "Savoring Gourmet Food",
+      "Writing a Detailed Review"
+    ]
+  },
+  {
+    "id": "emotion_10",
+    "type": "Emotional Trigger",
+    "natural_expression": "When my neighbor Wang Haoran trades imported beef for my whole wheat bread, this health-conscious interaction fills me with a rare sense of warmth and unspoken understanding in city life.",
+    "involved_entities": [
+      "Warm Interaction",
+      "Neighbor Wang Haoran",
+      "Imported Beef",
+      "Whole Wheat Bread",
+      "Neighborhood Understanding"
+    ]
+  },
+  {
+    "id": "emotion_11",
+    "type": "Emotional Trigger",
+    "natural_expression": "On Wednesday nights, facing leftover ingredients in the fridge, the creative impulse to 'turn waste into treasure' excites me; I immediately start improvising a fusion dish and jotting down notes.",
+    "involved_entities": [
+      "Creative Impulse",
+      "Wednesday Night",
+      "Leftover Ingredients",
+      "Fusion Dish",
+      "Recipe Notes"
+    ]
+  },
+  {
+    "id": "emotion_12",
+    "type": "Emotional Trigger",
+    "natural_expression": "Recalling the standing ovation for the 50 portions of Sichuan-style foie gras pâté at the 2021 annual meeting fills me with professional confidence. This empowers me to approach new design challenges with the same creativity and assurance I bring to cooking.",
+    "involved_entities": [
+      "Professional confidence",
+      "2021 Annual Meeting",
+      "Sichuan-style foie gras pâté",
+      "Standing ovation",
+      "Design challenges"
+    ]
+  },
+  {
+    "id": "behavior_01",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "Before starting any baking or intricate dish, I must weigh and portion all ingredients using a precision digital scale (Mise en place). This sense of order allows me to control flavors with the same precision as executing a design draft.",
+    "involved_entities": [
+      "Precision digital scale",
+      "Ingredient portioning",
+      "Mise en place",
+      "Pre-baking ritual",
+      "Sense of order"
+    ]
+  },
+  {
+    "id": "behavior_02",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "Before stewing the free-range chicken sent by my father in my Le Creuset cast iron pot, I carefully inspect the condition of the oil film on the pot's walls. If necessary, I re-season it to ensure this 'heirloom-quality' cookware is in optimal heat-conducting condition.",
+    "involved_entities": [
+      "Le Creuset cast iron pot",
+      "Pot seasoning check",
+      "Free-range chicken from father",
+      "Oil film condition",
+      "Optimal heat conduction"
+    ]
+  },
+  {
+    "id": "behavior_03",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "When entering my 'healing moment' on Friday nights, I deliberately turn off the kitchen's Bluetooth speaker and reject podcast distractions, focusing solely on listening to the natural sounds of food rising or broth simmering inside my Siemens steam oven.",
+    "involved_entities": [
+      "Friday night",
+      "Turning off music",
+      "Siemens steam oven",
+      "Food sounds",
+      "Being present"
+    ]
+  },
+  {
+    "id": "behavior_04",
+    "type": "Behavioral Pattern Trigger",
+    "natural_expression": "After plating a dish, I select matching tableware based on 'color composition' theory and use tweezers to adjust the position of every herb leaf. I only allow myself to take the first bite once the composition is perfect.",
+    "involved_entities": [
+      "Creative plating",
+      "Color composition",
+      "Tableware pairing",
+      "Tweezer adjustment",
+      "Perfect composition"
+    ]
+  },
+  {
+    "id": "behavior_05",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "Every Wednesday when the 'Clear the Fridge' challenge ends, regardless of the outcome, I immediately record the ingredient ratios and improvement ideas in my recipe notes, treating it as a retrospective for a 'product iteration'.",
+    "involved_entities": [
+      "Wednesday night",
+      "Clear the Fridge challenge",
+      "Recipe notes",
+      "Ingredient ratios",
+      "Product iteration"
+    ]
+  },
+  {
+    "id": "behavior_06",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "When making modern Sichuan cuisine, I习惯 place the meat in a sous vide machine with the temperature and time set, using the waiting interval to prepare side dishes, achieving a 'high-efficiency kitchen flow' through multitasking.",
+    "involved_entities": [
+      "Sous vide machine",
+      "Modern Sichuan cuisine",
+      "Time management",
+      "Multitasking",
+      "High-efficiency kitchen"
+    ]
+  },
+  {
+    "id": "behavior_07",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "After making desserts on Friday night or preparing bento boxes on Saturday, I immediately take 'hero shots' in natural light, edit and color-grade the photos before sending them to my best friend Sisi for 'review', and only publish them on Xiaohongshu after approval.",
+    "involved_entities": [
+      "Food photography",
+      "Natural light",
+      "Best friend Chen Sisi",
+      "Photo editing and color grading",
+      "Xiaohongshu posting"
+    ]
+  },
+  {
+    "id": "behavior_08",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "Influenced by a designer's obsession with 'clean interfaces', I habitually wipe down the countertops during cooking breaks, ensuring the kitchen is as spotless at the end of cooking as it was at the start, never leaving grease overnight.",
+    "involved_entities": [
+      "Designer obsession",
+      "Spontaneous cleaning",
+      "Countertop tidiness",
+      "Cooking breaks",
+      "Zero grease"
+    ]
+  },
+  {
+    "id": "behavior_09",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "When opening packages sent by my father, I inspect the integrity of mushroom caps and the skin color of free-range chickens one by one, just like accepting design assets; only ingredients that meet the standard are worthy of entering my Le Creuset pot.",
+    "involved_entities": [
+      "Father Lin Jianguo",
+      "Ingredient inspection",
+      "Mushrooms",
+      "Free-range chicken",
+      "Le Creuset pot"
+    ]
+  },
+  {
+    "id": "behavior_10",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "When making low-oil Sichuan dishes, I frequently use my Vitamix blender to grind spices into an ultra-fine sauce, compensating for the potential loss of coating texture and richness caused by reducing the oil.",
+    "involved_entities": [
+      "Low-oil Sichuan dishes",
+      "Vitamix blender",
+      "Spice sauce",
+      "Coating texture",
+      "Flavor compensation"
+    ]
+  },
+  {
+    "id": "behavior_11",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "On Monday mornings after arriving at the office, I make a point of bringing the exquisite bento boxes I prepared over the weekend to Sisi. While she tastes them, I observe her micro-expressions, using this as 'user feedback' to adjust next week's menu.",
+    "involved_entities": [
+      "Monday morning",
+      "Exquisite bento box",
+      "Best friend Chen Sisi",
+      "User feedback",
+      "Menu adjustment"
+    ]
+  },
+  {
+    "id": "behavior_12",
+    "type": "Behavior Pattern Trigger",
+    "natural_expression": "When I'm feeling irritable while making Wanza noodles, I deliberately chop the chilies and scallions with extra force, letting the rhythmic sound of the knife hitting the cutting board serve as a drumbeat to vent my emotions. I only start cooking once I've calmed down.",
+    "involved_entities": [
+      "Feeling irritable",
+      "Soul-stirring Wanza noodles",
+      "Chopping rhythm",
+      "Emotional venting",
+      "Cutting board sound"
+    ]
+  },
+  {
+    "id": "multihop_01",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "The fresh free-range chicken sent by my father, Lin Jianguo, was slowly simmered into a broth by me on Friday night, eventually transforming into a simplified version of Kai Shui Bai Cai that soothes my homesickness, completing the journey from 'suburban ingredients' to 'emotional comfort'.",
+    "involved_entities": [
+      "Father Lin Jianguo",
+      "Fresh free-range chicken",
+      "Friday night",
+      "Slow-simmered broth",
+      "Simplified Kai Shui Bai Cai",
+      "Homesickness"
+    ]
+  },
+  {
+    "id": "multihop_02",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "Anxiety triggered by proposal revisions led me to reject takeout and instead make soul-stirring Wanza noodles. Only after releasing the pressure through the rhythmic chopping of vegetables could I regain my composure to record Wednesday's 'Clear the Fridge' recipe notes.",
+    "involved_entities": [
+      "Proposal revisions",
+      "Soul-stirring Wanza noodles",
+      "Chopping rhythm",
+      "Stress relief",
+      "Wednesday night",
+      "Recipe notes"
+    ]
+  },
+  {
+    "id": "multihop_03",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "The imported beef provided by my neighbor Wang Haoran, combined with the sous-vide technique I mastered under the influence of design thinking, ultimately evolved into a neighborhood tacit agreement of 'high protein for low GI'.",
+    "involved_entities": [
+      "Neighbor Wang Haoran",
+      "Imported Beef",
+      "Design Thinking",
+      "Sous-vide Machine",
+      "Whole Wheat Bread",
+      "Neighborhood Tacit Agreement"
+    ]
+  },
+  {
+    "id": "multihop_04",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "My mother Zhang Hui's complaint that traditional Twice-Cooked Pork was 'not appetizing enough' inspired me to conduct a 'low-oil improvement' experiment using a Vitamix blender and a precision electronic scale, attempting to find a balance point between health and taste memories.",
+    "involved_entities": [
+      "Mother Zhang Hui",
+      "Authentic Twice-Cooked Pork",
+      "Video Debate",
+      "Vitamix Blender",
+      "Precision Electronic Scale",
+      "Low-Oil Improved Version"
+    ]
+  },
+  {
+    "id": "multihop_05",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "The professional confidence gained from the 'Sichuan-style Foie Gras' at the 2021 annual meeting empowered me to face the challenge of making Wellington Steak in 2023; I dared to fuse baking theory with Western culinary skills, ultimately achieving a leap from 'designer' to 'culinary god'.",
+    "involved_entities": [
+      "2021 Annual Meeting",
+      "Sichuan-style Foie Gras",
+      "Professional Confidence",
+      "2023 Milestone",
+      "Wellington Steak",
+      "Skill Fusion"
+    ]
+  },
+  {
+    "id": "multihop_06",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "The ultra-fresh ingredients I personally selected at the Shuangliu Baijia Wholesale Market on Sunday morning, after being carefully slow-simmered during my 'healing moment' on Friday night, ultimately became high-quality content that I shared on Xiaohongshu and gained community recognition.",
+    "involved_entities": [
+      "Shuangliu Baijia Wholesale Market",
+      "Ultra-Fresh",
+      "Friday Night",
+      "Healing Moment",
+      "Slow-Simmered Soup",
+      "Xiaohongshu Sharing"
+    ]
+  },
+  {
+    "id": "multihop_07",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "My best friend Chen Sisi's surprised feedback as the 'head taste-tester' on the exquisite bento boxes not only validated my 'product iteration' approach but also became a crucial step in gaining confidence before posting on Xiaohongshu.",
+    "involved_entities": [
+      "Best Friend Chen Sisi",
+      "Exquisite Bento Box",
+      "Surprised Reaction",
+      "Product Iteration",
+      "Source of Confidence",
+      "Xiaohongshu Posting"
+    ]
+  },
+  {
+    "id": "multihop_08",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "Frustration with long queues at viral shops drives me to seek inspiration in hidden bistros; this habit of deeply analyzing ingredient origins, in turn, influences my strict standards for vegetable freshness during Sunday grocery runs.",
+    "involved_entities": [
+      "Frustration",
+      "Viral Shops",
+      "Hidden Bistro",
+      "Ingredient Origin",
+      "Dianping Long Reviews",
+      "Procurement Standards"
+    ]
+  },
+  {
+    "id": "multihop_09",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "Influenced by my background in visual communication, I apply color composition theory to creative plating. Paired with French desserts baked in a Siemens steam oven, the final presentation under natural light becomes a blockbuster photo that sparks the first wave of likes on my Moments.",
+    "involved_entities": [
+      "Visual Communication Design",
+      "Color Composition",
+      "Creative Plating",
+      "Siemens Steam Oven",
+      "French Desserts",
+      "Moments Likes"
+    ]
+  },
+  {
+    "id": "multihop_10",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "The Wednesday night 'Clear the Fridge' challenge involves fusion cuisine experiments using leftover ingredients. The resulting recipe notes not only document the process of turning waste into treasure but also serve as core assets for my role as a 'Food Product Manager'.",
+    "involved_entities": [
+      "Wednesday Night",
+      "Clear the Fridge Challenge",
+      "Leftover Ingredients",
+      "Fusion Cuisine",
+      "Recipe Notes",
+      "Food Product Manager"
+    ]
+  },
+  {
+    "id": "multihop_11",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "Mushrooms sent by my father, Lin Jianguo, are rejected if their caps are incomplete; only ingredients meeting standards make it into the Le Creuset cast iron pot. This 'acceptance criterion' ensures the exquisite bento box finally served to my best friend, Chen Sisi, brings a look of surprise to her face.",
+    "involved_entities": [
+      "Father Lin Jianguo",
+      "Ingredient Acceptance",
+      "Mushrooms",
+      "Le Creuset Cast Iron Pot",
+      "Exquisite Bento Box",
+      "Best Friend Chen Sisi"
+    ]
+  },
+  {
+    "id": "multihop_12",
+    "type": "Multi-hop Trigger",
+    "natural_expression": "When work stress is high, making soul-soothing pea and meat sauce noodles allows me to release emotions through spicy flavors, calming me down to review the day's design work. This 'taste-based stress relief' has become my fixed routine for handling client revision requests.",
+    "involved_entities": [
+      "High Work Stress",
+      "Soul-soothing Pea and Meat Sauce Noodles",
+      "Spicy Taste",
+      "Emotional Release",
+      "Design Review",
+      "Plan Revisions"
+    ]
+  }
+]
